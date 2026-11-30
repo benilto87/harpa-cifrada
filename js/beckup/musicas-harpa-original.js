@@ -9,181 +9,51 @@ const songs=[
   number:'001',
   title:'CHUVAS DE GRAÇA',
   category:'Harpa Cristã',
-  sourceToneIndex:10/* índice calculado pelo app a partir do tom Bb */,
-  maisTocada:true,
-
-  sections:[
-    {
-      label:'1ª estrofe',
-    lines:[
-            {lyric:'Deus prometeu com certeza, ',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:22,chord:'Bb'}]},
-      {lyric:'Chuvas de graça mandar',anchors:[{pos:1,chord:'F'},{pos:20,chord:'Bb'}]},
-      {lyric:'Ele nos dá fortaleza ',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Bb'}]},
-      {lyric:'E ricas bênçãos sem par',anchors:[{pos:0,chord:'Gm'},{pos:9,chord:'C'},{pos:22,chord:'F'}]}    ]
-  },
-  {
-    label:'Coro',
-    lines:[
-      {lyric:'Chuvas de graça,',anchors:[{pos:0,chord:'Bb'}]},
-      {lyric:'Chuvas pedimos, Senhor;',anchors:[{pos:0,chord:'Bb'},{pos:9,chord:'Gm'},{pos:20,chord:'F'}]},
-      {lyric:'Manda-nos chuvas constantes,',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'Eb'},{pos:22,chord:'Bb'},{pos:26,chord:'Gm'}]},
-      {lyric:'Chuvas do Consolador.',anchors:[{pos:1,chord:'F'},{pos:18,chord:'Bb'}]}
-    ]
-  },
-  {
-    label:'2ª estrofe',
-    lines:[
-      {lyric:'Cristo nos tem concedido O santo Consolador,',anchors:[{pos:0,chord:'Bb'},{pos:12,chord:'F'},{pos:21,chord:'Bb'},{pos:27,chord:'F'},{pos:43,chord:'Bb'}]},
-      {lyric:'De plena paz nos enchido, Para o reinado de amor.',anchors:[{pos:0,chord:'Eb'},{pos:21,chord:'Bb'},{pos:26,chord:'Gm'},{pos:40,chord:'C'},{pos:48,chord:'F'}]}
-    ]
-  },
-  {
-    label:'3ª estrofe',
-    lines:[
-      {lyric:'Dá-nos, Senhor, amplamente, Teu grande gozo e poder;',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:22,chord:'Bb'},{pos:31,chord:'F'},{pos:50,chord:'Bb'}]},
-      {lyric:'Fonte de amor permanente, Põe dentro de nosso ser.',anchors:[{pos:0,chord:'Eb'},{pos:21,chord:'Bb'},{pos:26,chord:'Gm'},{pos:40,chord:'C'},{pos:49,chord:'F'}]}
-    ]
-  },
-  {
-    label:'4ª estrofe',
-    lines:[
-      {lyric:'Faze os teus servos piedosos, Dá-lhes virtude e valor,',anchors:[{pos:0,chord:'Bb'},{pos:14,chord:'F'},{pos:23,chord:'Bb'},{pos:33,chord:'F'},{pos:53,chord:'Bb'}]},
-      {lyric:'Dando os teus dons preciosos, Do santo Preceptor.',anchors:[{pos:0,chord:'Eb'},{pos:26,chord:'Bb'},{pos:32,chord:'Gm'},{pos:42,chord:'C'},{pos:48,chord:'F'}]}
-    ]
-  }
-]
-},
-
-/* =========================
-   001 — CHUVAS DE GRAÇA PRO
-========================= */
-
-{
-  id:'001-pro',
-  number:'001',
-  title:'CHUVAS DE GRAÇA',
-  category:'Harpa Cristã Pro',
   sourceToneIndex:10,
   maisTocada:true,
-
   sections:[
     {
       label:'1ª estrofe',
       lines:[
-        {lyric:'Deus prometeu com certeza, ',anchors:[
-          {pos:0,chord:'Bbmaj7'},
-          {pos:11,chord:'F/A'},
-          {pos:22,chord:'Bb'}
-        ]},
-        {lyric:'Chuvas de graça mandar',anchors:[
-          {pos:1,chord:'F7'},
-          {pos:10,chord:'Dm7'},
-          {pos:20,chord:'Bb'}
-        ]},
-        {lyric:'Ele nos dá fortaleza ',anchors:[
-          {pos:0,chord:'Ebmaj7'},
-          {pos:10,chord:'Ebm6'},
-          {pos:16,chord:'Bb/D'}
-        ]},
-        {lyric:'E ricas bênçãos sem par',anchors:[
-          {pos:0,chord:'Gm7'},
-          {pos:9,chord:'Cm7'},
-          {pos:16,chord:'F7'},
-          {pos:22,chord:'Bb'}
-        ]}
+        {lyric:'Deus prometeu com certeza, ',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:22,chord:'Bb'}]},
+        {lyric:'Chuvas de graça mandar',anchors:[{pos:1,chord:'F'},{pos:20,chord:'Bb'}]},
+        {lyric:'Ele nos dá fortaleza ',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Bb'}]},
+        {lyric:'E ricas bênçãos sem par',anchors:[{pos:0,chord:'Gm'},{pos:9,chord:'C'},{pos:22,chord:'F'}]}
       ]
     },
     {
       label:'Coro',
       lines:[
-        {lyric:'Chuvas de graça,',anchors:[
-          {pos:0,chord:'Bbmaj7'}
-        ]},
-        {lyric:'Chuvas pedimos, Senhor;',anchors:[
-          {pos:0,chord:'Bb'},
-          {pos:9,chord:'Gm7'},
-          {pos:15,chord:'Cm7'},
-          {pos:20,chord:'F7'}
-        ]},
-        {lyric:'Manda-nos chuvas constantes,',anchors:[
-          {pos:0,chord:'Bbmaj7'},
-          {pos:11,chord:'Ebmaj7'},
-          {pos:18,chord:'Ebm6'},
-          {pos:22,chord:'Bb/D'},
-          {pos:26,chord:'Gm7'}
-        ]},
-        {lyric:'Chuvas do Consolador.',anchors:[
-          {pos:1,chord:'F7'},
-          {pos:10,chord:'Cm7'},
-          {pos:18,chord:'Bb'}
-        ]}
+        {lyric:'Chuvas de graça,',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Chuvas pedimos, Senhor;',anchors:[{pos:0,chord:'Bb'},{pos:9,chord:'Gm'},{pos:20,chord:'F'}]},
+        {lyric:'Manda-nos chuvas constantes,',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'Eb'},{pos:22,chord:'Bb'},{pos:26,chord:'Gm'}]},
+        {lyric:'Chuvas do Consolador.',anchors:[{pos:1,chord:'F'},{pos:18,chord:'Bb'}]}
       ]
     },
     {
       label:'2ª estrofe',
       lines:[
-        {lyric:'Cristo nos tem concedido O santo Consolador,',anchors:[
-          {pos:0,chord:'Bbmaj7'},
-          {pos:12,chord:'F/A'},
-          {pos:21,chord:'Bb'},
-          {pos:27,chord:'Dm7'},
-          {pos:36,chord:'Gm7'},
-          {pos:43,chord:'Bb'}
-        ]},
-        {lyric:'De plena paz nos enchido, Para o reinado de amor.',anchors:[
-          {pos:0,chord:'Ebmaj7'},
-          {pos:12,chord:'Ebm6'},
-          {pos:21,chord:'Bb/D'},
-          {pos:26,chord:'Gm7'},
-          {pos:40,chord:'Cm7'},
-          {pos:48,chord:'F7'}
-        ]}
+        {lyric:'Cristo nos tem concedido / O santo Consolador,',anchors:[{pos:0,chord:'Bb'},{pos:12,chord:'F'},{pos:21,chord:'Bb'},{pos:29,chord:'F'},{pos:45,chord:'Bb'}]},
+        {lyric:'De plena paz nos enchido, / Para o reinado de amor.',anchors:[{pos:0,chord:'Eb'},{pos:21,chord:'Bb'},{pos:28,chord:'Gm'},{pos:42,chord:'C'},{pos:50,chord:'F'}]}
       ]
     },
     {
       label:'3ª estrofe',
       lines:[
-        {lyric:'Dá-nos, Senhor, amplamente, Teu grande gozo e poder;',anchors:[
-          {pos:0,chord:'Bbmaj7'},
-          {pos:11,chord:'F/A'},
-          {pos:22,chord:'Bb'},
-          {pos:31,chord:'Dm7'},
-          {pos:40,chord:'Gm7'},
-          {pos:50,chord:'Bb'}
-        ]},
-        {lyric:'Fonte de amor permanente, Põe dentro de nosso ser.',anchors:[
-          {pos:0,chord:'Ebmaj7'},
-          {pos:12,chord:'Ebm6'},
-          {pos:21,chord:'Bb/D'},
-          {pos:26,chord:'Gm7'},
-          {pos:40,chord:'Cm7'},
-          {pos:49,chord:'F7'}
-        ]}
+        {lyric:'Dá-nos, Senhor, amplamente, / Teu grande gozo e poder;',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:22,chord:'Bb'},{pos:33,chord:'F'},{pos:52,chord:'Bb'}]},
+        {lyric:'Fonte de amor permanente, / Põe dentro de nosso ser.',anchors:[{pos:0,chord:'Eb'},{pos:21,chord:'Bb'},{pos:28,chord:'Gm'},{pos:42,chord:'C'},{pos:51,chord:'F'}]}
       ]
     },
     {
       label:'4ª estrofe',
       lines:[
-        {lyric:'Faze os teus servos piedosos, Dá-lhes virtude e valor,',anchors:[
-          {pos:0,chord:'Bbmaj7'},
-          {pos:14,chord:'F/A'},
-          {pos:23,chord:'Bb'},
-          {pos:33,chord:'Dm7'},
-          {pos:42,chord:'Gm7'},
-          {pos:53,chord:'Bb'}
-        ]},
-        {lyric:'Dando os teus dons preciosos, Do santo Preceptor.',anchors:[
-          {pos:0,chord:'Ebmaj7'},
-          {pos:13,chord:'Ebm6'},
-          {pos:26,chord:'Bb/D'},
-          {pos:32,chord:'Gm7'},
-          {pos:42,chord:'Cm7'},
-          {pos:48,chord:'F7'}
-        ]}
+        {lyric:'Faze os teus servos piedosos, / Dá-lhes virtude e valor,',anchors:[{pos:0,chord:'Bb'},{pos:14,chord:'F'},{pos:23,chord:'Bb'},{pos:35,chord:'F'},{pos:55,chord:'Bb'}]},
+        {lyric:'Dando os teus dons preciosos, / Do santo Preceptor.',anchors:[{pos:0,chord:'Eb'},{pos:26,chord:'Bb'},{pos:34,chord:'Gm'},{pos:44,chord:'C'},{pos:50,chord:'F'}]}
       ]
     }
   ]
-},
+}
+,
 
 /* =========================
    002 — SAUDOSA LEMBRANÇA
@@ -252,7 +122,6 @@ const songs=[
     }
   ]
 },
-
 
 /* =========================
    003 — PLENA PAZ
@@ -7208,51 +7077,44 @@ const songs=[
   number:'469',
   title:'AO ESTRUGIR A TROMBETA',
   category:'Harpa Cristã',
-  sourceToneIndex:3,
+  sourceToneIndex:10,
   maisTocada:true,
   
   sections:[
     {
       label:'1ª estrofe',
       lines:[
-      {lyric:'’Stou andando para o céu, / Onde os santos já estão:',anchors:[{pos:8,chord:'Eb'},{pos:36,chord:'Bb'},{pos:48,chord:'Eb'}]},
-      {lyric:'’Stou alegre e satisfeito! / Minha pátria é Sião,',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'Eb'},{pos:35,chord:'Eb'}]},
-      {lyric:'Morte lá não entrará; / Que alegria ali será!',anchors:[{pos:5,chord:'Bb'},{pos:18,chord:'Eb'},{pos:31,chord:'Bb'},{pos:42,chord:'Eb'}]}
+      {lyric:'Quando a angelical trombeta neste mundo estrugir,',anchors:[{pos:11,chord:'Eb'}]},
+      {lyric:'O meu nome ouvirei Jesus chamar;',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
+      {lyric:'Pois eu creio na promessa, e que Deus a vai cumprir',anchors:[{pos:9,chord:'Eb'}]},
+      {lyric:'Quando ouvir Jesus meu nome proclamar!',anchors:[{pos:9,chord:'Eb'}]}
     ]
     },
     {
       label:'Coro',
       lines:[
-      {lyric:'Oh! Glória! Aleluia!',anchors:[{pos:4,chord:'Ab'}]},
-      {lyric:'Meu desejo é estar no céu;',anchors:[{pos:6,chord:'Eb'}]},
-      {lyric:'’Stou alegre e satisfeito;',anchors:[{pos:6,chord:'Bb'},{pos:20,chord:'Eb'}]},
-      {lyric:'Oh! Glória! Aleluia!',anchors:[{pos:4,chord:'Ab'}]},
-      {lyric:'Meu desejo é estar no céu;',anchors:[{pos:6,chord:'Eb'}]},
-      {lyric:'Que alegria ali será!',anchors:[{pos:8,chord:'Bb'},{pos:18,chord:'Eb'}]}
+      {lyric:'Glória! Glória! Aleluia!',anchors:[{pos:0,chord:'Eb'}]},
+      {lyric:'O meu nome ouvirei Jesus chamar;',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
+      {lyric:'Glória! Glória! Aleluia!',anchors:[{pos:1,chord:'Eb'}]},
+      {lyric:'Eu espero ouvir Jesus a me chamar.',anchors:[{pos:5,chord:'Bb'},{pos:31,chord:'Eb'}]}
     ]
     },
     {
       label:'2ª estrofe',
       lines:[
-      {lyric:'’Stou andando para o céu, / Onde as ruas de ouro são;',anchors:[{pos:8,chord:'Eb'},{pos:36,chord:'Bb'},{pos:49,chord:'Eb'}]},
-      {lyric:'’Stou alegre e satisfeito! / Tenho ali feliz mansão,',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'Eb'},{pos:35,chord:'Eb'}]},
-      {lyric:'Meu Jesus lá estará! / Que alegria ali será!',anchors:[{pos:6,chord:'Bb'},{pos:17,chord:'Eb'},{pos:30,chord:'Bb'},{pos:41,chord:'Eb'}]}
+      {lyric:'Quando o céu for enrolado e o sol não der mais luz,',anchors:[{pos:9,chord:'Eb'}]},
+      {lyric:'O meu nome ouvirei Jesus chamar;',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
+      {lyric:'Passarão a terra, o mar, mas permanecerá Jesus,',anchors:[{pos:5,chord:'Eb'}]},
+      {lyric:'Que meu nome vai na glória pronunciar.',anchors:[{pos:8,chord:'Eb'}]}
     ]
     },
     {
       label:'3ª estrofe',
       lines:[
-      {lyric:'’Stou andando para o céu, / Onde reina gozo e paz,',anchors:[{pos:8,chord:'Eb'},{pos:34,chord:'Bb'},{pos:46,chord:'Eb'}]},
-      {lyric:'’Stou alegre e satisfeito! / Gozo santo e veraz',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'Eb'},{pos:35,chord:'Eb'}]},
-      {lyric:'Todo o crente ali terá, / Que alegria ali será!',anchors:[{pos:8,chord:'Bb'},{pos:19,chord:'Eb'},{pos:33,chord:'Bb'},{pos:44,chord:'Eb'}]}
-    ]
-    },
-    {
-      label:'4ª estrofe',
-      lines:[
-      {lyric:'’Stou andando para o céu, / Para ver meu Salvador;',anchors:[{pos:8,chord:'Eb'},{pos:33,chord:'Bb'},{pos:47,chord:'Eb'}]},
-      {lyric:'’Stou alegre e satisfeito! / Cantarei o Seu louvor,',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'Eb'},{pos:34,chord:'Eb'}]},
-      {lyric:'Pois minh’alma alegre está; / Que alegria ali será!',anchors:[{pos:8,chord:'Bb'},{pos:23,chord:'Eb'},{pos:37,chord:'Bb'},{pos:48,chord:'Eb'}]}
+      {lyric:'Oh! Que música suave há de ser p’ra mim ouvir',anchors:[{pos:9,chord:'Eb'}]},
+      {lyric:'O meu nome Jesus Cristo anunciar,',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
+      {lyric:'Oh! Que gozo vai minha alma lá nos altos céus fruir',anchors:[{pos:8,chord:'Eb'}]},
+      {lyric:'Quando o Cristo o meu nome proclamar!',anchors:[{pos:10,chord:'Eb'}]}
     ]
     }
   ]
@@ -7326,58 +7188,6 @@ const songs=[
   number:'491',
   title:'HÁ PODER NO SANGUE DE JESUS',
   category:'Harpa Cristã',
-  sourceToneIndex:10,
-  maisTocada:true,
-  
-  sections:[
-    {
-      label:'1ª estrofe',
-      lines:[
-      {lyric:'Quando a angelical trombeta neste mundo estrugir,',anchors:[{pos:11,chord:'Eb'}]},
-      {lyric:'O meu nome ouvirei Jesus chamar;',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
-      {lyric:'Pois eu creio na promessa, e que Deus a vai cumprir',anchors:[{pos:9,chord:'Eb'}]},
-      {lyric:'Quando ouvir Jesus meu nome proclamar!',anchors:[{pos:9,chord:'Eb'}]}
-    ]
-    },
-    {
-      label:'Coro',
-      lines:[
-      {lyric:'Glória! Glória! Aleluia!',anchors:[{pos:0,chord:'Eb'}]},
-      {lyric:'O meu nome ouvirei Jesus chamar;',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
-      {lyric:'Glória! Glória! Aleluia!',anchors:[{pos:1,chord:'Eb'}]},
-      {lyric:'Eu espero ouvir Jesus a me chamar.',anchors:[{pos:5,chord:'Bb'},{pos:31,chord:'Eb'}]}
-    ]
-    },
-    {
-      label:'2ª estrofe',
-      lines:[
-      {lyric:'Quando o céu for enrolado e o sol não der mais luz,',anchors:[{pos:9,chord:'Eb'}]},
-      {lyric:'O meu nome ouvirei Jesus chamar;',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
-      {lyric:'Passarão a terra, o mar, mas permanecerá Jesus,',anchors:[{pos:5,chord:'Eb'}]},
-      {lyric:'Que meu nome vai na glória pronunciar.',anchors:[{pos:8,chord:'Eb'}]}
-    ]
-    },
-    {
-      label:'3ª estrofe',
-      lines:[
-      {lyric:'Oh! Que música suave há de ser p’ra mim ouvir',anchors:[{pos:9,chord:'Eb'}]},
-      {lyric:'O meu nome Jesus Cristo anunciar,',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
-      {lyric:'Oh! Que gozo vai minha alma lá nos altos céus fruir',anchors:[{pos:8,chord:'Eb'}]},
-      {lyric:'Quando o Cristo o meu nome proclamar!',anchors:[{pos:10,chord:'Eb'}]}
-    ]
-    }
-  ]
-},
-
-/* =========================
-   509 — AO PASSAR O JORDÃO
-========================= */
-
-{
-  id:'509',
-  number:'509',
-  title:'AO PASSAR O JORDÃO',
-  category:'Harpa Cristã',
   sourceToneIndex:8,
   maisTocada:true,
   
@@ -7434,6 +7244,68 @@ const songs=[
       {lyric:'No sangue há poder, sim, há poder;',anchors:[{pos:4,chord:'F'},{pos:20,chord:'Bb'}]},
       {lyric:'Queres co’os anjos, na glória cantar?',anchors:[{pos:1,chord:'Bb'},{pos:23,chord:'Eb'},{pos:33,chord:'Bb'}]},
       {lyric:'Seu sangue tem este poder!',anchors:[{pos:5,chord:'F'},{pos:23,chord:'Bb'}]}
+    ]
+    }
+  ]
+},
+
+/* =========================
+   509 — AO PASSAR O JORDÃO
+========================= */
+
+{
+  id:'509',
+  number:'509',
+  title:'AO PASSAR O JORDÃO',
+  category:'Harpa Cristã',
+  sourceToneIndex:8,
+  
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Quando o Jordão passarmos unidos,',anchors:[{pos:9,chord:'Ab'}]},
+      {lyric:'E entrarmos no céu, veremos lá,',anchors:[{pos:6,chord:'Db'},{pos:27,chord:'Eb'}]},
+      {lyric:'Como areia da praia os remidos,',anchors:[{pos:6,chord:'Ab'},{pos:25,chord:'Db'}]},
+      {lyric:'Oh! Que gloriosa vista será!',anchors:[{pos:8,chord:'Eb'},{pos:25,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Tantos como a areia da praia!',anchors:[{pos:0,chord:'Ab'}]},
+      {lyric:'Tantos como a areia do mar!',anchors:[{pos:0,chord:'Ab'},{pos:23,chord:'Eb'}]},
+      {lyric:'Que gozo sentirá',anchors:[{pos:4,chord:'Ab'}]},
+      {lyric:'Todo o salvo pois verá,',anchors:[{pos:7,chord:'Db'},{pos:20,chord:'Ab'}]},
+      {lyric:'Sim, tantos como a areia da praia!',anchors:[{pos:5,chord:'Ab'},{pos:28,chord:'Eb'},{pos:31,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Quando virmos os salvos do mundo,',anchors:[{pos:7,chord:'Ab'}]},
+      {lyric:'Que a morte jamais alcançará,',anchors:[{pos:6,chord:'Db'},{pos:26,chord:'Eb'}]},
+      {lyric:'Se saudarem com gozo profundo,',anchors:[{pos:6,chord:'Ab'},{pos:24,chord:'Db'}]},
+      {lyric:'Oh! Que gloriosa vista será!',anchors:[{pos:8,chord:'Eb'},{pos:25,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Lá na margem do rio da vida,',anchors:[{pos:6,chord:'Ab'}]},
+      {lyric:'Onde paz e justiça haverá,',anchors:[{pos:5,chord:'Db'},{pos:23,chord:'Eb'}]},
+      {lyric:'Nós veremos a terra prometida;',anchors:[{pos:6,chord:'Ab'},{pos:25,chord:'Db'}]},
+      {lyric:'Oh! Que gloriosa vista será!',anchors:[{pos:8,chord:'Eb'},{pos:25,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Quando Cristo Jesus contemplarmos,',anchors:[{pos:7,chord:'Ab'}]},
+      {lyric:'Coroado no céu como está,',anchors:[{pos:3,chord:'Db'},{pos:22,chord:'Eb'}]},
+      {lyric:'E prostrado aos Seus pés adorarmos,',anchors:[{pos:6,chord:'Ab'},{pos:28,chord:'Db'}]},
+      {lyric:'Oh! Que gloriosa vista será!',anchors:[{pos:8,chord:'Eb'},{pos:25,chord:'Ab'}]}
     ]
     }
   ]

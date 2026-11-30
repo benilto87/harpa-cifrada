@@ -1,0 +1,23 @@
+HARPA CIFRADA ONLINE — INTEGRAÇÃO H1 / H2 / PRO
+
+Conteúdo do pacote:
+- index.html
+- js/harpas/harpa-1.js
+- js/harpas/harpa-2.js
+- js/harpas/harpa-pro.js
+
+Instalação:
+1. Faça uma cópia de segurança do seu index.html e dos três arquivos em js/harpas/.
+2. Substitua os arquivos pelos correspondentes deste pacote, mantendo exatamente a estrutura de pastas.
+3. Não altere os arquivos de acordes nem rede-maestro.js.
+4. Abra o aplicativo e teste um hino, por exemplo o 001.
+
+Comportamento:
+- H1 usa harpa-1.js e continua sendo a coleção principal da biblioteca.
+- H2 usa harpa-2.js e é localizada pelo ID <número>-harpa2.
+- PRO só é habilitado quando o registro tiver ID <número>-pro e categoria "Harpa Cristã Pro".
+- IDs terminados em -prov são ignorados como versões ainda não publicadas.
+- Se houver IDs repetidos no mesmo arquivo (como o hino 400), o sistema cria uma identificação interna adicional durante a execução, preservando o ID do arquivo e associando as variantes pela ordem em que aparecem.
+- As sequências salvas também conseguem localizar IDs de H2 e PRO.
+
+Os textos e as cifras não foram reescritos. Nos arquivos de dados, apenas a declaração global dos arrays foi renomeada para evitar conflito entre os três arquivos.

@@ -1,0 +1,7813 @@
+window.HARPA_SONGS_H2 = [
+
+/* =========================
+   001 — CHUVAS DE GRAÇA
+========================= */
+
+{
+  id:'001-harpa2',
+  number:'001',
+  title:'CHUVAS DE GRAÇA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Deus prometeu com certeza, ',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:22,chord:'Bb'}]},
+        {lyric:'Chuvas de graça mandar',anchors:[{pos:1,chord:'F'},{pos:20,chord:'Bb'}]},
+        {lyric:'Ele nos dá fortaleza ',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Bb'}]},
+        {lyric:'E ricas bênçãos sem par',anchors:[{pos:0,chord:'Gm'},{pos:9,chord:'C'},{pos:22,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Chuvas de graça,',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Chuvas pedimos, Senhor;',anchors:[{pos:0,chord:'Bb'},{pos:9,chord:'Gm'},{pos:20,chord:'F'}]},
+        {lyric:'Manda-nos chuvas constantes,',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'Eb'},{pos:22,chord:'Bb'},{pos:26,chord:'Gm'}]},
+        {lyric:'Chuvas do Consolador.',anchors:[{pos:1,chord:'F'},{pos:18,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Cristo nos tem concedido / O santo Consolador,',anchors:[{pos:0,chord:'Bb'},{pos:12,chord:'F'},{pos:21,chord:'Bb'},{pos:29,chord:'F'},{pos:45,chord:'Bb'}]},
+        {lyric:'De plena paz nos enchido, / Para o reinado de amor.',anchors:[{pos:0,chord:'Eb'},{pos:21,chord:'Bb'},{pos:28,chord:'Gm'},{pos:42,chord:'C'},{pos:50,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Dá-nos, Senhor, amplamente, / Teu grande gozo e poder;',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:22,chord:'Bb'},{pos:33,chord:'F'},{pos:52,chord:'Bb'}]},
+        {lyric:'Fonte de amor permanente, / Põe dentro de nosso ser.',anchors:[{pos:0,chord:'Eb'},{pos:21,chord:'Bb'},{pos:28,chord:'Gm'},{pos:42,chord:'C'},{pos:51,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Faze os teus servos piedosos, / Dá-lhes virtude e valor,',anchors:[{pos:0,chord:'Bb'},{pos:14,chord:'F'},{pos:23,chord:'Bb'},{pos:35,chord:'F'},{pos:55,chord:'Bb'}]},
+        {lyric:'Dando os teus dons preciosos, / Do santo Preceptor.',anchors:[{pos:0,chord:'Eb'},{pos:26,chord:'Bb'},{pos:34,chord:'Gm'},{pos:44,chord:'C'},{pos:50,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+
+/* =========================
+   002 — SAUDOSA LEMBRANÇA
+========================= */
+
+{
+  id:'002-harpa2',
+  number:'002',
+  title:'SAUDOSA LEMBRANÇA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Oh! que saudosa lembrança / Tenho de ti, ó Sião,',anchors:[{pos:0,chord:'C'},{pos:11,chord:'F/G'},{pos:21,chord:'C'},{pos:37,chord:'Am'},{pos:46,chord:'G'}]},
+        {lyric:'Terra que eu tanto amo, / Pois és do meu coração.',anchors:[{pos:0,chord:'G'},{pos:47,chord:'C'}]},
+        {lyric:'Eu para ti voarei, / Quando o Senhor meu voltar;',anchors:[{pos:0,chord:'C'},{pos:7,chord:'F/G'},{pos:16,chord:'C'},{pos:46,chord:'F'}]},
+        {lyric:'Pois Ele foi para o céu, / E breve vem me buscar.',anchors:[{pos:0,chord:'F'},{pos:21,chord:'C'},{pos:27,chord:'G'},{pos:47,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Sim, eu porfarei por essa terra de além;',anchors:[{pos:0,chord:'C'},{pos:38,chord:'Bdim/D'}]},
+        {lyric:'E lá terminarei as muitas lutas de aquém;',anchors:[{pos:0,chord:'G'},{pos:38,chord:'C'}]},
+        {lyric:'Lá está meu bom Senhor, ao qual eu desejo ver;',anchors:[{pos:0,chord:'C'},{pos:43,chord:'F'}]},
+        {lyric:'Ele é tudo p\'ra mim, e sem Ele não posso viver.',anchors:[{pos:0,chord:'Dm'},{pos:17,chord:'C'},{pos:27,chord:'Am'},{pos:36,chord:'G'},{pos:45,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Bela, mui bela, é a esperança, / Dos que vigiam por ti,',anchors:[{pos:0,chord:'C'},{pos:10,chord:'F/G'},{pos:26,chord:'C'},{pos:43,chord:'Am'},{pos:53,chord:'G'}]},
+        {lyric:'Pois eles recebem força, / Que só se encontra ali;',anchors:[{pos:0,chord:'G'},{pos:47,chord:'C'}]},
+        {lyric:'Os que procuram chegar / Ao teu regaço, ó Sião,',anchors:[{pos:0,chord:'C'},{pos:10,chord:'F/G'},{pos:20,chord:'C'},{pos:45,chord:'F'}]},
+        {lyric:'Livres serão de pecar / E de toda a tentação.',anchors:[{pos:0,chord:'F'},{pos:20,chord:'C'},{pos:25,chord:'G'},{pos:44,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Diz a Sagrada Escritura, / Que são formosos os pés',anchors:[{pos:0,chord:'C'},{pos:10,chord:'F/G'},{pos:19,chord:'C'},{pos:39,chord:'Am'},{pos:48,chord:'G'}]},
+        {lyric:'Daqueles que boas novas / Levam para os infiéis;',anchors:[{pos:0,chord:'G'},{pos:45,chord:'C'}]},
+        {lyric:'E, se tão belo é falar / Dessas grandezas, aqui,',anchors:[{pos:0,chord:'C'},{pos:10,chord:'F/G'},{pos:21,chord:'C'},{pos:46,chord:'F'}]},
+        {lyric:'Que não será o gozar / A graça que existe ali!',anchors:[{pos:0,chord:'F'},{pos:19,chord:'C'},{pos:26,chord:'G'},{pos:43,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+
+/* =========================
+   003 — PLENA PAZ
+========================= */
+
+{
+  id:'003-harpa2',
+  number:'003',
+  title:'PLENA PAZ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Plena paz e santo gozo, / Tenho em ti, ó meu Jesus!',anchors:[{pos:7,chord:'G'},{pos:26,chord:'G/B'},{pos:35,chord:'C'},{pos:48,chord:'G'}]},
+        {lyric:'Pois eu cri em Tua morte sobre a cruz;',anchors:[{pos:9,chord:'G'},{pos:34,chord:'D'}]},
+        {lyric:'No Senhor só confiando / Neste mundo viverei,',anchors:[{pos:6,chord:'G'},{pos:25,chord:'G/B'},{pos:32,chord:'C'},{pos:42,chord:'G'}]},
+        {lyric:'Entoando aleluias ao meu Rei!',anchors:[{pos:3,chord:'G'},{pos:13,chord:'D'},{pos:26,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Oh! Glória ao meu Jesus!',anchors:[{pos:5,chord:'C'}]},
+        {lyric:'Pois é digno de louvor;',anchors:[{pos:7,chord:'G'}]},
+        {lyric:'É meu Rei, meu bom Pastor,',anchors:[{pos:6,chord:'C'},{pos:23,chord:'G'}]},
+        {lyric:'É meu Senhor.',anchors:[{pos:10,chord:'D'}]},
+        {lyric:'Como os anjos, que O louvam,',anchors:[{pos:8,chord:'G'}]},
+        {lyric:'Eu também O louvarei,',anchors:[{pos:0,chord:'G/B'},{pos:7,chord:'C'},{pos:17,chord:'G'}]},
+        {lyric:'Entoando aleluias ao meu Rei!',anchors:[{pos:4,chord:'G'},{pos:13,chord:'D'},{pos:26,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'O amor de Jesus Cristo / É mui grande para mim,',anchors:[{pos:4,chord:'G'},{pos:24,chord:'G/B'},{pos:31,chord:'C'},{pos:44,chord:'G'}]},
+        {lyric:'Pois Sua graça me encheu de amor sem fim.',anchors:[{pos:10,chord:'G'},{pos:37,chord:'D'}]},
+        {lyric:'Meu Jesus foi para a glória, / Mas um dia eu O verei,',anchors:[{pos:6,chord:'G'},{pos:31,chord:'G/B'},{pos:38,chord:'C'},{pos:50,chord:'G'}]},
+        {lyric:'Entoando aleluias ao meu Rei!',anchors:[{pos:4,chord:'G'},{pos:13,chord:'D'},{pos:26,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Este mundo não deseja / Tão bondoso Salvador,',anchors:[{pos:6,chord:'G'},{pos:23,chord:'G/B'},{pos:32,chord:'C'},{pos:42,chord:'G'}]},
+        {lyric:'Não sabendo agradecer Seu grande amor.',anchors:[{pos:7,chord:'G'},{pos:35,chord:'D'}]},
+        {lyric:'Eu, porém, estou gozando / Do favor da Sua lei,',anchors:[{pos:7,chord:'G'},{pos:26,chord:'G/B'},{pos:33,chord:'C'},{pos:44,chord:'G'}]},
+        {lyric:'Entoando aleluias ao meu Rei!',anchors:[{pos:3,chord:'G'},{pos:13,chord:'D'},{pos:26,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quando o povo israelita / Com Jesus se concertar,',anchors:[{pos:9,chord:'G'},{pos:26,chord:'G/B'},{pos:33,chord:'C'},{pos:46,chord:'G'}]},
+        {lyric:'Dando glória ao Seu nome, sem cessar.',anchors:[{pos:7,chord:'G'},{pos:33,chord:'D'}]},
+        {lyric:'Nesse tempo, céu e terra / Hão de ser a mesma grei,',anchors:[{pos:6,chord:'G'},{pos:27,chord:'G/B'},{pos:35,chord:'C'},{pos:47,chord:'G'}]},
+        {lyric:'Entoando aleluias ao meu Rei!',anchors:[{pos:4,chord:'G'},{pos:13,chord:'D'},{pos:26,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   004 — DEUS VELARÁ POR TI
+========================= */
+
+{
+  id:'004-harpa2',
+  number:'004',
+  title:'DEUS VELARÁ POR TI',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª ESTROFE',
+      lines:[
+        {lyric:'Não desanimes, Deus proverá; / Deus velará por ti;',anchors:[{pos:0,chord:'Bb'},{pos:9,chord:'F'},{pos:22,chord:'Bb'},{pos:32,chord:'F'},{pos:49,chord:'Bb'}]},
+        {lyric:'Sob Suas asas te acolherá; / Deus velará por ti.',anchors:[{pos:0,chord:'Bb'},{pos:10,chord:'F'},{pos:19,chord:'Bb'},{pos:30,chord:'F'},{pos:47,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'CORO',
+      lines:[
+        {lyric:'Deus cuidará de ti',anchors:[{pos:0,chord:'Eb'},{pos:11,chord:'Eb/Bb'},{pos:17,chord:'Bb'}]},
+        {lyric:'No teu viver, no teu sofrer;',anchors:[{pos:0,chord:'F'},{pos:26,chord:'Bb'}]},
+        {lyric:'Seu olhar te acompanhará;',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'Bb/D'},{pos:15,chord:'Eb'},{pos:24,chord:'D'}]},
+        {lyric:'Deus velará por ti.',anchors:[{pos:0,chord:'Eb'},{pos:10,chord:'Eb/F'},{pos:14,chord:'F'},{pos:17,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª ESTROFE',
+      lines:[
+        {lyric:'Se o coração palpitar de dor, / Deus velará por ti;',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:20,chord:'Bb'},{pos:33,chord:'F'},{pos:50,chord:'Bb'}]},
+        {lyric:'Tu já provaste Seu terno amor. / Deus velará por ti.',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:20,chord:'Bb'},{pos:34,chord:'F'},{pos:50,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª ESTROFE',
+      lines:[
+        {lyric:'Nos desalentos, nas provações, / Deus velará por ti;',anchors:[{pos:0,chord:'Bb'},{pos:9,chord:'F'},{pos:21,chord:'Bb'},{pos:34,chord:'F'},{pos:51,chord:'Bb'}]},
+        {lyric:'Lembra-te dEle nas tentações; / Deus velará por ti.',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:20,chord:'Bb'},{pos:33,chord:'F'},{pos:50,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª ESTROFE',
+      lines:[
+        {lyric:'Tudo o que pedes, Ele fará; / Deus velará por ti;',anchors:[{pos:0,chord:'Bb'},{pos:12,chord:'F'},{pos:19,chord:'Bb'},{pos:31,chord:'F'},{pos:48,chord:'Bb'}]},
+        {lyric:'E o que precisas, não negará. / Deus velará por ti.',anchors:[{pos:0,chord:'Bb'},{pos:13,chord:'F'},{pos:23,chord:'Bb'},{pos:33,chord:'F'},{pos:50,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'5ª ESTROFE',
+      lines:[
+        {lyric:'Como estiveres, não temas, vem! / Deus velará por ti;',anchors:[{pos:0,chord:'Bb'},{pos:10,chord:'F'},{pos:21,chord:'Bb'},{pos:35,chord:'F'},{pos:50,chord:'Bb'}]},
+        {lyric:'Ele te entende e te ama bem! / Deus velará por ti.',anchors:[{pos:0,chord:'Bb'},{pos:10,chord:'F'},{pos:21,chord:'Bb'},{pos:32,chord:'F'},{pos:49,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   007 — CRISTO CURA, SIM!
+========================= */
+
+{
+  id:'007-harpa2',
+  number:'007',
+  title:'CRISTO CURA, SIM!',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Contra os males deste mundo, / Deus nos vale só;',anchors:[{pos:0,chord:'F'},{pos:17,chord:'C'},{pos:32,chord:'F'},{pos:46,chord:'Bb'}]},
+        {lyric:'Não há mal que Deus não cure, / Pois de nós tem dó.',anchors:[{pos:0,chord:'Gm'},{pos:35,chord:'C'},{pos:42,chord:'G/B'},{pos:50,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Cristo cura, sim,',anchors:[{pos:0,chord:'F'},{pos:9,chord:'C'},{pos:16,chord:'F'}]},
+        {lyric:'Cristo cura, sim,',anchors:[{pos:0,chord:'Dm'},{pos:9,chord:'F/A'},{pos:15,chord:'Bb'}]},
+        {lyric:'Seu amor por nós é imenso;',anchors:[{pos:0,chord:'F'},{pos:14,chord:'C'},{pos:22,chord:'F'}]},
+        {lyric:'Ele cura, sim!',anchors:[{pos:0,chord:'Dm'},{pos:5,chord:'C'},{pos:11,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Derramou Seu sangue puro / P\'ra remir a mim;',anchors:[{pos:0,chord:'F'},{pos:14,chord:'C'},{pos:29,chord:'F'},{pos:42,chord:'Bb'}]},
+        {lyric:'Quando ungido sou de azeite, / Sou curado, enfim!',anchors:[{pos:0,chord:'Gm'},{pos:32,chord:'C'},{pos:37,chord:'G/B'},{pos:47,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Só noss\'alma é bem segura, / Oculta em Jesus;',anchors:[{pos:0,chord:'F'},{pos:16,chord:'C'},{pos:30,chord:'F'},{pos:42,chord:'Bb'}]},
+        {lyric:'Ele o bálsamo da vida, / Derramou na cruz.',anchors:[{pos:0,chord:'Gm'},{pos:26,chord:'C'},{pos:32,chord:'G/B'},{pos:40,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Glória a Deus! Eterna glória, / Demos-Lhe louvor;',anchors:[{pos:1,chord:'F'},{pos:17,chord:'C'},{pos:33,chord:'F'},{pos:47,chord:'Bb'}]},
+        {lyric:'Glória, cânticos e hosanas / Dai ao Redentor!',anchors:[{pos:0,chord:'Gm'},{pos:30,chord:'C'},{pos:36,chord:'G/B'},{pos:43,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   008 — CRISTO, O FIEL AMIGO
+========================= */
+
+{
+  id:'008-harpa2',
+  number:'008',
+  title:'CRISTO, O FIEL AMIGO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Cristo Jesus é fiel amigo, / Ele só, Ele só.',anchors:[{pos:1,chord:'F'},{pos:9,chord:'F/A'},{pos:16,chord:'Bb'},{pos:22,chord:'F'},{pos:41,chord:'F'}]},
+        {lyric:'E nas fraquezas está comigo, / Ele só, Ele só.',anchors:[{pos:0,chord:'F'},{pos:9,chord:'F/A'},{pos:18,chord:'Bb'},{pos:24,chord:'F'},{pos:35,chord:'C'},{pos:43,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'E nas lutas de cada dia,',anchors:[{pos:0,chord:'F'}]},
+        {lyric:'Cristo nunca me deixa só;',anchors:[{pos:1,chord:'F'},{pos:16,chord:'G'},{pos:23,chord:'C'}]},
+        {lyric:'Pois Ele é meu seguro guia,',anchors:[{pos:1,chord:'F'},{pos:8,chord:'Dm'},{pos:17,chord:'Bb'},{pos:24,chord:'F'}]},
+        {lyric:'Ele só, Ele só.',anchors:[{pos:4,chord:'C'},{pos:13,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Não há amigo mais nobre e digno, / Não, não há; não, não há.',anchors:[{pos:1,chord:'F'},{pos:8,chord:'F/A'},{pos:18,chord:'Bb'},{pos:27,chord:'F'},{pos:44,chord:'C'},{pos:57,chord:'F'}]},
+        {lyric:'Nem mais humilde e mais benigno, / Não, não há; não, não há.',anchors:[{pos:1,chord:'F'},{pos:11,chord:'F/A'},{pos:20,chord:'Bb'},{pos:27,chord:'F'},{pos:44,chord:'C'},{pos:57,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Ao pecador perdoar anela, / Ele só, Ele só;',anchors:[{pos:0,chord:'F'},{pos:7,chord:'F/A'},{pos:16,chord:'Bb'},{pos:21,chord:'F'},{pos:32,chord:'C'},{pos:40,chord:'F'}]},
+        {lyric:'E pelos Seus santos sempre vela, / Ele só, Ele só.',anchors:[{pos:0,chord:'F'},{pos:8,chord:'F/A'},{pos:21,chord:'Bb'},{pos:28,chord:'F'},{pos:39,chord:'C'},{pos:47,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Deus, em Seu Filho, se há comprazido, / NEle só, nEle só;',anchors:[{pos:1,chord:'F'},{pos:13,chord:'F/A'},{pos:27,chord:'Bb'},{pos:32,chord:'F'},{pos:45,chord:'C'},{pos:54,chord:'F'}]},
+        {lyric:'Mas Sua glória me há repartido, / DEle só, DEle só.',anchors:[{pos:1,chord:'F'},{pos:8,chord:'F/A'},{pos:21,chord:'Bb'},{pos:27,chord:'F'},{pos:39,chord:'C'},{pos:48,chord:'F'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'NEle nós temos um firme guia, / NEle só, nEle só;',anchors:[{pos:0,chord:'F'},{pos:8,chord:'F/A'},{pos:18,chord:'Bb'},{pos:26,chord:'F'},{pos:37,chord:'C'},{pos:46,chord:'F'}]},
+        {lyric:'A noite enche de alegria, / Ele só, Ele só.',anchors:[{pos:0,chord:'F'},{pos:7,chord:'F/A'},{pos:16,chord:'Bb'},{pos:21,chord:'F'},{pos:32,chord:'C'},{pos:40,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   010 — EU TE LOUVO
+========================= */
+
+{
+  id:'010-harpa2',
+  number:'010',
+  title:'EU TE LOUVO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª Estrofe',
+      lines:[
+        {lyric:'Glória a Deus, o Pai Eterno,',anchors:[{pos:0,chord:'Eb'},{pos:22,chord:'Fm'}]},
+        {lyric:'Cujo trono é os céus; ',anchors:[{pos:0,chord:'Bb'},{pos:16,chord:'Eb'}]},
+        {lyric:'o· universo Lhe pertence. ',anchors:[{pos:0,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Glória, sim, ao nosso Deus. ',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Bb'},{pos:23,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Eu te louvo! Eu te! louvo! ',anchors:[{pos:0,chord:'Eb'}]},
+        {lyric:'Oh! Jesus, meu Salvador! ',anchors:[{pos:0,chord:'Eb'},{pos:21,chord:'Bb'}]},
+        {lyric:'Dai-Lhe glórias, ó remidos! ',anchors:[{pos:0,chord:'Eb'}]},
+        {lyric:'Pois Seu sangue limpa o pecador.',anchors:[{pos:10,chord:'Eb'},{pos:24,chord:'Bb'},{pos:29,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª Estrofe',
+      lines:[
+        {lyric:'Glória ao Filho, mui amado,',anchors:[{pos:0,chord:'Eb'},{pos:22,chord:'Fm'}]},
+        {lyric:'Que merece o louvor, ',anchors:[{pos:0,chord:'Bb'},{pos:17,chord:'Eb'}]},
+        {lyric:'Demos glória ao Seu nome, ',anchors:[{pos:0,chord:'Eb'},{pos:20,chord:'Ab'}]},
+        {lyric:'Ao Cordeiro, ao Redentor. ',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Bb'},{pos:21,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª Estrofe',
+      lines:[
+        {lyric:'Demos nós, ao Santo Espírito, ',anchors:[{pos:0,chord:'Eb'},{pos:22,chord:'Fm'}]},
+        {lyric:'Mil louvores por Seu dom; ',anchors:[{pos:0,chord:'Bb'},{pos:22,chord:'Eb'}]},
+        {lyric:'Por Sua graça tão imensa, ',anchors:[{pos:0,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Glória a Ele, Ele é bom! ',anchors:[{pos:1,chord:'Eb'},{pos:14,chord:'Bb'},{pos:21,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª Estrofe',
+      lines:[
+        {lyric:'Glória, glória ao Pai bendito,',anchors:[{pos:0,chord:'Eb'},{pos:25,chord:'Fm'}]},
+        {lyric:'Glória, glória a Jesus; ',anchors:[{pos:0,chord:'Bb'},{pos:20,chord:'Eb'}]},
+        {lyric:'Glória dai ao Santo Espírito, ',anchors:[{pos:0,chord:'Eb'},{pos:22,chord:'Ab'}]},
+        {lyric:'Ao Deus trino, nossa luz. ',anchors:[{pos:0,chord:'Eb'},{pos:15,chord:'Bb'},{pos:22,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   014 — GOZO EM JESUS
+========================= */
+
+{
+  id:'014-harpa2',
+  number:'014',
+  title:'GOZO EM JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://youtu.be/duPreFoiVhI'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://youtu.be/B9T3iCYJfFU'
+    }
+  ],
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Oh! que gozo sinto em Jesus,',anchors:[{pos:0,chord:'Ab'},{pos:19,chord:'Db'},{pos:25,chord:'Ab'}]},
+        {lyric:'Que por mim expirou na cruz;',anchors:[{pos:1,chord:'Eb'},{pos:17,chord:'Ab'}]},
+        {lyric:'A minh’alma deu divina luz, / Glória a meu Jesus!',anchors:[{pos:0,chord:'Ab'},{pos:18,chord:'Db'},{pos:24,chord:'Ab'},{pos:30,chord:'Eb'},{pos:46,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Quanto glória vejo em Jesus,',anchors:[{pos:1,chord:'Ab'},{pos:19,chord:'Eb'}]},
+        {lyric:'Gozo santo e bendita luz,',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Ab'}]},
+        {lyric:'Cujos raios brilham lá na cruz,',anchors:[{pos:0,chord:'Bb'},{pos:20,chord:'Eb'}]},
+        {lyric:'Na qual morreu Jesus.',anchors:[{pos:4,chord:'Bb'},{pos:17,chord:'Eb'}]},
+        {lyric:'Sempre avante quero eu andar,',anchors:[{pos:1,chord:'Ab'},{pos:20,chord:'Db'},{pos:26,chord:'Ab'}]},
+        {lyric:'Té no céu chegar.',anchors:[{pos:0,chord:'Eb'},{pos:14,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Livre do pecado já estou, / Do abismo me retirou,',anchors:[{pos:0,chord:'Ab'},{pos:16,chord:'Db'},{pos:21,chord:'Ab'},{pos:28,chord:'Eb'},{pos:41,chord:'Ab'}]},
+        {lyric:'Sobre a rocha eterna me firmou; / Glória a meu Jesus!',anchors:[{pos:0,chord:'Ab'},{pos:21,chord:'Db'},{pos:28,chord:'Ab'},{pos:34,chord:'Eb'},{pos:49,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Divinal louvor Jesus me deu; / Harmonia que vem do céu;',anchors:[{pos:0,chord:'Ab'},{pos:18,chord:'Db'},{pos:25,chord:'Ab'},{pos:32,chord:'Eb'},{pos:45,chord:'Ab'}]},
+        {lyric:'Cantarei, alegre, Cristo é meu, / Glória a meu Jesus!',anchors:[{pos:0,chord:'Ab'},{pos:18,chord:'Db'},{pos:28,chord:'Ab'},{pos:34,chord:'Eb'},{pos:50,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Esta nova hei de proclamar; / Muitos hão de assim chegar,',anchors:[{pos:0,chord:'Ab'},{pos:18,chord:'Db'},{pos:24,chord:'Ab'},{pos:31,chord:'Eb'},{pos:47,chord:'Ab'}]},
+        {lyric:'E a glória receber, sem par, / Glória a meu Jesus!',anchors:[{pos:0,chord:'Ab'},{pos:16,chord:'Db'},{pos:25,chord:'Ab'},{pos:32,chord:'Eb'},{pos:47,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   015 — CONVERSÃO
+========================= */
+
+{
+  id:'015-harpa2',
+  number:'015',
+  title:'CONVERSÃO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Oh! quão cego andei e perdido vaguei,',anchors:[{pos:11,chord:'G'},{pos:27,chord:'D'}]},
+        {lyric:'Longe, longe do meu Salvador!',anchors:[{pos:28,chord:'G'}]},
+        {lyric:'Mas do céu Ele desceu, e Seu sangue verteu',anchors:[{pos:8,chord:'C'},{pos:31,chord:'G'}]},
+        {lyric:'P\'ra salvar um tão pobre pecador.',anchors:[{pos:8,chord:'Am'},{pos:23,chord:'D'},{pos:32,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Foi na cruz, foi na cruz,',anchors:[{pos:9,chord:'G'}]},
+        {lyric:'Onde um dia eu vi',anchors:[{pos:9,chord:'D'}]},
+        {lyric:'Meu pecado castigado em Jesus;',anchors:[{pos:7,chord:'D'},{pos:28,chord:'G'}]},
+        {lyric:'Foi ali, pela fé, que os olhos abri,',anchors:[{pos:5,chord:'C'},{pos:27,chord:'G'}]},
+        {lyric:'E agora me alegro em Sua luz.',anchors:[{pos:4,chord:'Am'},{pos:13,chord:'D'},{pos:27,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Eu ouvia falar dessa graça sem par,',anchors:[{pos:6,chord:'G'},{pos:23,chord:'D'}]},
+        {lyric:'Que do céu trouxe nosso Jesus;',anchors:[{pos:28,chord:'G'}]},
+        {lyric:'Mas eu surdo me fiz, converter-me não quis',anchors:[{pos:8,chord:'C'},{pos:29,chord:'G'}]},
+        {lyric:'Ao Senhor, que por mim morreu na cruz.',anchors:[{pos:7,chord:'Am'},{pos:21,chord:'D'},{pos:37,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Mas um dia senti meu pecado, e vi ',anchors:[{pos:9,chord:'G'},{pos:33,chord:'D'}]},
+        {lyric:'Sobre mim a espada da lei;',anchors:[{pos:25,chord:'G'}]},
+        {lyric:'Apressado fugi, em Jesus me escondi, ',anchors:[{pos:10,chord:'C'},{pos:35,chord:'G'}]},
+        {lyric:'E abrigo seguro nEle achei.',anchors:[{pos:5,chord:'Am'},{pos:12,chord:'D'},{pos:26,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quão ditoso, então, este meu coração,',anchors:[{pos:11,chord:'G'},{pos:36,chord:'D'}]},
+        {lyric:'Conhecendo o excelso amor',anchors:[{pos:24,chord:'G'}]},
+        {lyric:'Que levou meu Jesus a sofrer lá na cruz; ',anchors:[{pos:11,chord:'C'},{pos:39,chord:'G'}]},
+        {lyric:'P\'ra salvar a um ·tão pobre pecador.',anchors:[{pos:9,chord:'Am'},{pos:24,chord:'D'},{pos:35,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   016 — DESPERTAR PARA O TRABALHO
+========================= */
+
+{
+  id:'016-harpa2',
+  number:'016',
+  title:'DESPERTAR PARA O TRABALHO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  youtubeUrl:'https://youtu.be/GGmeRKC8CO0?list=RDGGmeRKC8CO0',
+  sections:[
+    {
+      label:'1ª Estrofe',
+      lines:[
+        {lyric:'Posso tendo as mãos vazias,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Com Jesus eu me encontrar?',anchors:[{pos:1,chord:'A'},{pos:23,chord:'D'}]},
+        {lyric:'Nada fiz, e vão-se os dias, ',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Que Lhe posso apresentar?',anchors:[{pos:1,chord:'G'},{pos:9,chord:'A'},{pos:21,chord:'D'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Posso tendo as mãos vazias,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Com Jesus, eu me encontrar?',anchors:[{pos:0,chord:'Bm'},{pos:17,chord:'E'},{pos:23,chord:'A'}]},
+        {lyric:'Quantas almas poderia',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Ao Senhor apresentar?',anchors:[{pos:0,chord:'G'},{pos:5,chord:'G/A'},{pos:12,chord:'A'},{pos:18,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª Estrofe',
+      lines:[
+        {lyric:'Não mais temerei a morte;',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Vencerei por salvo estar;',anchors:[{pos:1,chord:'A'},{pos:22,chord:'D'}]},
+        {lyric:'Qual será a minha sorte,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Se no céu vazio entrar?',anchors:[{pos:0,chord:'G'},{pos:7,chord:'A'},{pos:19,chord:'D'}]}
+      ]
+    },
+    {
+      label:'3ª Estrofe',
+      lines:[
+        {lyric:'No celeste lar entrando,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Como irei ao Salvador?',anchors:[{pos:1,chord:'A'},{pos:19,chord:'D'}]},
+        {lyric:'Quantas almas irei levando,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Para meu fiel Senhor?',anchors:[{pos:0,chord:'G'},{pos:6,chord:'A'},{pos:18,chord:'D'}]}
+      ]
+    },
+    {
+      label:'4ª Estrofe',
+      lines:[
+        {lyric:'Do pecado, preso em elos,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Passei anos em vão labor;',anchors:[{pos:1,chord:'A'},{pos:22,chord:'D'}]},
+        {lyric:'Quem me dera reavê-los,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Pra servir ao meu Senhor.',anchors:[{pos:1,chord:'G'},{pos:9,chord:'A'},{pos:23,chord:'D'}]}
+      ]
+    },
+    {
+      label:'5ª Estrofe',
+      lines:[
+        {lyric:'Despertemos, já é dia;',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Trabalhemos, com fervor;',anchors:[{pos:1,chord:'A'},{pos:21,chord:'D'}]},
+        {lyric:'E levemos, com alegria,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Muitas almas ao Senhor.',anchors:[{pos:1,chord:'G'},{pos:7,chord:'A'},{pos:20,chord:'D'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   020 — OLHAI P’RA O CORDEIRO DE DEUS
+========================= */
+
+{
+  id:'020-harpa2',
+  number:'020',
+  title:'OLHAI P’RA O CORDEIRO DE DEUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Livres de pecado vós quereis ficar?',anchors:[{pos:0,chord:'F'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:0,chord:'F'},{pos:27,chord:'C'}]},
+        {lyric:'Ele morto foi na cruz, p’ra vos salvar,',anchors:[{pos:0,chord:'F'},{pos:35,chord:'Dm'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:2,chord:'C'},{pos:26,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Olhai p’ra o Cordeiro de Deus,',anchors:[{pos:3,chord:'F'},{pos:26,chord:'C'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus,',anchors:[{pos:3,chord:'C'},{pos:27,chord:'F'}]},
+        {lyric:'Porque só Ele vos pode salvar,',anchors:[{pos:1,chord:'F'},{pos:19,chord:'Bb'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:3,chord:'C'},{pos:26,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Se estais tentados, em hesitação,',anchors:[{pos:0,chord:'F'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:0,chord:'F'},{pos:26,chord:'C'}]},
+        {lyric:'Ele encherá o vosso coração.',anchors:[{pos:0,chord:'F'},{pos:24,chord:'Dm'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:3,chord:'C'},{pos:26,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Se estais cansados e sem mais vigor,',anchors:[{pos:0,chord:'F'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:0,chord:'F'},{pos:26,chord:'C'}]},
+        {lyric:'Ele vos quer dar Seu divinal amor,',anchors:[{pos:0,chord:'F'},{pos:30,chord:'Dm'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:3,chord:'C'},{pos:26,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Se na vossa senda sombras vêm cair,',anchors:[{pos:0,chord:'F'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:3,chord:'F'},{pos:26,chord:'C'}]},
+        {lyric:'Ele, com Sua graça, tudo quer suprir.',anchors:[{pos:0,chord:'F'},{pos:33,chord:'Dm'}]},
+        {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:3,chord:'C'},{pos:26,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   026 — A FORMOSA JERUSALÉM
+========================= */
+
+{
+  id:'026-harpa2',
+  number:'026',
+  title:'A FORMOSA JERUSALÉM',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quão glorioso, cristão, é pensares,',anchors:[{pos:10,chord:'C'},{pos:20,chord:'G'},{pos:30,chord:'C'}]},
+        {lyric:'Na cidade que não tem igual,',anchors:[{pos:6,chord:'C'},{pos:25,chord:'G'}]},
+        {lyric:'Onde os muros são de puro jaspe,',anchors:[{pos:9,chord:'G'}]},
+        {lyric:'E as ruas de ouro e cristal;',anchors:[{pos:25,chord:'C'}]},
+        {lyric:'Pensa como será glorioso,',anchors:[{pos:6,chord:'C'},{pos:13,chord:'G'},{pos:21,chord:'C'}]},
+        {lyric:'Ver-se a triunfal multidão,',anchors:[{pos:7,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'Que cantando, aguarda a chegada,',anchors:[{pos:8,chord:'F'},{pos:28,chord:'C'}]},
+        {lyric:'Dos que vencem a tribulação.',anchors:[{pos:9,chord:'G'},{pos:25,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Pensa como será glorioso,',anchors:[{pos:7,chord:'C'},{pos:14,chord:'G'},{pos:21,chord:'C'}]},
+        {lyric:'Ver o rio da vida e luz,',anchors:[{pos:6,chord:'C'},{pos:21,chord:'G'}]},
+        {lyric:'Cujas margens juncadas de lírios,',anchors:[{pos:7,chord:'G'}]},
+        {lyric:'São a glória de nosso Jesus;',anchors:[{pos:25,chord:'C'}]},
+        {lyric:'Haverá lá perpétua aurora,',anchors:[{pos:5,chord:'C'},{pos:14,chord:'G'},{pos:22,chord:'C'}]},
+        {lyric:'Pois Deus mesmo a alumiará;',anchors:[{pos:6,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'E o Cordeiro, com Sua esposa,',anchors:[{pos:7,chord:'F'},{pos:25,chord:'C'}]},
+        {lyric:'Noite e dia resplandecerá.',anchors:[{pos:8,chord:'G'},{pos:23,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Pensa na celestial melodia,',anchors:[{pos:6,chord:'C'},{pos:16,chord:'G'},{pos:24,chord:'C'}]},
+        {lyric:'Que a terra encherá, de Beulá;',anchors:[{pos:6,chord:'C'},{pos:27,chord:'G'}]},
+        {lyric:'E das harpas a doce harmonia,',anchors:[{pos:7,chord:'G'}]},
+        {lyric:'Ao passar o Jordão se ouvirá.',anchors:[{pos:26,chord:'C'}]},
+        {lyric:'Mesmo em dores que levam à morte,',anchors:[{pos:10,chord:'C'},{pos:19,chord:'G'},{pos:28,chord:'C'}]},
+        {lyric:'Sê constante, não voltes atrás,',anchors:[{pos:7,chord:'C'},{pos:28,chord:'F'}]},
+        {lyric:'Tua herança, tua eterna sorte,',anchors:[{pos:6,chord:'F'},{pos:25,chord:'C'}]},
+        {lyric:'É Jesus, o Fiel, o Veraz.',anchors:[{pos:4,chord:'G'},{pos:22,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Se é glorioso pensar nas grandezas,',anchors:[{pos:10,chord:'C'},{pos:18,chord:'G'},{pos:29,chord:'C'}]},
+        {lyric:'Nos prazeres que acodem aqui,',anchors:[{pos:5,chord:'C'},{pos:26,chord:'G'}]},
+        {lyric:'Qual será desfrutar as riquezas,',anchors:[{pos:7,chord:'G'}]},
+        {lyric:'Que esperam os salvos, ali?',anchors:[{pos:24,chord:'C'}]},
+        {lyric:'Os encantos do mundo não podem,',anchors:[{pos:5,chord:'C'},{pos:16,chord:'G'},{pos:25,chord:'C'}]},
+        {lyric:'Ofuscar essa glória dalém;',anchors:[{pos:5,chord:'C'},{pos:23,chord:'F'}]},
+        {lyric:'Não almejas viver, ó amigo,',anchors:[{pos:7,chord:'F'},{pos:23,chord:'C'}]},
+        {lyric:'Nessa formosa Jerusalém?',anchors:[{pos:6,chord:'G'},{pos:21,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   033 — COM TUA MÃO SEGURA
+========================= */
+
+{
+  id:'033-harpa2',
+  number:'033',
+  title:'COM TUA MÃO SEGURA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Com Tua mão, segura bem a minha,',anchors:[{pos:1,chord:'Ab'},{pos:6,chord:'Db/Ab'},{pos:15,chord:'Ab'},{pos:27,chord:'Eb'}]},
+        {lyric:'Pois eu tão fraco sou, ó Salvador!',anchors:[{pos:1,chord:'Eb'},{pos:18,chord:'Bb'},{pos:31,chord:'Eb'}]},
+        {lyric:'Que não me atrevo a dar nem um só passo',anchors:[{pos:0,chord:'Ab'},{pos:11,chord:'Db/Ab'},{pos:21,chord:'Ab'},{pos:35,chord:'Eb'}]},
+        {lyric:'Sem Teu amparo, meu Jesus Senhor!',anchors:[{pos:0,chord:'Ab/C'},{pos:10,chord:'Db'},{pos:17,chord:'Eb'},{pos:30,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Com Tua mão, segura bem a minha,',anchors:[{pos:0,chord:'Ab'},{pos:6,chord:'Db/Ab'},{pos:16,chord:'Ab'},{pos:27,chord:'Eb'}]},
+        {lyric:'E mais e mais unido a Ti, Jesus.',anchors:[{pos:0,chord:'Eb'},{pos:15,chord:'Bb'},{pos:28,chord:'Eb'}]},
+        {lyric:'Ó traze-me, que nunca me desvie',anchors:[{pos:0,chord:'Ab'},{pos:7,chord:'Db/Ab'},{pos:16,chord:'Ab'},{pos:28,chord:'Eb'}]},
+        {lyric:'De Ti, Senhor, a minha vida e luz!',anchors:[{pos:0,chord:'Ab/C'},{pos:10,chord:'Db'},{pos:17,chord:'Eb'},{pos:31,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Com Tua mão, segura bem a minha,',anchors:[{pos:0,chord:'Ab'},{pos:6,chord:'Db/Ab'},{pos:15,chord:'Ab'},{pos:27,chord:'Eb'}]},
+        {lyric:'E, pelo mundo, alegre seguirei;',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Bb'},{pos:27,chord:'Eb'}]},
+        {lyric:'Mesmo onde as sombras caem mais escuras',anchors:[{pos:0,chord:'Ab'},{pos:13,chord:'Db/Ab'},{pos:22,chord:'Ab'},{pos:34,chord:'Eb'}]},
+        {lyric:'Teu rosto vendo, nada temerei.',anchors:[{pos:0,chord:'Ab/C'},{pos:10,chord:'Db'},{pos:17,chord:'Eb'},{pos:26,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'E, se chegar à beira desse rio,',anchors:[{pos:0,chord:'Ab'},{pos:8,chord:'Db/Ab'},{pos:15,chord:'Ab'},{pos:27,chord:'Eb'}]},
+        {lyric:'Que Tu por mim quiseste atravessar,',anchors:[{pos:1,chord:'Eb'},{pos:18,chord:'Bb'},{pos:31,chord:'Eb'}]},
+        {lyric:'Com Tua mão segura bem a minha,',anchors:[{pos:1,chord:'Ab'},{pos:6,chord:'Db/Ab'},{pos:14,chord:'Ab'},{pos:26,chord:'Eb'}]},
+        {lyric:'E sobre a morte eu hei de triunfar.',anchors:[{pos:0,chord:'Ab/C'},{pos:10,chord:'Db'},{pos:19,chord:'Eb'},{pos:31,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Quando voltares esses céus rompendo,',anchors:[{pos:1,chord:'Ab'},{pos:8,chord:'Db/Ab'},{pos:16,chord:'Ab'},{pos:30,chord:'Eb'}]},
+        {lyric:'segura bem a minha mão, Senhor,',anchors:[{pos:0,chord:'Eb'},{pos:13,chord:'Bb'},{pos:28,chord:'Eb'}]},
+        {lyric:'E, meu Jesus, ó leva-me contigo,',anchors:[{pos:0,chord:'Ab'},{pos:8,chord:'Db/Ab'},{pos:16,chord:'Ab'},{pos:27,chord:'Eb'}]},
+        {lyric:'Para onde eu goze Teu eterno amor.',anchors:[{pos:0,chord:'Ab/C'},{pos:13,chord:'Db'},{pos:18,chord:'Eb'},{pos:30,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   036 — O EXILADO
+========================= */
+
+{
+  id:'036-harpa2',
+  number:'036',
+  title:'O EXILADO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Da linda pátria estou bem longe; / Cansado estou;',anchors:[{pos:0,chord:'D'},{pos:26,chord:'G'},{pos:36,chord:'D'},{pos:46,chord:'A'}]},
+        {lyric:'Eu tenho de Jesus saudade, / Oh, quando é que eu vou?',anchors:[{pos:0,chord:'D'},{pos:21,chord:'G'},{pos:28,chord:'D/A'},{pos:39,chord:'A'},{pos:50,chord:'D'}]},
+        {lyric:'Passarinhos, belas flores, / Querem me encantar;',anchors:[{pos:1,chord:'A'},{pos:14,chord:'D'},{pos:31,chord:'G'},{pos:45,chord:'D'}]},
+        {lyric:'São vãos terrestres esplendores, / Mas contemplo o meu lar.',anchors:[{pos:1,chord:'D'},{pos:27,chord:'G'},{pos:35,chord:'D/A'},{pos:46,chord:'A'},{pos:56,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Jesus me deu a Sua promessa; / Me vem buscar;',anchors:[{pos:0,chord:'D'},{pos:23,chord:'G'},{pos:31,chord:'D'},{pos:42,chord:'A'}]},
+        {lyric:'Meu coração está com pressa, / Eu quero já voar.',anchors:[{pos:1,chord:'D'},{pos:22,chord:'G'},{pos:31,chord:'D/A'},{pos:40,chord:'A'},{pos:45,chord:'D'}]},
+        {lyric:'Meus pecados foram muitos, / Mui culpado sou;',anchors:[{pos:1,chord:'A'},{pos:14,chord:'D'},{pos:30,chord:'G'},{pos:42,chord:'D'}]},
+        {lyric:'Porém, Seu sangue põe-me limpo; / Eu para pátria vou.',anchors:[{pos:0,chord:'D'},{pos:25,chord:'G'},{pos:33,chord:'D/A'},{pos:42,chord:'A'},{pos:50,chord:'D'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Qual filho de seu lar saudoso, / Eu quero ir;',anchors:[{pos:1,chord:'D'},{pos:25,chord:'G'},{pos:33,chord:'D'},{pos:42,chord:'A'}]},
+        {lyric:'Qual passarinho para o ninho, / P’ra os braços Seus fugir;',anchors:[{pos:1,chord:'D'},{pos:23,chord:'G'},{pos:35,chord:'D/A'},{pos:48,chord:'A'},{pos:55,chord:'D'}]},
+        {lyric:'É fiel - Sua vinda é certa, / Quando... Eu não sei.',anchors:[{pos:0,chord:'A'},{pos:13,chord:'D'},{pos:31,chord:'G'},{pos:48,chord:'D'}]},
+        {lyric:'Mas Ele manda estar alerta; / Do exílio voltarei.',anchors:[{pos:1,chord:'D'},{pos:22,chord:'G'},{pos:29,chord:'D/A'},{pos:40,chord:'A'},{pos:46,chord:'D'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Sua vinda aguardo eu cantando; / Meu lar no céu;',anchors:[{pos:0,chord:'D'},{pos:24,chord:'G'},{pos:34,chord:'D'},{pos:45,chord:'A'}]},
+        {lyric:'Seus passos hei de ouvir soando / Além do escuro véu.',anchors:[{pos:0,chord:'D'},{pos:26,chord:'G'},{pos:33,chord:'D/A'},{pos:44,chord:'A'},{pos:50,chord:'D'}]},
+        {lyric:'Passarinhos, belas flores, / Querem me encantar;',anchors:[{pos:0,chord:'A'},{pos:14,chord:'D'},{pos:31,chord:'G'},{pos:45,chord:'D'}]},
+        {lyric:'São vãos terrestres esplendores, / Mas contemplo o meu lar.',anchors:[{pos:1,chord:'D'},{pos:27,chord:'G'},{pos:35,chord:'D/A'},{pos:45,chord:'A'},{pos:55,chord:'D'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   037 — CRISTO P’RA MIM
+========================= */
+
+{
+  id:'037-harpa2',
+  number:'037',
+  title:'CRISTO P’RA MIM',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  youtubeUrl:'https://youtu.be/Lsqhl3oGFXs?list=RDLsqhl3oGFXs',
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Oh! que descanso em Jesus encontrei!',anchors:[{pos:0,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:13,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'Oh! que tesouros infindos achei!',anchors:[{pos:0,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:0,chord:'Ab'},{pos:13,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'’Escolham os outros o mundo p’ra si:',anchors:[{pos:2,chord:'Eb'},{pos:32,chord:'Ab'}]},
+        {lyric:'Busquem riquezas, delícias aqui;',anchors:[{pos:0,chord:'Eb'},{pos:29,chord:'Ab'}]},
+        {lyric:'Eu ’scolherei, ó Jesus, sempre a Ti!',anchors:[{pos:0,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:12,chord:'Eb'},{pos:30,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Quer na aflição, na doença ou na dor:',anchors:[{pos:1,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:13,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'Quer na saúde, na força ou vigor;',anchors:[{pos:1,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:13,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'Sempre ao meu lado p’ra me socorrer,',anchors:[{pos:1,chord:'Eb'},{pos:32,chord:'Ab'}]},
+        {lyric:'Com Seu amor, sim, e com Seu poder;',anchors:[{pos:0,chord:'Eb'},{pos:31,chord:'Ab'}]},
+        {lyric:'Em cada transe pronto a me valer;',anchors:[{pos:0,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:13,chord:'Eb'},{pos:30,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'No dia amargo da perseguição:',anchors:[{pos:0,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:13,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'Nas duras provas e na tentação:',anchors:[{pos:1,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:13,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'Ele, o pecado e o mundo venceu',anchors:[{pos:0,chord:'Eb'},{pos:27,chord:'Ab'}]},
+        {lyric:'Quando, por mim, no Calvário morreu;',anchors:[{pos:1,chord:'Eb'},{pos:32,chord:'Ab'}]},
+        {lyric:'E da vitória a certeza me deu;',anchors:[{pos:0,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:0,chord:'Ab'},{pos:12,chord:'Eb'},{pos:30,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quando no vale da morte eu entrar,',anchors:[{pos:1,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:12,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'Quando perante meu Deus m’encontrar:',anchors:[{pos:1,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:12,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'Só no Teu sangue confio, Senhor,',anchors:[{pos:0,chord:'Eb'},{pos:28,chord:'Ab'}]},
+        {lyric:'Só no Teu sempre imutável amor!',anchors:[{pos:0,chord:'Eb'},{pos:28,chord:'Ab'}]},
+        {lyric:'Inda outra vez cantarei, Salvador:',anchors:[{pos:0,chord:'Ab'}]},
+        {lyric:'Cristo p’ra mim! Cristo p’ra mim!',anchors:[{pos:1,chord:'Ab'},{pos:12,chord:'Eb'},{pos:30,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   039 — ALVO MAIS QUE A NEVE
+========================= */
+
+{
+  id:'039-harpa2',
+  number:'039',
+  title:'ALVO MAIS QUE A NEVE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Bendito seja o Cordeiro, / Que na cruz por nós padeceu!',anchors:[{pos:2,chord:'D'},{pos:36,chord:'A'}]},
+        {lyric:'Bendito seja o Seu sangue, / Que por nós, ali Ele verteu!',anchors:[{pos:1,chord:'D'},{pos:38,chord:'G'},{pos:45,chord:'A'},{pos:54,chord:'D'}]},
+        {lyric:'Eis nesse sangue lavados, / Com roupas que tão alvas são,',anchors:[{pos:0,chord:'G'},{pos:19,chord:'D'},{pos:29,chord:'G'},{pos:40,chord:'E'},{pos:54,chord:'A'}]},
+        {lyric:'Os pecadores remidos, / Que perante seu Deus já estão!',anchors:[{pos:0,chord:'D'},{pos:31,chord:'G'},{pos:41,chord:'A'},{pos:51,chord:'D'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Alvo mais que a neve!',anchors:[{pos:0,chord:'D'},{pos:17,chord:'A'}]},
+        {lyric:'Alvo mais que a neve!',anchors:[{pos:0,chord:'A'},{pos:17,chord:'D'}]},
+        {lyric:'Sim, nesse sangue lavado,',anchors:[{pos:1,chord:'D'},{pos:20,chord:'G'}]},
+        {lyric:'Mais alvo que a neve serei.',anchors:[{pos:4,chord:'D/A'},{pos:17,chord:'A'},{pos:23,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Quão espinhosa a coroa / Que Jesus por nós suportou!',anchors:[{pos:1,chord:'D'},{pos:32,chord:'A'}]},
+        {lyric:'Oh! Quão profundas as chagas, / Que nos provaram quanto Ele amou!',anchors:[{pos:0,chord:'D'},{pos:41,chord:'G'},{pos:53,chord:'A'},{pos:62,chord:'D'}]},
+        {lyric:'Eis nessas chagas pureza / Para o maior pecador!',anchors:[{pos:0,chord:'G'},{pos:20,chord:'D'},{pos:28,chord:'G'},{pos:37,chord:'E'},{pos:45,chord:'A'}]},
+        {lyric:'Pois que mais alvo que a neve, / O Teu sangue nos torna, Senhor!',anchors:[{pos:1,chord:'D'},{pos:40,chord:'G'},{pos:50,chord:'A'},{pos:61,chord:'D'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Se nós a Ti confessarmos, / E seguirmos na Tua luz,',anchors:[{pos:0,chord:'D'},{pos:34,chord:'A'}]},
+        {lyric:'Tu não somente perdoas, / Purificas também, ó Jesus;',anchors:[{pos:0,chord:'D'},{pos:30,chord:'G'},{pos:40,chord:'A'},{pos:49,chord:'D'}]},
+        {lyric:'Sim, e de todo o pecado! / Que maravilha de amor!',anchors:[{pos:0,chord:'G'},{pos:20,chord:'D'},{pos:28,chord:'G'},{pos:35,chord:'E'},{pos:46,chord:'A'}]},
+        {lyric:'Pois que mais alvo que a neve, / O Teu sangue nos torna, Senhor.',anchors:[{pos:1,chord:'D'},{pos:39,chord:'G'},{pos:50,chord:'A'},{pos:61,chord:'D'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   042 — SAUDAI JESUS
+========================= */
+
+{
+  id:'042-harpa2',
+  number:'042',
+  title:'SAUDAI JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  youtubeUrl:'https://youtu.be/Qi5GniH3qjA?list=RDQi5GniH3qjA',
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Saudai o nome de Jesus!',anchors:[{pos:3,chord:'Ab'},{pos:12,chord:'Db'},{pos:15,chord:'Eb'},{pos:20,chord:'Ab'}]},
+        {lyric:'Arcanjos, vos prostrai; / Arcanjos, vos prostrai;',anchors:[{pos:2,chord:'Eb'},{pos:19,chord:'Ab'},{pos:28,chord:'Db'},{pos:36,chord:'Eb'},{pos:45,chord:'Ab'}]},
+        {lyric:'Ao Filho do eterno Deus,',anchors:[{pos:3,chord:'Ab'},{pos:11,chord:'Db'},{pos:14,chord:'Eb'},{pos:20,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Com gló-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ória,',anchors:[{pos:4,chord:'Db'},{pos:13,chord:'Ab'},{pos:21,chord:'Eb'}]},
+        {lyric:'Glória, glória glória, ',anchors:[{pos:1,chord:'Db'},{pos:9,chord:'Eb'},{pos:15,chord:'Ab'}]},
+        {lyric:'Com gló-ó-ória, coroai!',anchors:[{pos:11,chord:'Db'},{pos:16,chord:'Eb'},{pos:20,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Ó escolhida geração',anchors:[{pos:1,chord:'Ab'},{pos:10,chord:'Db'},{pos:13,chord:'Eb'},{pos:17,chord:'Ab'}]},
+        {lyric:'Do bom eterno Pai, / Do bom eterno Pai;',anchors:[{pos:3,chord:'Eb'},{pos:14,chord:'Ab'},{pos:24,chord:'Db'},{pos:29,chord:'Eb'},{pos:35,chord:'Ab'}]},
+        {lyric:'Ao grande autor da salvação,',anchors:[{pos:3,chord:'Ab'},{pos:17,chord:'Db'},{pos:20,chord:'Eb'},{pos:24,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Ó perdoados, cujo amor',anchors:[{pos:2,chord:'Ab'},{pos:10,chord:'Db'},{pos:14,chord:'Eb'},{pos:20,chord:'Ab'}]},
+        {lyric:'Bem triunfante vai, / Bem triunfante vai,',anchors:[{pos:4,chord:'Eb'},{pos:15,chord:'Ab'},{pos:26,chord:'Db'},{pos:31,chord:'Eb'},{pos:37,chord:'Ab'}]},
+        {lyric:'Ao Deus Varão, Conquistador,',anchors:[{pos:3,chord:'Ab'},{pos:17,chord:'Db'},{pos:19,chord:'Eb'},{pos:24,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Ó raças, tribos e nações,',anchors:[{pos:1,chord:'Ab'},{pos:13,chord:'Db'},{pos:16,chord:'Eb'},{pos:20,chord:'Ab'}]},
+        {lyric:'Ao Rei dos reis honrai! / Ao Rei dos reis honrai!',anchors:[{pos:3,chord:'Eb'},{pos:19,chord:'Ab'},{pos:29,chord:'Db'},{pos:37,chord:'Eb'},{pos:45,chord:'Ab'}]},
+        {lyric:'A quem quebrou vossos grilhões,',anchors:[{pos:3,chord:'Ab'},{pos:17,chord:'Db'},{pos:20,chord:'Eb'},{pos:27,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   046 — UM PENDÃO REAL
+========================= */
+
+{
+  id:'046-harpa2',
+  number:'046',
+  title:'UM PENDÃO REAL',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Um pendão real vos entregou o Rei / A vós, soldados Seus;',anchors:[{pos:6,chord:'Bb'},{pos:39,chord:'F'},{pos:52,chord:'Bb'}]},
+        {lyric:'Corajosos, pois, em tudo o defendei, / Marchando para os céus.',anchors:[{pos:3,chord:'Bb'},{pos:43,chord:'C'},{pos:58,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Com valor! Sem temor!',anchors:[{pos:7,chord:'F'},{pos:17,chord:'Bb'}]},
+        {lyric:'Por Cristo prontos a sofrer!',anchors:[{pos:4,chord:'Eb'},{pos:12,chord:'Bb'},{pos:24,chord:'F'}]},
+        {lyric:'Bem alto erguei o Seu pendão,',anchors:[{pos:3,chord:'Bb'},{pos:18,chord:'Eb'}]},
+        {lyric:'Firmes sempre, até morrer!',anchors:[{pos:0,chord:'Bb/F'},{pos:16,chord:'F'},{pos:22,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Eis formados já os negros batalhões / Do grande usurpador!',anchors:[{pos:7,chord:'Bb'},{pos:42,chord:'F'},{pos:54,chord:'Bb'}]},
+        {lyric:'Declarai-vos, hoje, bravos campeões; / Avante sem temor.',anchors:[{pos:5,chord:'Bb'},{pos:40,chord:'C'},{pos:53,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Quem receio sente no seu coração, / E fraco se mostrar,',anchors:[{pos:7,chord:'Bb'},{pos:39,chord:'F'},{pos:51,chord:'Bb'}]},
+        {lyric:'Não receberá o eterno galardão, / Que Cristo tem p’ra dar.',anchors:[{pos:5,chord:'Bb'},{pos:39,chord:'C'},{pos:55,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Pois sejamos, todos, a Jesus leais, / E a Seu real pendão;',anchors:[{pos:6,chord:'Bb'},{pos:43,chord:'F'},{pos:55,chord:'Bb'}]},
+        {lyric:'Os que na batalha sempre são fiéis, / Com Ele reinarão.',anchors:[{pos:6,chord:'Bb'},{pos:41,chord:'C'},{pos:51,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   048 — O DIA DO TRIUNFO DE JESUS
+========================= */
+
+{
+  id:'048-harpa2',
+  number:'048',
+  title:'O DIA DO TRIUNFO DE JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quando lá do céu desçendo, / para os Seus, Jesus voltar,',anchors:[{pos:6,chord:'Ab'},{pos:37,chord:'Db'},{pos:52,chord:'Ab'}]},
+        {lyric:'E o clarim de Deus a todos proclamar,',anchors:[{pos:7,chord:'Ab'},{pos:33,chord:'Eb'}]},
+        {lyric:'Que chegou o grande dia / do triunfar do meu Rei,',anchors:[{pos:7,chord:'Ab'},{pos:32,chord:'Db'},{pos:45,chord:'Ab'}]},
+        {lyric:'Eu, por Sua imensa graça, lá estarei.',anchors:[{pos:8,chord:'Ab'},{pos:19,chord:'Eb'},{pos:33,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Quando enfim, chegar o dia',anchors:[{pos:9,chord:'Ab'}]},
+        {lyric:'Do triunfar do meu Rei,',anchors:[{pos:6,chord:'Eb'}]},
+        {lyric:'Quando enfim, chegar o dia,',anchors:[{pos:9,chord:'Ab'},{pos:23,chord:'Db'}]},
+        {lyric:'Pela graça de Jesus eu lá estarei!',anchors:[{pos:3,chord:'Bb/Eb'},{pos:16,chord:'Eb'},{pos:30,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Nesse dia, quando os mortos / hão de a voz de Cristo ouvir,',anchors:[{pos:6,chord:'Ab'},{pos:39,chord:'Db'},{pos:55,chord:'Ab'}]},
+        {lyric:'E dos seus sepulcros hão de ressurgir,',anchors:[{pos:6,chord:'Ab'},{pos:33,chord:'Eb'}]},
+        {lyric:'Os remidos reunidos, logo aclamarão seu Rei,',anchors:[{pos:5,chord:'Ab'},{pos:27,chord:'Db'},{pos:40,chord:'Ab'}]},
+        {lyric:'E, por Sua imensa graça, lá estarei.',anchors:[{pos:7,chord:'Ab'},{pos:18,chord:'Eb'},{pos:32,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Pelo mundo, rejeitado foi, Jesus, meu Salvador.',anchors:[{pos:5,chord:'Ab'},{pos:29,chord:'Db'},{pos:43,chord:'Ab'}]},
+        {lyric:'Desprezaram, insultaram meu Senhor,',anchors:[{pos:6,chord:'Ab'},{pos:31,chord:'Eb'}]},
+        {lyric:'Mas, faustoso, vem o dia / do triunfar do meu Rei,',anchors:[{pos:9,chord:'Ab'},{pos:33,chord:'Db'},{pos:46,chord:'Ab'}]},
+        {lyric:'E, por Sua imensa graça, lá estarei.',anchors:[{pos:7,chord:'Ab'},{pos:19,chord:'Eb'},{pos:32,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Em mim mesmo, nada tenho / em que possa confiar,',anchors:[{pos:7,chord:'Ab'},{pos:34,chord:'Db'},{pos:45,chord:'Ab'}]},
+        {lyric:'Mas Jesus morreu na cruz p’ra me salvar;',anchors:[{pos:6,chord:'Ab'},{pos:36,chord:'Eb'}]},
+        {lyric:'Tão somente nEle espero, / sim, e sempre esperarei,',anchors:[{pos:6,chord:'Ab'},{pos:34,chord:'Db'},{pos:47,chord:'Ab'}]},
+        {lyric:'Pois, por Sua imensa graça, lá estarei.',anchors:[{pos:10,chord:'Ab'},{pos:22,chord:'Eb'},{pos:35,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   061 — DEUS TOMARÁ CONTA DE TI
+========================= */
+
+{
+  id:'061-harpa2',
+  number:'061',
+  title:'DEUS TOMARÁ CONTA DE TI',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Em todo o tempo, irmão, o Senhor / Tomará conta de ti.',anchors:[{pos:0,chord:'Bb'},{pos:10,chord:'Eb'},{pos:20,chord:'Bb'},{pos:35,chord:'Bb'},{pos:43,chord:'F'},{pos:50,chord:'Bb'}]},
+        {lyric:'Cristo, que fala de vida e amor, / Tomará conta de ti.',anchors:[{pos:1,chord:'Bb'},{pos:12,chord:'Eb'},{pos:20,chord:'Bb'},{pos:35,chord:'F'},{pos:51,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Deus tomará conta de ti,',anchors:[{pos:1,chord:'Bb'}]},
+        {lyric:'Deus tomará conta de ti,',anchors:[{pos:1,chord:'F'}]},
+        {lyric:'NEle descansa, sempre aqui,',anchors:[{pos:0,chord:'Bb'},{pos:16,chord:'Eb'}]},
+        {lyric:'Pois tem cuidado Deus, de ti.',anchors:[{pos:0,chord:'Bb/F'},{pos:18,chord:'F'},{pos:25,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Em toda prova, irmão, o Senhor / Tomará conta de ti.',anchors:[{pos:0,chord:'Bb'},{pos:8,chord:'Eb'},{pos:18,chord:'Bb'},{pos:33,chord:'Bb'},{pos:41,chord:'F'},{pos:48,chord:'Bb'}]},
+        {lyric:'Cristo, que é teu amado Pastor, / Tomará conta de ti.',anchors:[{pos:1,chord:'Bb'},{pos:11,chord:'Eb'},{pos:19,chord:'Bb'},{pos:34,chord:'F'},{pos:49,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Em toda parte, irmão, o Senhor / Tomará conta de ti.',anchors:[{pos:0,chord:'Bb'},{pos:8,chord:'Eb'},{pos:18,chord:'Bb'},{pos:32,chord:'Bb'},{pos:41,chord:'F'},{pos:48,chord:'Bb'}]},
+        {lyric:'Cristo, que nos dá poder e valor, / Tomará conta de ti.',anchors:[{pos:1,chord:'Bb'},{pos:12,chord:'Eb'},{pos:21,chord:'Bb'},{pos:36,chord:'F'},{pos:51,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Chegando a morte, irmão, o Senhor / Tomará conta de ti.',anchors:[{pos:1,chord:'Bb'},{pos:12,chord:'Eb'},{pos:21,chord:'Bb'},{pos:35,chord:'Bb'},{pos:44,chord:'F'},{pos:51,chord:'Bb'}]},
+        {lyric:'Cristo será teu fiel condutor: / Tomará conta de ti.',anchors:[{pos:1,chord:'Bb'},{pos:9,chord:'Eb'},{pos:17,chord:'Bb'},{pos:34,chord:'F'},{pos:48,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   063 — ACORDAI, ACORDAI
+========================= */
+
+{
+  id:'063-harpa2',
+  number:'063',
+  title:'ACORDAI, ACORDAI',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  youtubeUrl:'https://youtu.be/CbynIQ2AFxs?list=RDCbynIQ2AFxs',
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Eis marchamos para aquele bom país,',anchors:[{pos:8,chord:'Ab'},{pos:20,chord:'Bbm'}]},
+        {lyric:'Onde o crente (sim, é Cristo quem o diz),',anchors:[{pos:8,chord:'Eb'},{pos:23,chord:'Ab'}]},
+        {lyric:'Com seu Salvador, p’ra sempre ali feliz,',anchors:[{pos:8,chord:'Ab'},{pos:22,chord:'Bbm'}]},
+        {lyric:'Vai com Ele descansar.',anchors:[{pos:7,chord:'Eb'},{pos:18,chord:'Ab'}]},
+        {lyric:'Trabalhemos, pois, com zelo e com vigor,',anchors:[{pos:6,chord:'Ab'},{pos:22,chord:'Bbm'}]},
+        {lyric:'Constrangidos pelo Seu imenso amor;',anchors:[{pos:8,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Trabalhemos pelo nosso Salvador:',anchors:[{pos:6,chord:'Ab'},{pos:16,chord:'Bbm'}]},
+        {lyric:'Eis que a vida vai findar!',anchors:[{pos:9,chord:'Eb'},{pos:22,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Acordai! Acordai! Despertai! Despertai!',anchors:[{pos:4,chord:'Ab'},{pos:24,chord:'Eb'},{pos:36,chord:'Ab'}]},
+        {lyric:'E cantai! Sim, cantai! O Senhor não tardará.',anchors:[{pos:6,chord:'Ab'},{pos:28,chord:'Bb'},{pos:41,chord:'Eb'}]},
+        {lyric:'Eis marchamos para aquele bom país,',anchors:[{pos:8,chord:'Ab'},{pos:20,chord:'Bbm'}]},
+        {lyric:'Onde o crente (sim, é Cristo quem o diz),',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'Com seu Salvador, p’ra sempre ali feliz,',anchors:[{pos:8,chord:'Ab'},{pos:22,chord:'Bbm'}]},
+        {lyric:'Vai com Ele descansar.',anchors:[{pos:7,chord:'Eb'},{pos:18,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Eis conosco nosso insigne Capitão,',anchors:[{pos:6,chord:'Ab'},{pos:18,chord:'Bbm'}]},
+        {lyric:'Que nos assegura eterna salvação!',anchors:[{pos:8,chord:'Eb'},{pos:18,chord:'Ab'}]},
+        {lyric:'Eis da santa fé, o invicto pavilhão!',anchors:[{pos:7,chord:'Ab'},{pos:20,chord:'Bbm'}]},
+        {lyric:'Vamos, vamos trabalhar!',anchors:[{pos:7,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Eis avante! Nada temos que temer;',anchors:[{pos:5,chord:'Ab'},{pos:16,chord:'Bbm'}]},
+        {lyric:'Por Jesus, havemos sempre de vencer,',anchors:[{pos:6,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Trabalhemos, pois até o amanhecer,',anchors:[{pos:6,chord:'Ab'},{pos:18,chord:'Bbm'}]},
+        {lyric:'E o trabalho aqui findar!',anchors:[{pos:7,chord:'Eb'},{pos:22,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Revestidos da couraça de Jesus,',anchors:[{pos:4,chord:'Ab'},{pos:16,chord:'Bbm'}]},
+        {lyric:'Como servos Seus e filhos, sim, da luz,',anchors:[{pos:5,chord:'Eb'},{pos:18,chord:'Ab'}]},
+        {lyric:'Gloriando-nos em Cristo e Sua cruz!',anchors:[{pos:4,chord:'Ab'},{pos:17,chord:'Bbm'}]},
+        {lyric:'Vamos, vamos, trabalhar!',anchors:[{pos:7,chord:'Eb'},{pos:20,chord:'Ab'}]},
+        {lyric:'Os perdidos, vamos com amor buscar,',anchors:[{pos:6,chord:'Ab'},{pos:19,chord:'Bbm'}]},
+        {lyric:'Aos desesperados, vamos declarar',anchors:[{pos:6,chord:'Eb'},{pos:18,chord:'Ab'}]},
+        {lyric:'Que Jesus ’stá pronto todos a salvar!',anchors:[{pos:6,chord:'Ab'},{pos:21,chord:'Bbm'}]},
+        {lyric:'Ó sim, vamos trabalhar!',anchors:[{pos:7,chord:'Eb'},{pos:19,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   064 — DE TODO O MUNDO: ALELUIA!
+========================= */
+
+{
+  id:'064-harpa2',
+  number:'064',
+  title:'DE TODO O MUNDO: ALELUIA!',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  youtubeUrl:'https://www.youtube.com/watch?v=SxA0ki6VOUs',
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'De todo o mundo, eis-nos aqui / Em Ti só confiando,',anchors:[{pos:4,chord:'G'},{pos:11,chord:'D'},{pos:27,chord:'G'},{pos:35,chord:'G'},{pos:46,chord:'D'},{pos:49,chord:'G'}]},
+        {lyric:'Permanecendo em Teu amor, / Teu reino só buscando,',anchors:[{pos:3,chord:'Em'},{pos:8,chord:'D'},{pos:22,chord:'G'},{pos:32,chord:'Em'},{pos:39,chord:'C'},{pos:45,chord:'D'},{pos:48,chord:'G'}]},
+        {lyric:'As nossas vidas, nosso amor, / A Ti trazemos, Salvador,',anchors:[{pos:4,chord:'D'},{pos:33,chord:'G'},{pos:47,chord:'D'},{pos:52,chord:'G'}]},
+        {lyric:'Cantando: “Aleluia!”',anchors:[{pos:3,chord:'Em'},{pos:11,chord:'C'},{pos:14,chord:'D'},{pos:17,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Viver por Ti, em Ti morrer, / Os nossos pais miravam;',anchors:[{pos:3,chord:'G'},{pos:10,chord:'D'},{pos:24,chord:'G'},{pos:34,chord:'G'},{pos:48,chord:'D'},{pos:50,chord:'G'}]},
+        {lyric:'A Tua vontade só fazer, / Eis o que desejavam.',anchors:[{pos:2,chord:'Em'},{pos:9,chord:'D'},{pos:20,chord:'G'},{pos:28,chord:'Em'},{pos:37,chord:'C'},{pos:40,chord:'D'},{pos:43,chord:'G'}]},
+        {lyric:'E nós, que somos Teus, também',anchors:[{pos:3,chord:'D'}]},
+        {lyric:'Dizemos, firmes: “Sim, Amém”',anchors:[{pos:3,chord:'G'},{pos:19,chord:'D'},{pos:25,chord:'G'}]},
+        {lyric:'E: “Glória! “Aleluia!”',anchors:[{pos:4,chord:'Em'},{pos:13,chord:'C'},{pos:16,chord:'D'},{pos:19,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Ao Evangelho salvador, / Tão puro e glorioso,',anchors:[{pos:3,chord:'G'},{pos:8,chord:'D'},{pos:19,chord:'G'},{pos:30,chord:'G'},{pos:41,chord:'D'},{pos:43,chord:'G'}]},
+        {lyric:'As leis santíssimas que Tu / Nos dás, Senhor bondoso,',anchors:[{pos:2,chord:'Em'},{pos:11,chord:'D'},{pos:25,chord:'G'},{pos:33,chord:'Em'},{pos:42,chord:'C'},{pos:49,chord:'D'},{pos:51,chord:'G'}]},
+        {lyric:'“Amém! Dizemos com fervor, / E, pelo Teu imenso amor,',anchors:[{pos:3,chord:'D'},{pos:33,chord:'G'},{pos:43,chord:'D'},{pos:50,chord:'G'}]},
+        {lyric:'Clamamos: “Aleluia!”',anchors:[{pos:3,chord:'Em'},{pos:11,chord:'C'},{pos:14,chord:'D'},{pos:17,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Sim, constrangidos pelo amor, / Perdidos procuramos',anchors:[{pos:6,chord:'G'},{pos:13,chord:'D'},{pos:26,chord:'G'},{pos:35,chord:'G'},{pos:46,chord:'D'},{pos:49,chord:'G'}]},
+        {lyric:'Salvar, - ganhar p’ra Ti, Senhor: / Eis o que ambicionamos,',anchors:[{pos:3,chord:'Em'},{pos:14,chord:'D'},{pos:30,chord:'G'},{pos:39,chord:'Em'},{pos:48,chord:'C'},{pos:54,chord:'D'},{pos:56,chord:'G'}]},
+        {lyric:'Seguindo sempre a Tua lei, / A Ti, leais, bendito Rei,',anchors:[{pos:4,chord:'D'},{pos:31,chord:'G'},{pos:46,chord:'D'},{pos:51,chord:'G'}]},
+        {lyric:'Cantamos: “Aleluia!”',anchors:[{pos:3,chord:'Em'},{pos:10,chord:'C'},{pos:14,chord:'D'},{pos:17,chord:'G'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Nem o labor será em vão, / Pois eis, que glorioso,',anchors:[{pos:4,chord:'G'},{pos:9,chord:'D'},{pos:21,chord:'G'},{pos:32,chord:'G'},{pos:45,chord:'D'},{pos:48,chord:'G'}]},
+        {lyric:'O dia vem, em que Jesus / Virá vitorioso;',anchors:[{pos:2,chord:'Em'},{pos:7,chord:'D'},{pos:21,chord:'G'},{pos:27,chord:'Em'},{pos:33,chord:'C'},{pos:37,chord:'D'},{pos:39,chord:'G'}]},
+        {lyric:'E todo mundo cantará, / E jubiloso O exaltará,',anchors:[{pos:2,chord:'D'},{pos:27,chord:'G'},{pos:39,chord:'D'},{pos:43,chord:'G'}]},
+        {lyric:'Com: “Amém”, “Aleluia!”',anchors:[{pos:5,chord:'Em'},{pos:13,chord:'C'},{pos:17,chord:'D'},{pos:20,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   065 — QUEM IRÁ?
+========================= */
+
+{
+  id:'065-harpa2',
+  number:'065',
+  title:'QUEM IRÁ?',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:9,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Eis os milhões, que em trevas tão medonhas,',anchors:[{pos:0,chord:'A'},{pos:3,chord:'D/A'},{pos:11,chord:'A'},{pos:36,chord:'A/E'}]},
+        {lyric:'Jazem perdidos, sem o Salvador!',anchors:[{pos:1,chord:'E'},{pos:17,chord:'A'},{pos:23,chord:'B'},{pos:28,chord:'E'}]},
+        {lyric:'Quem, quem irá as novas proclamando,',anchors:[{pos:2,chord:'A'},{pos:7,chord:'D/A'},{pos:13,chord:'A'},{pos:30,chord:'A/E'}]},
+        {lyric:'Que Deus, em Cristo, salva o pecador?',anchors:[{pos:1,chord:'E'},{pos:14,chord:'A'},{pos:22,chord:'D'},{pos:28,chord:'A/E'},{pos:32,chord:'E'},{pos:34,chord:'A'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'“Todo o poder o Pai me deu,',anchors:[{pos:2,chord:'A'},{pos:11,chord:'D'}]},
+        {lyric:'Na terra, como lá no céu!',anchors:[{pos:1,chord:'B'},{pos:11,chord:'E'}]},
+        {lyric:'Ide, pois, anunciar o Evangelho,',anchors:[{pos:0,chord:'E'},{pos:13,chord:'A'},{pos:22,chord:'E'},{pos:27,chord:'A'}]},
+        {lyric:'E eis-me convosco sempre!”',anchors:[{pos:1,chord:'D'},{pos:12,chord:'A/E'},{pos:19,chord:'E'},{pos:22,chord:'A'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Portas abertas, eis por todo o mundo!',anchors:[{pos:1,chord:'A'},{pos:3,chord:'D/A'},{pos:9,chord:'A'},{pos:32,chord:'A/E'}]},
+        {lyric:'Cristãos, erguei-vos! Já avante andai!',anchors:[{pos:1,chord:'E'},{pos:23,chord:'A'},{pos:27,chord:'B'},{pos:35,chord:'E'}]},
+        {lyric:'Crentes em Cristo! Uni as vossas forças,',anchors:[{pos:1,chord:'A'},{pos:4,chord:'D/A'},{pos:12,chord:'A'},{pos:32,chord:'A/E'}]},
+        {lyric:'Da escravidão os povos libertai.',anchors:[{pos:1,chord:'E'},{pos:11,chord:'A'},{pos:18,chord:'D'},{pos:22,chord:'A/E'},{pos:26,chord:'E'},{pos:29,chord:'A'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'“Ó vinde a mim! A voz divina clama,',anchors:[{pos:1,chord:'A'},{pos:3,chord:'D/A'},{pos:12,chord:'A'},{pos:28,chord:'A/E'}]},
+        {lyric:'“Vinde!” Clamai em nome de Jesus:',anchors:[{pos:2,chord:'E'},{pos:20,chord:'A'},{pos:24,chord:'B'},{pos:30,chord:'E'}]},
+        {lyric:'P’ra nos salvar da maldição eterna,',anchors:[{pos:1,chord:'A'},{pos:5,chord:'D/A'},{pos:13,chord:'A'},{pos:29,chord:'A/E'}]},
+        {lyric:'Seu sangue derramou por nós na cruz.',anchors:[{pos:1,chord:'E'},{pos:12,chord:'A'},{pos:17,chord:'D'},{pos:24,chord:'A/E'},{pos:29,chord:'E'},{pos:33,chord:'A'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Ó Deus apressa o dia glorioso,',anchors:[{pos:0,chord:'A'},{pos:3,chord:'D/A'},{pos:10,chord:'A'},{pos:24,chord:'A/E'}]},
+        {lyric:'Em que os remidos todos se unirão,',anchors:[{pos:0,chord:'E'},{pos:19,chord:'A'},{pos:27,chord:'B'},{pos:31,chord:'E'}]},
+        {lyric:'E, em coro excelso, santo, jubiloso,',anchors:[{pos:1,chord:'A'},{pos:5,chord:'D/A'},{pos:13,chord:'A'},{pos:30,chord:'A/E'}]},
+        {lyric:'P’ra todo o sempre, glória a Ti darão.',anchors:[{pos:1,chord:'E'},{pos:13,chord:'A'},{pos:21,chord:'D'},{pos:28,chord:'A/E'},{pos:33,chord:'E'},{pos:35,chord:'A'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   075 — EM JESUS TENS A PALMA DA VITÓRIA
+========================= */
+
+{
+  id:'075-harpa2',
+  number:'075',
+  title:'EM JESUS TENS A PALMA DA VITÓRIA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  youtubeUrl:'https://youtu.be/LJyGJOmg71c?list=RDLJyGJOmg71c',
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Tentado, não cedas, ceder é pecar',anchors:[{pos:0,chord:'Bb'},{pos:13,chord:'F'},{pos:20,chord:'Gm'},{pos:31,chord:'D'}]},
+        {lyric:'Melhor e mais nobre, será triunfar,',anchors:[{pos:0,chord:'Eb'},{pos:14,chord:'Bb'},{pos:22,chord:'F'},{pos:32,chord:'Bb'}]},
+        {lyric:'Coragem, ó crente, domina o teu mal',anchors:[{pos:0,chord:'Bb'},{pos:12,chord:'F'},{pos:18,chord:'Gm'},{pos:33,chord:'D'}]},
+        {lyric:'Deus pode livrar-te de queda fatal.',anchors:[{pos:0,chord:'Eb'},{pos:13,chord:'Bb'},{pos:20,chord:'F'},{pos:31,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Em Jesus tens a palma',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Da vitória, minh’alma;',anchors:[{pos:1,chord:'F'},{pos:15,chord:'Bb'}]},
+        {lyric:'E também doce calma',anchors:[{pos:0,chord:'Eb'},{pos:14,chord:'Bb'}]},
+        {lyric:'Pelo sangue da cruz!',anchors:[{pos:0,chord:'Bb/F'},{pos:6,chord:'F'},{pos:16,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Evita o pecado, procura agradar',anchors:[{pos:0,chord:'Bb'},{pos:10,chord:'F'},{pos:16,chord:'Gm'},{pos:29,chord:'D'}]},
+        {lyric:'A Deus, a quem deves no corpo exaltar;',anchors:[{pos:0,chord:'Eb'},{pos:15,chord:'Bb'},{pos:21,chord:'F'},{pos:35,chord:'Bb'}]},
+        {lyric:'Não manches teus lábios com impura voz:',anchors:[{pos:0,chord:'Bb'},{pos:17,chord:'F'},{pos:24,chord:'Gm'},{pos:36,chord:'D'}]},
+        {lyric:'Defende tua alma do vício atroz.',anchors:[{pos:0,chord:'Eb'},{pos:11,chord:'Bb'},{pos:18,chord:'F'},{pos:28,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Sê manso e benigno, qual morto até.',anchors:[{pos:0,chord:'Bb'},{pos:14,chord:'F'},{pos:21,chord:'Gm'},{pos:32,chord:'D'}]},
+        {lyric:'Na rocha eterna, firma tua fé;',anchors:[{pos:0,chord:'Eb'},{pos:10,chord:'Bb'},{pos:18,chord:'F'},{pos:27,chord:'Bb'}]},
+        {lyric:'Veraz é teu dito: de Deus és teu ser?',anchors:[{pos:0,chord:'Bb'},{pos:8,chord:'F'},{pos:17,chord:'Gm'},{pos:34,chord:'D'}]},
+        {lyric:'T’espera a coroa, tu podes vencer.',anchors:[{pos:1,chord:'Eb'},{pos:13,chord:'Bb'},{pos:19,chord:'F'},{pos:30,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   077 — GUARDA O CONTACTO
+========================= */
+
+{
+  id:'077-harpa2',
+  number:'077',
+  title:'GUARDA O CONTACTO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Queres, neste mundo, ser um vencedor?',anchors:[{pos:0,chord:'C'},{pos:35,chord:'Dm'}]},
+        {lyric:'Queres tu cantar nas lutas e na dor?',anchors:[{pos:0,chord:'G'},{pos:35,chord:'C'}]},
+        {lyric:'Queres ser alegre, qual bom lutador?',anchors:[{pos:0,chord:'C'},{pos:35,chord:'F'}]},
+        {lyric:'Guarda o contacto com teu Salvador!',anchors:[{pos:0,chord:'F'},{pos:10,chord:'C/G'},{pos:20,chord:'G'},{pos:34,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Guarda o contacto com teu Salvador,',anchors:[{pos:0,chord:'C'},{pos:13,chord:'G'},{pos:34,chord:'C'}]},
+        {lyric:'E a nuvem do mal não te cobrirá;',anchors:[{pos:0,chord:'F'},{pos:11,chord:'C'},{pos:25,chord:'D'},{pos:31,chord:'G'}]},
+        {lyric:'Pela senda alegre, tu caminharás',anchors:[{pos:0,chord:'C'},{pos:31,chord:'F'}]},
+        {lyric:'Indo em contacto com teu Salvador.',anchors:[{pos:0,chord:'F'},{pos:12,chord:'C/G'},{pos:19,chord:'G'},{pos:33,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Neste mundo, vivem muitos a penar,',anchors:[{pos:0,chord:'C'},{pos:32,chord:'Dm'}]},
+        {lyric:'Cujos corações transbordam de pesar;',anchors:[{pos:0,chord:'G'},{pos:35,chord:'C'}]},
+        {lyric:'Dá-lhes a mensagem de amor sem par;',anchors:[{pos:0,chord:'C'},{pos:34,chord:'F'}]},
+        {lyric:'Com Deus o contacto deves tu guardar!',anchors:[{pos:0,chord:'F'},{pos:14,chord:'C/G'},{pos:22,chord:'G'},{pos:36,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Queres tu, com Deus, a comunhão obter?',anchors:[{pos:0,chord:'C'},{pos:36,chord:'Dm'}]},
+        {lyric:'Sua glória em ti sempre permanecer?',anchors:[{pos:0,chord:'G'},{pos:34,chord:'C'}]},
+        {lyric:'Que o mundo possa Cristo em ti ver!',anchors:[{pos:0,chord:'C'},{pos:34,chord:'F'}]},
+        {lyric:'Guarda o contacto co’o supremo Ser.',anchors:[{pos:0,chord:'F'},{pos:13,chord:'C/G'},{pos:20,chord:'G'},{pos:34,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Deixa que o Espírito implante em teu ser,',anchors:[{pos:0,chord:'C'},{pos:39,chord:'Dm'}]},
+        {lyric:'O amor de Cristo, divinal prazer;',anchors:[{pos:0,chord:'G'},{pos:32,chord:'C'}]},
+        {lyric:'Queres, neste mundo, todo o mal vencer?',anchors:[{pos:0,chord:'C'},{pos:38,chord:'F'}]},
+        {lyric:'Guarda o contacto e terás poder!',anchors:[{pos:0,chord:'F'},{pos:12,chord:'C/G'},{pos:18,chord:'G'},{pos:31,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   084 — O GRANDE “EU SOU”
+========================= */
+
+{
+  id:'084-harpa2',
+  number:'084',
+  title:'O GRANDE “EU SOU”',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Não perturbeis o coração, / Porque Eu sempre sou fiel;',anchors:[{pos:4,chord:'G'},{pos:32,chord:'D'}]},
+        {lyric:'Eu fecho a boca do “leão”, / Na cova estou com Daniel.',anchors:[{pos:3,chord:'G'},{pos:33,chord:'D'},{pos:48,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Sou Eu aquele, o grande “EU SOU”',anchors:[{pos:4,chord:'D'},{pos:19,chord:'G'}]},
+        {lyric:'E, onde estais, também estou;',anchors:[{pos:3,chord:'C'},{pos:20,chord:'G'}]},
+        {lyric:'Não disse, Eu, há muito já:',anchors:[{pos:4,chord:'D'}]},
+        {lyric:'“Pedi, pedi... dar-se-vos-á”?',anchors:[{pos:3,chord:'G'}]},
+        {lyric:'Pedi com fé e com fervor',anchors:[{pos:2,chord:'C'},{pos:15,chord:'G'}]},
+        {lyric:'E vos darei o Consolador.',anchors:[{pos:2,chord:'D'},{pos:17,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Quem tem a fé de Abraão, / O mundo sempre há de vencer;',anchors:[{pos:5,chord:'G'},{pos:30,chord:'D'}]},
+        {lyric:'Quem quer ter firme o coração, / Precisa igualmente crer.',anchors:[{pos:6,chord:'G'},{pos:36,chord:'D'},{pos:53,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Um terremoto e vento, após, / Do céu, um fogo e mui furor,',anchors:[{pos:3,chord:'G'},{pos:34,chord:'D'}]},
+        {lyric:'Ouviu Elias a minha voz, / Voz do Eterno, voz de amor.',anchors:[{pos:2,chord:'G'},{pos:31,chord:'D'},{pos:51,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Um certo dia, Estêvão viu / O céu aberto e viu-me a mim;',anchors:[{pos:3,chord:'G'},{pos:31,chord:'D'}]},
+        {lyric:'Apedrejado, sucumbiu, / Mas foi fiel, até o fim.',anchors:[{pos:1,chord:'G'},{pos:28,chord:'D'},{pos:45,chord:'G'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Firmado em Mim, Rocha Eterna, / Assim jamais o crente cai;',anchors:[{pos:4,chord:'G'},{pos:34,chord:'D'}]},
+        {lyric:'Buscai o dom celestial, / Que vem da casa de Meu Pai.',anchors:[{pos:4,chord:'G'},{pos:31,chord:'D'},{pos:50,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   086 — SATISFEITO COM CRISTO
+========================= */
+
+{
+  id:'086-harpa2',
+  number:'086',
+  title:'SATISFEITO COM CRISTO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  youtubeUrl:'https://youtu.be/h3GvigFFoCA?list=RDh3GvigFFoCA',
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Oh! ’stou satisfeito com Cristo,',anchors:[{pos:6,chord:'G'},{pos:26,chord:'C'}]},
+        {lyric:'Porque Ele minh’alma salvou;',anchors:[{pos:4,chord:'D'},{pos:25,chord:'G'}]},
+        {lyric:'E sobre o madeiro, sofrendo,',anchors:[{pos:3,chord:'G'},{pos:22,chord:'C'}]},
+        {lyric:'O Seu grande amor revelou.',anchors:[{pos:3,chord:'D'},{pos:23,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Oh! ’stou satisfeito com Cristo,',anchors:[{pos:7,chord:'G'},{pos:27,chord:'C'}]},
+        {lyric:'Confesso-O por meu Salvador:',anchors:[{pos:3,chord:'G'},{pos:25,chord:'D'}]},
+        {lyric:'Embora de nada ser digno,',anchors:[{pos:2,chord:'G'},{pos:20,chord:'C'}]},
+        {lyric:'Desfruto do Seu grande amor.',anchors:[{pos:4,chord:'D'},{pos:25,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Oh! ’stou satisfeito com Cristo,',anchors:[{pos:6,chord:'G'},{pos:27,chord:'C'}]},
+        {lyric:'De triste, tornei-me feliz,',anchors:[{pos:5,chord:'D'},{pos:23,chord:'G'}]},
+        {lyric:'Ouvindo o Seu santo Evangelho,',anchors:[{pos:3,chord:'G'},{pos:24,chord:'C'}]},
+        {lyric:'E crendo no que Ele me diz.',anchors:[{pos:3,chord:'D'},{pos:24,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Oh! ’stou satisfeito com Cristo,',anchors:[{pos:6,chord:'G'},{pos:26,chord:'C'}]},
+        {lyric:'E sei que vai logo voltar;',anchors:[{pos:3,chord:'D'},{pos:22,chord:'G'}]},
+        {lyric:'Virà com poder glorioso,',anchors:[{pos:2,chord:'G'},{pos:20,chord:'C'}]},
+        {lyric:'A fim de Seu povo levar.',anchors:[{pos:2,chord:'D'},{pos:21,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   087 — MEU TESTEMUNHO
+========================= */
+
+{
+  id:'087-harpa2',
+  number:'087',
+  title:'MEU TESTEMUNHO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  youtubeUrl:'https://youtu.be/Ihb49YjA8Cs?list=RDIhb49YjA8Cs',
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Justificado estou; / Cristo Jesus me livrou;',anchors:[{pos:1,chord:'F'},{pos:15,chord:'C'},{pos:22,chord:'C'},{pos:41,chord:'F'}]},
+        {lyric:'Ele é meu Mediador, / Também, meu bom Salvador.',anchors:[{pos:0,chord:'F'},{pos:16,chord:'C'},{pos:23,chord:'C'},{pos:44,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Jesus, sou Teu, e Tu és meu;',anchors:[{pos:0,chord:'Bb'},{pos:16,chord:'F'}]},
+        {lyric:'Me guiarás para o céu;',anchors:[{pos:1,chord:'C'},{pos:12,chord:'F'}]},
+        {lyric:'Com graça e paz me satisfaz',anchors:[{pos:0,chord:'Bb'},{pos:17,chord:'F'}]},
+        {lyric:'Cristo, meu Mestre veraz.',anchors:[{pos:1,chord:'C'},{pos:22,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Santificado fiquei, / Quando a Ele roguei;',anchors:[{pos:1,chord:'F'},{pos:16,chord:'C'},{pos:24,chord:'C'},{pos:39,chord:'F'}]},
+        {lyric:'Ele me disse: tomai; / De minha graça usai.',anchors:[{pos:0,chord:'F'},{pos:17,chord:'C'},{pos:24,chord:'C'},{pos:40,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Fui redimido, também, / Obra do meu Sumo Bem;',anchors:[{pos:1,chord:'F'},{pos:18,chord:'C'},{pos:24,chord:'C'},{pos:42,chord:'F'}]},
+        {lyric:'Tudo de graça ganhei; / Nada por obras da lei.',anchors:[{pos:1,chord:'F'},{pos:18,chord:'C'},{pos:25,chord:'C'},{pos:43,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Ele a promessa me deu, / Do Guia santo do céu;',anchors:[{pos:0,chord:'F'},{pos:19,chord:'C'},{pos:26,chord:'C'},{pos:43,chord:'F'}]},
+        {lyric:'Também me disse: ficai, / E o batismo esperai.',anchors:[{pos:1,chord:'F'},{pos:20,chord:'C'},{pos:26,chord:'C'},{pos:43,chord:'F'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Quando a Ele busquei, / E batizado fiquei,',anchors:[{pos:1,chord:'F'},{pos:18,chord:'C'},{pos:24,chord:'C'},{pos:39,chord:'F'}]},
+        {lyric:'Línguas estranhas falei, / E meu Senhor exaltei.',anchors:[{pos:1,chord:'F'},{pos:21,chord:'C'},{pos:27,chord:'C'},{pos:45,chord:'F'}]}
+      ]
+    },
+    {
+      label:'6ª estrofe',
+      lines:[
+        {lyric:'Agora, vou trabalhar, / E muitas almas ganhar;',anchors:[{pos:0,chord:'F'},{pos:18,chord:'C'},{pos:24,chord:'C'},{pos:43,chord:'F'}]},
+        {lyric:'Essas que Ele salvou, / Quando na cruz expirou.',anchors:[{pos:0,chord:'F'},{pos:18,chord:'C'},{pos:26,chord:'C'},{pos:44,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   088 — REVELA A NÓS, SENHOR
+========================= */
+
+{
+  id:'088-harpa2',
+  number:'088',
+  title:'REVELA A NÓS, SENHOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Jesus, meu Rei, Mestre e Senhor,',anchors:[{pos:11,chord:'Eb'}]},
+        {lyric:'O Teu amor revela a mim,',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'Eb'}]},
+        {lyric:'Enquanto eu aqui viver,',anchors:[{pos:9,chord:'Eb'}]},
+        {lyric:'Até eu ver da vida o fim.',anchors:[{pos:7,chord:'Bb'},{pos:21,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Revela a nós, Senhor Jesus, meu Salvador,',anchors:[{pos:2,chord:'Eb'},{pos:37,chord:'Bb'}]},
+        {lyric:'As maravilhas mil do Teu divino amor;',anchors:[{pos:14,chord:'Bb'},{pos:33,chord:'Eb'}]},
+        {lyric:'E com veraz louvor, fervente gratidão;',anchors:[{pos:2,chord:'Eb'},{pos:35,chord:'Ab'}]},
+        {lyric:'Eleva a Ti, Jesus Senhor, o nosso coração.',anchors:[{pos:1,chord:'Eb'},{pos:14,chord:'Bb'},{pos:38,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'As bênçãos mil do Teu amor,',anchors:[{pos:11,chord:'Eb'}]},
+        {lyric:'Qual esplendor me cercarão;',anchors:[{pos:11,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'O Teu olhar será, Jesus,',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'A grata luz do coração.',anchors:[{pos:8,chord:'Bb'},{pos:20,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Sorrisos Teus verei brilhar,',anchors:[{pos:9,chord:'Eb'}]},
+        {lyric:'Se não andar no mundo vil:',anchors:[{pos:9,chord:'Bb'},{pos:22,chord:'Eb'}]},
+        {lyric:'Desfrutarei prazer veraz,',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'Tempo de paz primaveril.',anchors:[{pos:9,chord:'Bb'},{pos:20,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'E, quando for no céu morar,',anchors:[{pos:10,chord:'Eb'}]},
+        {lyric:'E descansar dos dias meus,',anchors:[{pos:8,chord:'Bb'},{pos:22,chord:'Eb'}]},
+        {lyric:'Feliz viver receberei',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'De Ti, meu Rei, meu santo Deus!',anchors:[{pos:11,chord:'Bb'},{pos:26,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   089 — SUBLIME E GRANDE AMOR
+========================= */
+
+{
+  id:'089-harpa2',
+  number:'089',
+  title:'SUBLIME E GRANDE AMOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  youtubeUrl:'https://youtu.be/qI4DYLaHi3Q?list=RDqI4DYLaHi3Q',
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Conta-me, sim, de Jesus, / Para na mente, eu gravar',anchors:[{pos:1,chord:'Bb'},{pos:27,chord:'Bb'},{pos:36,chord:'F'},{pos:48,chord:'Bb'}]},
+        {lyric:'Como foi que padeceu / Na cruz, p’ra me libertar:',anchors:[{pos:1,chord:'Bb'},{pos:23,chord:'Bb'},{pos:37,chord:'F'},{pos:45,chord:'Bb'}]},
+        {lyric:'A Sua paixão e morte, / A começar no jardim,',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Bb'},{pos:24,chord:'Bb'},{pos:41,chord:'F'}]},
+        {lyric:'Não houve mais quem tivesse / Um sofrimento assim!',anchors:[{pos:1,chord:'Bb'},{pos:22,chord:'Eb'},{pos:30,chord:'F'},{pos:46,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Só amor! Só amor!',anchors:[{pos:0,chord:'Bb'},{pos:10,chord:'Eb'},{pos:15,chord:'Bb'}]},
+        {lyric:'Só amor! Sublime e grande amor!',anchors:[{pos:0,chord:'Bb'},{pos:5,chord:'Eb'},{pos:10,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Conta-me como sentiu / A rude morte na cruz,',anchors:[{pos:1,chord:'Bb'},{pos:22,chord:'Bb'},{pos:31,chord:'F'},{pos:40,chord:'Bb'}]},
+        {lyric:'Suportando a acusação / Dos inimigos da luz;',anchors:[{pos:0,chord:'Bb'},{pos:25,chord:'Bb'},{pos:32,chord:'F'},{pos:40,chord:'Bb'}]},
+        {lyric:'Conta-me como tem dado / Ao malfeitor Sua paz,',anchors:[{pos:1,chord:'Eb'},{pos:18,chord:'Bb'},{pos:25,chord:'Bb'},{pos:43,chord:'F'}]},
+        {lyric:'Dizendo: “Hoje, comigo, / No Paraíso estarás”.',anchors:[{pos:0,chord:'Bb'},{pos:18,chord:'Eb'},{pos:27,chord:'F'},{pos:41,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Conta-me como chorou, / Falando a Jerusalém;',anchors:[{pos:1,chord:'Bb'},{pos:24,chord:'Bb'},{pos:35,chord:'F'},{pos:40,chord:'Bb'}]},
+        {lyric:'Profetas fazes morrer, / Quando a ti eles vêm;',anchors:[{pos:1,chord:'Bb'},{pos:26,chord:'Bb'},{pos:34,chord:'F'},{pos:43,chord:'Bb'}]},
+        {lyric:'Conta-me como inda chora, / Por causa do pecador,',anchors:[{pos:1,chord:'Eb'},{pos:20,chord:'Bb'},{pos:29,chord:'Bb'},{pos:46,chord:'F'}]},
+        {lyric:'Que não quer Seu Evangelho, / Proclamado com amor.',anchors:[{pos:1,chord:'Bb'},{pos:21,chord:'Eb'},{pos:31,chord:'F'},{pos:46,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Conta-me como o Senhor / Um bom testemunho deu,',anchors:[{pos:1,chord:'Bb'},{pos:25,chord:'Bb'},{pos:36,chord:'F'},{pos:43,chord:'Bb'}]},
+        {lyric:'Satisfazendo a lei, / Quando o cálice bebeu;',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'Bb'},{pos:33,chord:'F'},{pos:41,chord:'Bb'}]},
+        {lyric:'Também disse estas palavras, / Com Seu tão profundo amor;',anchors:[{pos:1,chord:'Eb'},{pos:21,chord:'Bb'},{pos:32,chord:'Bb'},{pos:54,chord:'F'}]},
+        {lyric:'Pai, lhes perdoa a cegueira, / Que é própria do pecador.',anchors:[{pos:0,chord:'Bb'},{pos:22,chord:'Eb'},{pos:32,chord:'F'},{pos:52,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Conta-me como, também, / Veio ao povo judeu,',anchors:[{pos:1,chord:'Bb'},{pos:25,chord:'Bb'},{pos:33,chord:'F'},{pos:40,chord:'Bb'}]},
+        {lyric:'Povo que tanto amou, / Querendo dar-lhe os céus;',anchors:[{pos:0,chord:'Bb'},{pos:24,chord:'Bb'},{pos:33,chord:'F'},{pos:43,chord:'Bb'}]},
+        {lyric:'Como inda hoje Ele ama / A todo o pecador,',anchors:[{pos:0,chord:'Eb'},{pos:18,chord:'Bb'},{pos:25,chord:'Bb'},{pos:39,chord:'F'}]},
+        {lyric:'Dando-lhe paz e descanso, / Pelo Evangelho de amor.',anchors:[{pos:1,chord:'Bb'},{pos:19,chord:'Eb'},{pos:29,chord:'F'},{pos:47,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   091 — NÍVEA LUZ
+========================= */
+
+{
+  id:'091-harpa2',
+  number:'091',
+  title:'NÍVEA LUZ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:9,
+  maisTocada:true,
+  youtubeUrl:'https://youtu.be/Za2VSiL4HNs?list=RDZa2VSiL4HNs',
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'A Jesus, eu almejo a pureza do céu,',anchors:[{pos:5,chord:'A'},{pos:23,chord:'E'},{pos:32,chord:'A'}]},
+        {lyric:'Tua linda presença no coração meu.',anchors:[{pos:4,chord:'A'},{pos:23,chord:'E'},{pos:31,chord:'A'}]},
+        {lyric:'A Os ídolos quebro, me toma Jesus;',anchors:[{pos:4,chord:'A'},{pos:13,chord:'D'},{pos:31,chord:'A'}]},
+        {lyric:'Ó dá-me a pureza da nívea luz.',anchors:[{pos:3,chord:'A'},{pos:13,chord:'E'},{pos:27,chord:'A'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Nívea luz, a nívea luz,',anchors:[{pos:1,chord:'E'},{pos:13,chord:'F#m'},{pos:20,chord:'A'}]},
+        {lyric:'Ó dá-me a pureza da nívea luz.',anchors:[{pos:3,chord:'D'},{pos:13,chord:'E'},{pos:27,chord:'A'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'A Jesus, me acode enquanto lidar,',anchors:[{pos:5,chord:'A'},{pos:21,chord:'E'},{pos:30,chord:'A'}]},
+        {lyric:'A colocar tudo no santo altar;',anchors:[{pos:3,chord:'A'},{pos:19,chord:'E'},{pos:28,chord:'A'}]},
+        {lyric:'A Ti me entrego; nas chamas me pus;',anchors:[{pos:2,chord:'A'},{pos:12,chord:'D'},{pos:33,chord:'A'}]},
+        {lyric:'Ó dá-me a pureza da nívea luz!',anchors:[{pos:3,chord:'A'},{pos:12,chord:'E'},{pos:27,chord:'A'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Jesus, com instância, humilde, roguei,',anchors:[{pos:3,chord:'A'},{pos:25,chord:'E'},{pos:35,chord:'A'}]},
+        {lyric:'Que o sangue perfeito pureza me dê;',anchors:[{pos:7,chord:'A'},{pos:25,chord:'E'},{pos:33,chord:'A'}]},
+        {lyric:'Me lava na fonte aberta na cruz;',anchors:[{pos:3,chord:'A'},{pos:12,chord:'D'},{pos:29,chord:'A'}]},
+        {lyric:'Ó dá-me a pureza da nívea luz!',anchors:[{pos:3,chord:'A'},{pos:13,chord:'E'},{pos:27,chord:'A'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Jesus, neste instante, espero a mão',anchors:[{pos:3,chord:'A'},{pos:25,chord:'E'},{pos:33,chord:'A'}]},
+        {lyric:'Que há de criar-me o bom coração;',anchors:[{pos:4,chord:'A'},{pos:22,chord:'E'},{pos:30,chord:'A'}]},
+        {lyric:'Aqueles que o Espírito pedem de Deus,',anchors:[{pos:2,chord:'A'},{pos:16,chord:'D'},{pos:33,chord:'A'}]},
+        {lyric:'Dás sempre a pureza da nívea luz!',anchors:[{pos:5,chord:'A'},{pos:16,chord:'E'},{pos:30,chord:'A'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   094 — NA JERUSALÉM DE DEUS
+========================= */
+
+{
+  id:'094-harpa2',
+  number:'094',
+  title:'NA JERUSALÉM DE DEUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:9,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://youtu.be/KRmaUiIR67g?list=RDKRmaUiIR67g'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://youtu.be/j-SwbQjUyIw?list=RDj-SwbQjUyIw'
+    }
+  ],
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quando a luta desta vida / Trabalhosa se findar,',anchors:[{pos:10,chord:'A'},{pos:20,chord:'D/A'},{pos:34,chord:'A'}]},
+        {lyric:'O adeus a este mundo vamos dar;',anchors:[{pos:3,chord:'A'},{pos:28,chord:'E'}]},
+        {lyric:'A Para o céu então iremos, / Com Jesus nos encontrar',anchors:[{pos:10,chord:'A'},{pos:37,chord:'D'},{pos:51,chord:'A'}]},
+        {lyric:'Na Jerusalém de Deus.',anchors:[{pos:3,chord:'D'},{pos:9,chord:'E'},{pos:17,chord:'A'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Oh! que gozo e alegria,',anchors:[{pos:9,chord:'D'}]},
+        {lyric:'Quando o povo ali chegar,',anchors:[{pos:10,chord:'A'}]},
+        {lyric:'Em Jerusalém! Em Jerusalém!',anchors:[{pos:6,chord:'E'},{pos:20,chord:'A'}]},
+        {lyric:'Sempre ali cantando hosanas,',anchors:[{pos:8,chord:'D'}]},
+        {lyric:'Pois o Rei no trono está,',anchors:[{pos:8,chord:'A'}]},
+        {lyric:'Na Jerusalém de Deus.',anchors:[{pos:6,chord:'E'},{pos:17,chord:'A'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'O caminho é extenso, / Mas Jesus vai me guiar,',anchors:[{pos:5,chord:'A'},{pos:14,chord:'D/A'},{pos:31,chord:'A'}]},
+        {lyric:'Quando, pelas provações aqui passar;',anchors:[{pos:9,chord:'A'},{pos:33,chord:'E'}]},
+        {lyric:'Pois olhando nEle, eu sigo. / Para brevemente estar,',anchors:[{pos:8,chord:'A'},{pos:37,chord:'D'},{pos:50,chord:'A'}]},
+        {lyric:'Na Jerusalém de Deus.',anchors:[{pos:5,chord:'D'},{pos:10,chord:'E'},{pos:17,chord:'A'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Ao sairmos deste mundo, / Para a divinal mansão,',anchors:[{pos:5,chord:'A'},{pos:17,chord:'D/A'},{pos:34,chord:'A'}]},
+        {lyric:'E Gozaremos a perfeita salvação;',anchors:[{pos:6,chord:'A'}]},
+        {lyric:'E Jesus contemplaremos / A estender-nos Sua mão,',anchors:[{pos:5,chord:'A'},{pos:33,chord:'D'},{pos:45,chord:'A'}]},
+        {lyric:'Na Jerusalém de Deus.',anchors:[{pos:5,chord:'D'},{pos:10,chord:'E'},{pos:17,chord:'A'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'A Quando, unidos com os salvos, / Lá na pátria do Senhor,',anchors:[{pos:12,chord:'A'},{pos:24,chord:'D/A'}]},
+        {lyric:'Contemplarmos a Jesus, o Salvador,',anchors:[{pos:8,chord:'A'},{pos:31,chord:'E'}]},
+        {lyric:'A Sempre nos alegraremos / Onde há perfeito amor;',anchors:[{pos:10,chord:'A'},{pos:32,chord:'D'},{pos:47,chord:'A'}]},
+        {lyric:'A Na Jerusalém de Deus.',anchors:[{pos:7,chord:'D'},{pos:12,chord:'E'},{pos:19,chord:'A'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   096 — DEIXA PENETRAR A LUZ
+========================= */
+
+{
+  id:'096-harpa2',
+  number:'096',
+  title:'DEIXA PENETRAR A LUZ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Se ao inimigo temes combater, / Se estás em trevas e não tens poder,',anchors:[{pos:0,chord:'Ab'},{pos:20,chord:'Bbm'},{pos:32,chord:'Eb'},{pos:57,chord:'Ab'}]},
+        {lyric:'Que a formosa luz de Deus fulgure em ti, / E serás feliz assim.',anchors:[{pos:0,chord:'Ab'},{pos:29,chord:'Db'},{pos:43,chord:'Eb'},{pos:59,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Deixa penetrar a luz!',anchors:[{pos:0,chord:'Ab'},{pos:18,chord:'Eb'}]},
+        {lyric:'Deixa penetrar a luz!',anchors:[{pos:0,chord:'Eb'},{pos:18,chord:'Ab'}]},
+        {lyric:'Que a formosa luz de Deus fulgure em ti;',anchors:[{pos:0,chord:'Ab'},{pos:29,chord:'Db'}]},
+        {lyric:'E serás feliz assim.',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Se a tua fé é fraca no Senhor, / E não mostras fruto ou nenhum fervor,',anchors:[{pos:0,chord:'Ab'},{pos:18,chord:'Bbm'},{pos:33,chord:'Eb'},{pos:59,chord:'Ab'}]},
+        {lyric:'Que a formosa luz de Deus fulgure em ti / E serás feliz assim.',anchors:[{pos:0,chord:'Ab'},{pos:29,chord:'Db'},{pos:41,chord:'Eb'},{pos:57,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Se na luz estamos, que divina luz! / Se nos limpa sempre o sangue de Jesus,',anchors:[{pos:0,chord:'Ab'},{pos:23,chord:'Bbm'},{pos:36,chord:'Eb'},{pos:66,chord:'Ab'}]},
+        {lyric:'Temos claridade em nosso coração, / E vivemos nós na luz.',anchors:[{pos:0,chord:'Ab'},{pos:25,chord:'Db'},{pos:36,chord:'Eb'},{pos:53,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Se de Deus, o Espírito Consolador, / Traz a luz do céu, divino resplendor,',anchors:[{pos:0,chord:'Ab'},{pos:25,chord:'Bbm'},{pos:37,chord:'Eb'},{pos:63,chord:'Ab'}]},
+        {lyric:'Penetrando Ele, no teu coração, / Viverás então de amor.',anchors:[{pos:0,chord:'Ab'},{pos:23,chord:'Db'},{pos:33,chord:'Eb'},{pos:53,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Se alegre fores à mansão sem par, / Ó enfrenta as trevas, que vão se afastar,',anchors:[{pos:0,chord:'Ab'},{pos:20,chord:'Bbm'},{pos:35,chord:'Eb'},{pos:66,chord:'Ab'}]},
+        {lyric:'Que a formosa luz de Deus fulgure em ti, / E serás feliz assim.',anchors:[{pos:0,chord:'Ab'},{pos:29,chord:'Db'},{pos:42,chord:'Eb'},{pos:59,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   100 — O BOM CONSOLADOR
+========================= */
+
+{
+  id:'100-harpa2',
+  number:'100',
+  title:'O BOM CONSOLADOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://youtu.be/wqELQFWZqFE?list=RDwqELQFWZqFE'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://youtu.be/tdEQwNQLRfU?list=RDtdEQwNQLRfU'
+    }
+  ],
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quem quer ir, por Jesus, a nova proclamar',anchors:[{pos:6,chord:'C'},{pos:28,chord:'F'}]},
+        {lyric:'Nos antros de aflição, misérias, mal e dor?',anchors:[{pos:4,chord:'C'},{pos:24,chord:'Am'},{pos:34,chord:'D'},{pos:40,chord:'G'}]},
+        {lyric:'Cristãos, anunciai que o Pai quer derramar',anchors:[{pos:4,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'O bom Consolador.',anchors:[{pos:2,chord:'C/G'},{pos:10,chord:'G'},{pos:14,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'O bom Consolador, o bom Consolador',anchors:[{pos:3,chord:'C'},{pos:21,chord:'F'}]},
+        {lyric:'Que Deus nos prometeu,',anchors:[{pos:5,chord:'C'}]},
+        {lyric:'Ao mundo já desceu;',anchors:[{pos:3,chord:'Am'},{pos:9,chord:'D'},{pos:16,chord:'G'}]},
+        {lyric:'Ó ide proclamar, que Deus quer derramar',anchors:[{pos:1,chord:'C'},{pos:22,chord:'F'}]},
+        {lyric:'O bom Consolador.',anchors:[{pos:2,chord:'C/G'},{pos:10,chord:'G'},{pos:14,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'No mundo de horror, a luz, enfim, brilhou',anchors:[{pos:4,chord:'C'},{pos:23,chord:'F'}]},
+        {lyric:'Que veio dissipar as sombras de terror;',anchors:[{pos:5,chord:'C'},{pos:21,chord:'Am'},{pos:29,chord:'D'},{pos:36,chord:'G'}]},
+        {lyric:'Também o nosso Pai, aos Seus fiéis mandou',anchors:[{pos:4,chord:'C'},{pos:25,chord:'F'}]},
+        {lyric:'O bom Consolador.',anchors:[{pos:2,chord:'C/G'},{pos:10,chord:'G'},{pos:14,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'É o Consolador que traz a salvação',anchors:[{pos:1,chord:'C'},{pos:21,chord:'F'}]},
+        {lyric:'Aos que aprisionou o grande tentador:',anchors:[{pos:5,chord:'C'},{pos:22,chord:'Am'},{pos:29,chord:'D'},{pos:34,chord:'G'}]},
+        {lyric:'Dizei que veio já, com todo o coração,',anchors:[{pos:3,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'O bom Consolador.',anchors:[{pos:2,chord:'C/G'},{pos:10,chord:'G'},{pos:14,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Oh! Grande eterno amor! Oh! Gozo divinal!',anchors:[{pos:5,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Que tenho em proclamar o dom de meu Senhor',anchors:[{pos:5,chord:'C'},{pos:25,chord:'Am'},{pos:33,chord:'D'},{pos:40,chord:'G'}]},
+        {lyric:'Pois mora já em mim, poder celestial,',anchors:[{pos:6,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'O bom Consolador.',anchors:[{pos:2,chord:'C/G'},{pos:10,chord:'G'},{pos:14,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   104 — JESUS PROCURA A OVELHA
+========================= */
+
+{
+  id:'104-harpa2',
+  number:'104',
+  title:'JESUS PROCURA A OVELHA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  youtubeUrl:'',
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://youtu.be/n2-sKqISGRc?list=RDn2-sKqISGRc'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://youtu.be/SN-jb-xo_7M?list=RDSN-jb-xo_7M'
+    }
+  ],
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Eis Jesus a procurar a ovelha, que a vagar',anchors:[{pos:6,chord:'Eb'}]},
+        {lyric:'Desgarrou-se do aprisco do Senhor;',anchors:[{pos:6,chord:'Eb'},{pos:30,chord:'Bb'}]},
+        {lyric:'Pelos montes a sofrer, faça sol ou a chover,',anchors:[{pos:7,chord:'Bb'}]},
+        {lyric:'Cristo busca Sua ovelha, com amor.',anchors:[{pos:8,chord:'Eb'},{pos:18,chord:'Bb'},{pos:31,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Com amor... o Pastor...',anchors:[{pos:5,chord:'Bb'},{pos:17,chord:'Eb'}]},
+        {lyric:'Eis que chama Sua ovelha, sem cessar;',anchors:[{pos:9,chord:'Eb'},{pos:33,chord:'Bb'}]},
+        {lyric:'Possa hoje, o pecador',anchors:[{pos:6,chord:'Eb'}]},
+        {lyric:'Escutar a voz do amor,',anchors:[{pos:4,chord:'Ab'},{pos:19,chord:'Eb'}]},
+        {lyric:'De Jesus, que o procura p’ra salvar.',anchors:[{pos:5,chord:'Eb'},{pos:19,chord:'Bb'},{pos:32,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Com Seus pés o bom Pastor, já feridos, que horror,',anchors:[{pos:10,chord:'Eb'}]},
+        {lyric:'De descer nos tenebrosos pedregais,',anchors:[{pos:6,chord:'Eb'},{pos:30,chord:'Bb'}]},
+        {lyric:'E cansado de andar, mais, ainda a clamar:',anchors:[{pos:5,chord:'Bb'}]},
+        {lyric:'“Ó ovelhas minhas, onde vós estais?”',anchors:[{pos:4,chord:'Eb'},{pos:19,chord:'Bb'},{pos:30,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Se escuta o gemer da ovelha, que prazer',anchors:[{pos:5,chord:'Eb'}]},
+        {lyric:'Enche logo o coração do bom Pastor!',anchors:[{pos:5,chord:'Eb'},{pos:32,chord:'Bb'}]},
+        {lyric:'E correndo sem parar, ’té a ovelha abraçar,',anchors:[{pos:5,chord:'Bb'}]},
+        {lyric:'E trazê-la ao Seu ombro com amor.',anchors:[{pos:5,chord:'Eb'},{pos:18,chord:'Bb'},{pos:30,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Já em casa, o Pastor, Oh! Jubila com dulçor,',anchors:[{pos:6,chord:'Eb'}]},
+        {lyric:'Pela ovelha desgarrada que achou;',anchors:[{pos:6,chord:'Eb'},{pos:30,chord:'Bb'}]},
+        {lyric:'E assim, também Jesus, com os anjos lá na luz,',anchors:[{pos:3,chord:'Bb'}]},
+        {lyric:'Se alegra pelas almas que salvou!',anchors:[{pos:4,chord:'Eb'},{pos:15,chord:'Bb'},{pos:30,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   107 — FIRME NAS PROMESSAS
+========================= */
+
+{
+  id:'107-harpa2',
+  number:'107',
+  title:'FIRME NAS PROMESSAS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Firme nas promessas do meu Salvador,',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Cantarei louvores ao meu Criador;',anchors:[{pos:0,chord:'Eb'},{pos:26,chord:'Bb'}]},
+        {lyric:'Fico na dispensação do Seu amor,',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Firme nas promessas de Jesus.',anchors:[{pos:0,chord:'Bb'},{pos:14,chord:'Eb'},{pos:21,chord:'F'},{pos:27,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Firme, firme,',anchors:[{pos:0,chord:'Bb'},{pos:7,chord:'Eb'}]},
+        {lyric:'Firme nas promessas de Jesus, o Cristo;',anchors:[{pos:1,chord:'F'},{pos:25,chord:'Bb'}]},
+        {lyric:'Firme, firme,',anchors:[{pos:0,chord:'Bb'},{pos:7,chord:'Eb'}]},
+        {lyric:'Sim, firme nas promessas de Jesus.',anchors:[{pos:3,chord:'Bb/F'},{pos:18,chord:'F'},{pos:31,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Firme nas promessas, hei de não falhar,',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Quando as tempestades, vêm me assolar;',anchors:[{pos:1,chord:'Eb'},{pos:30,chord:'Bb'}]},
+        {lyric:'Pelo Verbo vivo, hei de batalhar.',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Firme nas promessas de Jesus.',anchors:[{pos:0,chord:'Bb'},{pos:13,chord:'Eb'},{pos:21,chord:'F'},{pos:26,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Firme nas promessas, sempre vejo assim,',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Purificação no sangue, para mim;',anchors:[{pos:0,chord:'Eb'},{pos:23,chord:'Bb'}]},
+        {lyric:'Plena liberdade em Jesus sem fim.',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Firme nas promessas de Jesus.',anchors:[{pos:0,chord:'Bb'},{pos:13,chord:'Eb'},{pos:21,chord:'F'},{pos:26,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Firme nas promessas do Senhor Jesus,',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Em amor ligado com a Sua cruz.',anchors:[{pos:0,chord:'Eb'},{pos:22,chord:'Bb'}]},
+        {lyric:'Cada dia mais alegro-me na luz.',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Firme nas promessas de Jesus.',anchors:[{pos:0,chord:'Bb'},{pos:13,chord:'Eb'},{pos:21,chord:'F'},{pos:26,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   108 — PELEJAR POR JESUS
+========================= */
+
+{
+  id:'108-harpa2',
+  number:'108',
+  title:'PELEJAR POR JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Por Jesus vamos pelejar, / Prosseguindo o nosso andar;',anchors:[{pos:1,chord:'C'},{pos:16,chord:'F'},{pos:29,chord:'G'},{pos:46,chord:'C'}]},
+        {lyric:'E com Ele, então, no céu, / Nós iremos a paz gozar.',anchors:[{pos:0,chord:'C'},{pos:14,chord:'F'},{pos:29,chord:'G'},{pos:49,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Lutemos todos contra o mal,',anchors:[{pos:1,chord:'C'},{pos:15,chord:'F'}]},
+        {lyric:'E vamos a Jesus seguir;',anchors:[{pos:2,chord:'G'},{pos:13,chord:'C'}]},
+        {lyric:'Ele é o nosso General',anchors:[{pos:3,chord:'C'},{pos:15,chord:'F'}]},
+        {lyric:'E a glória do porvir!',anchors:[{pos:5,chord:'G'},{pos:18,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Em Jesus temos nós poder; / Avancemos, já sem temer;',anchors:[{pos:1,chord:'C'},{pos:16,chord:'F'},{pos:28,chord:'G'},{pos:43,chord:'C'}]},
+        {lyric:'Confiando no Seu amor, / Vamos lutar, até vencer.',anchors:[{pos:1,chord:'C'},{pos:14,chord:'F'},{pos:26,chord:'G'},{pos:47,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Crentes, para Jesus olhai, / Pela fé, sempre, sim, lutai;',anchors:[{pos:1,chord:'C'},{pos:17,chord:'F'},{pos:30,chord:'G'},{pos:47,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'A Escritura nos diz assim: / Que Jesus é p’ra ti e mim,',anchors:[{pos:1,chord:'C'},{pos:17,chord:'F'},{pos:30,chord:'G'},{pos:47,chord:'C'}]},
+        {lyric:'O caminho, a luz veraz, / Que nos leva ao céu, enfim.',anchors:[{pos:0,chord:'C'},{pos:14,chord:'F'},{pos:27,chord:'G'},{pos:50,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   115 — TRABALHAI E ORAI
+========================= */
+
+{
+  id:'115-harpa2',
+  number:'115',
+  title:'TRABALHAI E ORAI',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Eu quero trabalhar p’ra meu Senhor,',anchors:[{pos:4,chord:'Ab'},{pos:31,chord:'Eb'}]},
+        {lyric:'Levando a Palavra com amor;',anchors:[{pos:3,chord:'Eb'},{pos:24,chord:'Ab'}]},
+        {lyric:'Quero eu cantar e orar,',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'E ocupado quero estar,',anchors:[{pos:5,chord:'Db'}]},
+        {lyric:'Sim, na vinha do Senhor.',anchors:[{pos:7,chord:'Eb'},{pos:20,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Trabalhai e orai,',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'Na seara e na vinha do Senhor;',anchors:[{pos:4,chord:'Ab'},{pos:26,chord:'Eb'}]},
+        {lyric:'Meu desejo é orar,',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'E ocupado quero estar',anchors:[{pos:5,chord:'Db'}]},
+        {lyric:'Sim, na vinha do Senhor.',anchors:[{pos:7,chord:'Eb'},{pos:20,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Eu quero, cada dia, trabalhar,',anchors:[{pos:3,chord:'Ab'},{pos:25,chord:'Eb'}]},
+        {lyric:'Escravos do pecado libertar;',anchors:[{pos:3,chord:'Eb'},{pos:24,chord:'Ab'}]},
+        {lyric:'Conduzi-los a Jesus,',anchors:[{pos:5,chord:'Ab'}]},
+        {lyric:'Nosso guia, nossa luz,',anchors:[{pos:7,chord:'Db'}]},
+        {lyric:'Sim, na vinha do Senhor.',anchors:[{pos:7,chord:'Eb'},{pos:20,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Eu quero ser obreiro de valor,',anchors:[{pos:4,chord:'Ab'},{pos:26,chord:'Eb'}]},
+        {lyric:'Confiando no poder do Salvador;',anchors:[{pos:4,chord:'Eb'},{pos:27,chord:'Ab'}]},
+        {lyric:'Se quiseres trabalhar,',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'Acharás também lugar,',anchors:[{pos:3,chord:'Db'}]},
+        {lyric:'Sim, na vinha do Senhor.',anchors:[{pos:7,chord:'Eb'},{pos:20,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   116 — LIVRE ESTOU
+========================= */
+
+{
+  id:'116-harpa2',
+  number:'116',
+  title:'LIVRE ESTOU',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Eu vagava pela senda de horror,',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Oprimido pelo pecado e temor.',anchors:[{pos:5,chord:'F'},{pos:26,chord:'C'}]},
+        {lyric:'Quando o Salvador eu vi,',anchors:[{pos:10,chord:'C'}]},
+        {lyric:'Sua terna voz ouvi,',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Meu Jesus me libertou por Seu amor.',anchors:[{pos:6,chord:'Gm'},{pos:18,chord:'C'},{pos:32,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Livre estou! Livre estou!',anchors:[{pos:8,chord:'F'}]},
+        {lyric:'Pela graça de Jesus livre estou;',anchors:[{pos:6,chord:'C'},{pos:16,chord:'G'},{pos:29,chord:'C'}]},
+        {lyric:'Livre estou! Livre estou!',anchors:[{pos:8,chord:'F'}]},
+        {lyric:'Aleluia! Pela fé, livre estou!',anchors:[{pos:3,chord:'F'},{pos:14,chord:'C'},{pos:26,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Eu vagava pela senda de horror,',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Não pensando no amor do Salvador;',anchors:[{pos:8,chord:'F'},{pos:30,chord:'C'}]},
+        {lyric:'Eu vagava sem ter luz,',anchors:[{pos:5,chord:'C'}]},
+        {lyric:'Longe do Senhor Jesus,',anchors:[{pos:7,chord:'F'}]},
+        {lyric:'Mas liberto, hoje canto a Deus louvor.',anchors:[{pos:6,chord:'Gm'},{pos:19,chord:'C'},{pos:34,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Eu vagava pela senda de horror,',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Mas, agora, quero andar com meu Senhor,',anchors:[{pos:7,chord:'F'},{pos:35,chord:'C'}]},
+        {lyric:'Quero ouvir Sua terna voz,',anchors:[{pos:8,chord:'C'}]},
+        {lyric:'E segui-Lo sempre após,',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Glória seja dada ao nosso bom Pastor.',anchors:[{pos:6,chord:'Gm'},{pos:20,chord:'C'},{pos:34,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   120 — NOITE DE PAZ
+========================= */
+
+{
+  id:'120-harpa2',
+  number:'120',
+  title:'NOITE DE PAZ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Noite de paz, noite de amor,',anchors:[{pos:2,chord:'C'}]},
+        {lyric:'Tudo dorme, em derredor!',anchors:[{pos:1,chord:'G'},{pos:16,chord:'C'}]},
+        {lyric:'Entre os astros que espargem a luz',anchors:[{pos:0,chord:'F'},{pos:23,chord:'C'}]},
+        {lyric:'Bela, indicando o menino Jesus,',anchors:[{pos:1,chord:'F'},{pos:20,chord:'C'}]},
+        {lyric:'Brilha a estrela da paz,',anchors:[{pos:1,chord:'G'},{pos:21,chord:'C'}]},
+        {lyric:'Brilha a estrela da paz.',anchors:[{pos:1,chord:'C'},{pos:12,chord:'G'},{pos:21,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Noite de paz, noite de amor;',anchors:[{pos:1,chord:'C'}]},
+        {lyric:'Ouve o fiel pastor',anchors:[{pos:0,chord:'G'},{pos:9,chord:'C'}]},
+        {lyric:'Coros celestes que cantam a paz,',anchors:[{pos:1,chord:'F'},{pos:20,chord:'C'}]},
+        {lyric:'Que nesta noite sublime nos traz,',anchors:[{pos:1,chord:'F'},{pos:19,chord:'C'}]},
+        {lyric:'O nosso bom Redentor,',anchors:[{pos:0,chord:'G'},{pos:15,chord:'C'}]},
+        {lyric:'O nosso bom Redentor.',anchors:[{pos:0,chord:'C'},{pos:9,chord:'G'},{pos:18,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Noite de paz, noite de amor;',anchors:[{pos:1,chord:'C'}]},
+        {lyric:'Oh! Que belo resplendor,',anchors:[{pos:0,chord:'G'},{pos:14,chord:'C'}]},
+        {lyric:'Paira no rosto do meigo Jesus!',anchors:[{pos:1,chord:'F'},{pos:19,chord:'C'}]},
+        {lyric:'E no presépio do mundo, a luz!',anchors:[{pos:0,chord:'F'},{pos:18,chord:'C'}]},
+        {lyric:'Astro de eterno fulgor,',anchors:[{pos:0,chord:'G'},{pos:20,chord:'C'}]},
+        {lyric:'Astro de eterno fulgor.',anchors:[{pos:0,chord:'C'},{pos:11,chord:'G'},{pos:20,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   123 — CRISTO VOLTARÁ
+========================= */
+
+{
+  id:'123-harpa2',
+  number:'123',
+  title:'CRISTO VOLTARÁ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Um dia, Cristo voltará; / Ao ascender, o prometeu;',anchors:[{pos:3,chord:'Ab'},{pos:8,chord:'Db'},{pos:20,chord:'Ab'},{pos:29,chord:'Eb'}]},
+        {lyric:'Do modo que subiu virá; / Há de ver o Rei Jesus, o povo Seu.',anchors:[{pos:3,chord:'Ab'},{pos:8,chord:'Db'},{pos:20,chord:'Ab'},{pos:32,chord:'Db'},{pos:45,chord:'Eb'},{pos:57,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Mui breve sim, Jesus virá,',anchors:[{pos:4,chord:'Db'},{pos:17,chord:'Ab'}]},
+        {lyric:'Alegre O verá Seu povo;',anchors:[{pos:0,chord:'Eb'},{pos:18,chord:'Ab'}]},
+        {lyric:'Velando, todos devem sempre estar,',anchors:[{pos:2,chord:'Db'},{pos:15,chord:'Ab'}]},
+        {lyric:'A fim de vê-Lo voltar.',anchors:[{pos:2,chord:'Eb'},{pos:18,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Os mensageiros do Senhor, / Afirmam que Jesus virá;',anchors:[{pos:3,chord:'Ab'},{pos:9,chord:'Db'},{pos:21,chord:'Ab'},{pos:29,chord:'Eb'}]},
+        {lyric:'E o poder Consolador / As fiéis promessas nos revelará.',anchors:[{pos:1,chord:'Ab'},{pos:7,chord:'Db'},{pos:17,chord:'Ab'},{pos:27,chord:'Db'},{pos:42,chord:'Eb'},{pos:52,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Oh! gozo sem comparação / No dia do meu Salvador,',anchors:[{pos:4,chord:'Ab'},{pos:10,chord:'Db'},{pos:29,chord:'Eb'}]},
+        {lyric:'Com a mui grande multidão, / Subiremos ao encontro do Senhor.',anchors:[{pos:3,chord:'Ab'},{pos:11,chord:'Db'},{pos:23,chord:'Ab'},{pos:33,chord:'Db'},{pos:44,chord:'Eb'},{pos:58,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Bem-vindo sejas, meu Senhor, / Em Tua gloriosa luz;',anchors:[{pos:4,chord:'Ab'},{pos:10,chord:'Db'},{pos:24,chord:'Ab'},{pos:34,chord:'Eb'}]},
+        {lyric:'E nossa fé terá valor;',anchors:[{pos:1,chord:'Ab'},{pos:7,chord:'Db'},{pos:18,chord:'Ab'}]},
+        {lyric:'Nós dizemos: “Ora, vem Senhor Jesus”.',anchors:[{pos:5,chord:'Db'},{pos:19,chord:'Eb'},{pos:32,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   124 — ADORAÇÃO
+========================= */
+
+{
+  id:'124-harpa2',
+  number:'124',
+  title:'ADORAÇÃO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Adorai o Rei do Universo!',anchors:[{pos:0,chord:'G'}]},
+        {lyric:'Terra e céus, cantai o Seu louvor!',anchors:[{pos:1,chord:'D'},{pos:9,chord:'G'},{pos:18,chord:'D'}]},
+        {lyric:'Todo o ser no grande mar submerso, / Louve ao Dominador!',anchors:[{pos:1,chord:'G'},{pos:38,chord:'C'},{pos:49,chord:'D'},{pos:53,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Todos juntos O louvemos!',anchors:[{pos:7,chord:'G'}]},
+        {lyric:'Grande Salvador e Redentor!',anchors:[{pos:1,chord:'D'},{pos:19,chord:'G'},{pos:24,chord:'D'}]},
+        {lyric:'Todos O louvemos!',anchors:[{pos:1,chord:'G'}]},
+        {lyric:'Régio Dominador!',anchors:[{pos:1,chord:'C'},{pos:9,chord:'D'},{pos:13,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Adorai-O, anjos poderosos,',anchors:[{pos:0,chord:'G'}]},
+        {lyric:'Vós que Sua glória contemplais!',anchors:[{pos:1,chord:'D'},{pos:9,chord:'G'},{pos:13,chord:'D'}]},
+        {lyric:'Vós, remidos, já vitoriosos; / Graças, rendei-Lhe mais!',anchors:[{pos:1,chord:'G'},{pos:32,chord:'C'},{pos:43,chord:'D'},{pos:51,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Sol e lua, coros estelares, / Sua majestade anunciai,',anchors:[{pos:1,chord:'G'},{pos:31,chord:'D'},{pos:35,chord:'G'},{pos:40,chord:'D'}]},
+        {lyric:'Hostes grandes, centos de milhares, / O Seu poder mostral!',anchors:[{pos:1,chord:'G'},{pos:38,chord:'C'},{pos:47,chord:'D'},{pos:55,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Ventos! Chuvas! Raios! Trovoadas! / Revelai o forte Criador!',anchors:[{pos:1,chord:'G'},{pos:37,chord:'D'},{pos:41,chord:'G'},{pos:47,chord:'D'}]},
+        {lyric:'Vós dizeis, ó serras elevadas, / Quão grande é meu Senhor!',anchors:[{pos:1,chord:'G'},{pos:35,chord:'C'},{pos:48,chord:'D'},{pos:55,chord:'G'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Altos cedros! Grama verdejante! / Esta sinfonia aumentai;',anchors:[{pos:0,chord:'G'},{pos:34,chord:'D'},{pos:40,chord:'G'},{pos:45,chord:'D'}]},
+        {lyric:'Aves, vermes, todo o ser gigante; / Gratos a Deus louvai!',anchors:[{pos:0,chord:'G'},{pos:37,chord:'C'},{pos:46,chord:'D'},{pos:54,chord:'G'}]}
+      ]
+    },
+    {
+      label:'6ª estrofe',
+      lines:[
+        {lyric:'Homens! Jovens! Velhos e meninos!',anchors:[{pos:1,chord:'G'}]},
+        {lyric:'Adorai ao vosso Redentor!',anchors:[{pos:0,chord:'D'},{pos:4,chord:'G'},{pos:11,chord:'D'}]},
+        {lyric:'Reis e sábios, grandes, pequeninos, / Dai-Lhe veraz louvor!',anchors:[{pos:1,chord:'G'},{pos:39,chord:'C'},{pos:49,chord:'D'},{pos:56,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   126 — BEM-AVENTURANÇA DO CRENTE
+========================= */
+
+{
+  id:'126-harpa2',
+  number:'126',
+  title:'BEM-AVENTURANÇA DO CRENTE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Bem-aventurado o que confia',anchors:[{pos:5,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'No Senhor, como fez Abraão;',anchors:[{pos:7,chord:'F'},{pos:24,chord:'Bb'}]},
+        {lyric:'Ele creu, ainda que não via,',anchors:[{pos:5,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'E, assim, a fé não foi em vão.',anchors:[{pos:5,chord:'F'},{pos:26,chord:'Bb'}]},
+        {lyric:'É feliz quem segue, fielmente,',anchors:[{pos:4,chord:'Bb'},{pos:25,chord:'F'}]},
+        {lyric:'Nos caminhos santos do Senhor,',anchors:[{pos:6,chord:'Gm'},{pos:14,chord:'C'},{pos:27,chord:'F'}]},
+        {lyric:'Na tribulação é paciente,',anchors:[{pos:6,chord:'Bb'},{pos:19,chord:'Eb'}]},
+        {lyric:'Esperando no seu Salvador.',anchors:[{pos:4,chord:'F'},{pos:22,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Os heróis da Bíblia Sagrada,',anchors:[{pos:5,chord:'Bb'},{pos:22,chord:'Eb'}]},
+        {lyric:'Não fruíram logo seus troféus;',anchors:[{pos:7,chord:'F'},{pos:25,chord:'Bb'}]},
+        {lyric:'Mas levaram sempre a cruz pesada,',anchors:[{pos:6,chord:'Bb'},{pos:28,chord:'Eb'}]},
+        {lyric:'Para obter poder dos céus,',anchors:[{pos:5,chord:'F'},{pos:21,chord:'Bb'}]},
+        {lyric:'E depois, saíram pelo mundo,',anchors:[{pos:4,chord:'Bb'},{pos:23,chord:'F'}]},
+        {lyric:'Como mensageiros do Senhor,',anchors:[{pos:5,chord:'Gm'},{pos:11,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'Com coragem e amor profundo,',anchors:[{pos:6,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'Proclamando Cristo, o Salvador.',anchors:[{pos:7,chord:'F'},{pos:27,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Quem quiser de Deus ter a coroa,',anchors:[{pos:8,chord:'Bb'},{pos:28,chord:'Eb'}]},
+        {lyric:'Passará por mais tribulação;',anchors:[{pos:5,chord:'F'},{pos:25,chord:'Bb'}]},
+        {lyric:'Às alturas santas ninguém voa,',anchors:[{pos:5,chord:'Bb'},{pos:26,chord:'Eb'}]},
+        {lyric:'Sem as asas da humilhação;',anchors:[{pos:7,chord:'F'},{pos:23,chord:'Bb'}]},
+        {lyric:'O Senhor tem dado aos Seus queridos,',anchors:[{pos:5,chord:'Bb'},{pos:31,chord:'F'}]},
+        {lyric:'Parte do Seu glorioso ser;',anchors:[{pos:5,chord:'Gm'},{pos:14,chord:'C'},{pos:23,chord:'F'}]},
+        {lyric:'Quem no coração for mais ferido,',anchors:[{pos:8,chord:'Bb'},{pos:26,chord:'Eb'}]},
+        {lyric:'Mais daquela glória há de ter.',anchors:[{pos:8,chord:'F'},{pos:26,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quando aqui as flores já fenecem,',anchors:[{pos:9,chord:'Bb'},{pos:27,chord:'Eb'}]},
+        {lyric:'As do céu começam a brilhar;',anchors:[{pos:7,chord:'F'},{pos:24,chord:'Bb'}]},
+        {lyric:'Quando as esperanças desvanecem,',anchors:[{pos:10,chord:'Bb'},{pos:26,chord:'Eb'}]},
+        {lyric:'O aflito crente vai orar;',anchors:[{pos:4,chord:'F'},{pos:21,chord:'Bb'}]},
+        {lyric:'Os mais belos hinos e poesias,',anchors:[{pos:8,chord:'Bb'},{pos:25,chord:'F'}]},
+        {lyric:'Foram escritos em tribulação,',anchors:[{pos:8,chord:'Gm'},{pos:15,chord:'C'},{pos:25,chord:'F'}]},
+        {lyric:'E do céu, as lindas melodias,',anchors:[{pos:5,chord:'Bb'},{pos:24,chord:'Eb'}]},
+        {lyric:'Se ouviram, na escuridão.',anchors:[{pos:6,chord:'F'},{pos:22,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Sim, confia tu, inteiramente;',anchors:[{pos:8,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'Na imensa graça do Senhor;',anchors:[{pos:5,chord:'F'},{pos:22,chord:'Bb'}]},
+        {lyric:'Seja de ti longe o desalento',anchors:[{pos:4,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'E confia no Seu santo amor.',anchors:[{pos:5,chord:'F'},{pos:23,chord:'Bb'}]},
+        {lyric:'Aleluia seja a divisa,',anchors:[{pos:3,chord:'Bb'},{pos:17,chord:'F'}]},
+        {lyric:'Do herói e todo o vencedor;',anchors:[{pos:5,chord:'Gm'},{pos:12,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'E do céu mais forte vem a brisa,',anchors:[{pos:5,chord:'Bb'},{pos:27,chord:'Eb'}]},
+        {lyric:'Que te leva ao seio do Senhor.',anchors:[{pos:8,chord:'F'},{pos:26,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   127 — O SENHOR DA CEIFA CHAMA
+========================= */
+
+{
+  id:'127-harpa2',
+  number:'127',
+  title:'O SENHOR DA CEIFA CHAMA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'O Senhor da ceifa está chamando;',anchors:[{pos:0,chord:'G'},{pos:27,chord:'C'}]},
+        {lyric:'“Quem quer ir por Mim a procurar',anchors:[{pos:2,chord:'D'},{pos:30,chord:'G'}]},
+        {lyric:'Almas que no mundo, vão chorando;',anchors:[{pos:0,chord:'G'},{pos:28,chord:'C'}]},
+        {lyric:'Sem da salvação participar?”',anchors:[{pos:1,chord:'D'},{pos:24,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Fala Deus! Fala Deus!',anchors:[{pos:6,chord:'G'},{pos:17,chord:'D'}]},
+        {lyric:'Toca-me com brasa do altar;',anchors:[{pos:0,chord:'D'},{pos:24,chord:'G'}]},
+        {lyric:'Fala Deus! Fala Deus!',anchors:[{pos:6,chord:'G'},{pos:17,chord:'C'}]},
+        {lyric:'Sim, alegre, atendo ao Teu mandar.',anchors:[{pos:1,chord:'D'},{pos:31,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'O profeta a Deus se aproximando,',anchors:[{pos:0,chord:'G'},{pos:27,chord:'C'}]},
+        {lyric:'Considera-se um pecador,',anchors:[{pos:1,chord:'D'},{pos:21,chord:'G'}]},
+        {lyric:'Mas, o fogo santo o queimando,',anchors:[{pos:1,chord:'G'},{pos:25,chord:'C'}]},
+        {lyric:'Torna-o útil para seu Senhor.',anchors:[{pos:1,chord:'D'},{pos:25,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Muitos são os que vão expirando',anchors:[{pos:1,chord:'G'},{pos:27,chord:'C'}]},
+        {lyric:'Sem ter esperança de ver Deus:',anchors:[{pos:1,chord:'D'},{pos:26,chord:'G'}]},
+        {lyric:'Vai depressa lhes anunciando,',anchors:[{pos:1,chord:'G'},{pos:24,chord:'C'}]},
+        {lyric:'Que Jesus os leva para os céus.',anchors:[{pos:1,chord:'D'},{pos:27,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Breve, os trabalhos serão findos,',anchors:[{pos:1,chord:'G'},{pos:26,chord:'C'}]},
+        {lyric:'Bênçãos vão os servos desfrutar;',anchors:[{pos:1,chord:'D'},{pos:29,chord:'G'}]},
+        {lyric:'E Jesus os saudará: “Bem-vindos”,',anchors:[{pos:0,chord:'G'},{pos:26,chord:'C'}]},
+        {lyric:'Esta glória espero alcançar.',anchors:[{pos:1,chord:'D'},{pos:24,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   141 — GUIA-ME SEMPRE, MEU SENHOR
+========================= */
+
+{
+  id:'141-harpa2',
+  number:'141',
+  title:'GUIA-ME SEMPRE, MEU SENHOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Aonde guiar-me meu Senhor,',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'Eu seguirei, por Seu amor;',anchors:[{pos:0,chord:'Ab'},{pos:8,chord:'Eb'},{pos:18,chord:'Bb'}]},
+        {lyric:'É Sua mão que me conduz,',anchors:[{pos:0,chord:'Eb'}]},
+        {lyric:'Por mim ferida sobre a cruz.',anchors:[{pos:10,chord:'Eb'},{pos:15,chord:'Bb'},{pos:25,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Guia-me sempre, meu Senhor,',anchors:[{pos:9,chord:'Ab'},{pos:24,chord:'Eb'}]},
+        {lyric:'Guia meus passos, Salvador;',anchors:[{pos:10,chord:'Ab'},{pos:19,chord:'F'},{pos:24,chord:'Bb'}]},
+        {lyric:'Tu me constraste sobre a cruz;',anchors:[{pos:11,chord:'Eb'},{pos:27,chord:'Ab'}]},
+        {lyric:'Rege-me em tudo, meu Jesus.',anchors:[{pos:11,chord:'Bb'},{pos:23,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Acho prazer em Te seguir;',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'Descanso e paz me faz sentir;',anchors:[{pos:0,chord:'Ab'},{pos:11,chord:'Eb'},{pos:19,chord:'Bb'}]},
+        {lyric:'Doce é a mim o Teu querer,',anchors:[{pos:0,chord:'Eb'}]},
+        {lyric:'Gozo me traz Te obedecer.',anchors:[{pos:8,chord:'Eb'},{pos:17,chord:'Bb'},{pos:21,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Sigo sem medo o meu Senhor,',anchors:[{pos:9,chord:'Eb'}]},
+        {lyric:'Que me encheu do Seu amor;',anchors:[{pos:0,chord:'Ab'},{pos:10,chord:'Eb'},{pos:18,chord:'Bb'}]},
+        {lyric:'Sentindo perto a Sua mão,',anchors:[{pos:0,chord:'Eb'}]},
+        {lyric:'Posso cantar na escuridão.',anchors:[{pos:9,chord:'Eb'},{pos:18,chord:'Bb'},{pos:23,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Para Seu reino me conduz,',anchors:[{pos:10,chord:'Eb'}]},
+        {lyric:'Pelo jardim e pela cruz;',anchors:[{pos:0,chord:'Ab'},{pos:8,chord:'Eb'},{pos:20,chord:'Bb'}]},
+        {lyric:'Lá ficou morto o velho “eu”,',anchors:[{pos:0,chord:'Eb'}]},
+        {lyric:'Lá meu espírito reviveu.',anchors:[{pos:9,chord:'Eb'},{pos:16,chord:'Bb'},{pos:21,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   142 — A CIDADE CELESTE
+========================= */
+
+{
+  id:'142-harpa2',
+  number:'142',
+  title:'A CIDADE CELESTE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Ó Sião celeste, repouso dos santos,',anchors:[{pos:3,chord:'C'},{pos:10,chord:'F'},{pos:19,chord:'G'},{pos:29,chord:'C'}]},
+        {lyric:'O Teu arquiteto se chama o SENHOR;',anchors:[{pos:3,chord:'F'},{pos:11,chord:'D'},{pos:31,chord:'G'}]},
+        {lyric:'Em Ti entraremos, com gozo e canto,',anchors:[{pos:4,chord:'C'},{pos:12,chord:'G'},{pos:23,chord:'C'}]},
+        {lyric:'Com os que adoram o bom Salvador,',anchors:[{pos:4,chord:'F'},{pos:13,chord:'C'},{pos:21,chord:'G'},{pos:30,chord:'C'}]},
+        {lyric:'Em bela planície estás situada,',anchors:[{pos:4,chord:'C'},{pos:11,chord:'F'},{pos:27,chord:'C'}]},
+        {lyric:'E que majestosa a senha é tu!',anchors:[{pos:2,chord:'Am'},{pos:12,chord:'D'},{pos:27,chord:'G'}]},
+        {lyric:'De pedras preciosas estás adornada,',anchors:[{pos:4,chord:'C'},{pos:30,chord:'G'},{pos:33,chord:'C'}]},
+        {lyric:'Demonstras a glória de Cristo Jesus.',anchors:[{pos:2,chord:'Am'},{pos:15,chord:'G'},{pos:33,chord:'C'}]},
+        {lyric:'De Cristo Jesus, de Cristo Jesus.',anchors:[{pos:4,chord:'G'},{pos:13,chord:'C'}]},
+        {lyric:'Demonstras a glória de Cristo Jesus.',anchors:[{pos:2,chord:'Am'},{pos:14,chord:'G'},{pos:33,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Teus belos caminhos tratados com zelo,',anchors:[{pos:6,chord:'C'},{pos:14,chord:'F'},{pos:24,chord:'G'},{pos:34,chord:'C'}]},
+        {lyric:'E as tuas torres, que vistas farão!',anchors:[{pos:2,chord:'F'},{pos:11,chord:'D'},{pos:32,chord:'G'}]},
+        {lyric:'De todos os palácios, grandioso é o modelo;',anchors:[{pos:4,chord:'C'},{pos:15,chord:'G'},{pos:28,chord:'C'}]},
+        {lyric:'Em Ti nós teremos a consolação;',anchors:[{pos:3,chord:'F'},{pos:13,chord:'C'},{pos:21,chord:'G'},{pos:28,chord:'C'}]},
+        {lyric:'As portas do muro são todas formosas,',anchors:[{pos:4,chord:'C'},{pos:14,chord:'F'},{pos:32,chord:'C'}]},
+        {lyric:'A praça é calçada de ouro e luz;',anchors:[{pos:2,chord:'Am'},{pos:14,chord:'D'},{pos:29,chord:'G'}]},
+        {lyric:'Em Ti essas coisas são mui gloriosas,',anchors:[{pos:4,chord:'C'},{pos:32,chord:'G'},{pos:34,chord:'C'}]},
+        {lyric:'E és toda cheia da paz de Jesus!',anchors:[{pos:1,chord:'Am'},{pos:12,chord:'G'},{pos:29,chord:'C'}]},
+        {lyric:'Da paz de Jesus, da paz de Jesus.',anchors:[{pos:4,chord:'G'},{pos:13,chord:'C'}]},
+        {lyric:'E és toda cheia da paz de Jesus.',anchors:[{pos:1,chord:'Am'},{pos:12,chord:'G'},{pos:29,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Jamais haverá em ti noite alguma,',anchors:[{pos:3,chord:'C'},{pos:11,chord:'F'},{pos:21,chord:'G'},{pos:29,chord:'C'}]},
+        {lyric:'Teu grande luzeiro perpétuo será;',anchors:[{pos:5,chord:'F'},{pos:14,chord:'D'},{pos:31,chord:'G'}]},
+        {lyric:'Sem a luz do sol, nem d’estrelas ou lua,',anchors:[{pos:4,chord:'C'},{pos:14,chord:'G'},{pos:27,chord:'C'}]},
+        {lyric:'A glória de Cristo te alumiará.',anchors:[{pos:4,chord:'F'},{pos:14,chord:'C'},{pos:23,chord:'G'},{pos:29,chord:'C'}]},
+        {lyric:'E neste esplendor, de um sol verdadeiro,',anchors:[{pos:3,chord:'C'},{pos:11,chord:'F'},{pos:35,chord:'C'}]},
+        {lyric:'Os santos e anjos do céu entrarão,',anchors:[{pos:3,chord:'Am'},{pos:12,chord:'D'},{pos:31,chord:'G'}]},
+        {lyric:'E virá na frente Jesus, o Cordeiro,',anchors:[{pos:2,chord:'C'},{pos:30,chord:'G'},{pos:33,chord:'C'}]},
+        {lyric:'Com Ele p’ra sempre ali reinarão.',anchors:[{pos:3,chord:'Am'},{pos:14,chord:'G'},{pos:30,chord:'C'}]},
+        {lyric:'Ali reinarão, ali reinarão,',anchors:[{pos:1,chord:'G'},{pos:10,chord:'C'}]},
+        {lyric:'Com Ele p’ra sempre ali reinarão.',anchors:[{pos:3,chord:'Am'},{pos:14,chord:'G'},{pos:30,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Oh! Que grande festa nos é concedida,',anchors:[{pos:5,chord:'C'},{pos:16,chord:'F'},{pos:24,chord:'G'},{pos:33,chord:'C'}]},
+        {lyric:'Com a mesa posta, espera o Senhor,',anchors:[{pos:4,chord:'F'},{pos:12,chord:'D'},{pos:30,chord:'G'}]},
+        {lyric:'A todos inscritos no livro da vida,',anchors:[{pos:3,chord:'C'},{pos:12,chord:'G'},{pos:21,chord:'C'}]},
+        {lyric:'E que já da morte não têm mais temor;',anchors:[{pos:3,chord:'F'},{pos:13,chord:'C'},{pos:23,chord:'G'},{pos:34,chord:'C'}]},
+        {lyric:'De todos os que foram por Cristo comprados,',anchors:[{pos:4,chord:'C'},{pos:17,chord:'F'},{pos:37,chord:'C'}]},
+        {lyric:'O lindo cortejo composto será;',anchors:[{pos:2,chord:'Am'},{pos:12,chord:'D'},{pos:27,chord:'G'}]},
+        {lyric:'E Deus, que há dado o Seu filho amado,',anchors:[{pos:3,chord:'C'},{pos:34,chord:'G'},{pos:36,chord:'C'}]},
+        {lyric:'Com Cristo na glória, os consolará.',anchors:[{pos:4,chord:'Am'},{pos:15,chord:'G'},{pos:32,chord:'C'}]},
+        {lyric:'Os consolará, os consolará,',anchors:[{pos:4,chord:'G'},{pos:10,chord:'C'}]},
+        {lyric:'Com Cristo na glória, os consolará.',anchors:[{pos:4,chord:'Am'},{pos:15,chord:'G'},{pos:32,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   144 — VEM À ASSEMBLÉIA DE DEUS
+========================= */
+
+{
+  id:'144-harpa2',
+  number:'144',
+  title:'VEM À ASSEMBLÉIA DE DEUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'À Assembléia de Deus, vem comigo,',anchors:[{pos:8,chord:'Bb'},{pos:30,chord:'Eb'}]},
+        {lyric:'Ouvir a Palavra de Deus;',anchors:[{pos:3,chord:'F'},{pos:20,chord:'Bb'}]},
+        {lyric:'E terás a certeza, contigo,',anchors:[{pos:4,chord:'Eb'},{pos:22,chord:'Bb'}]},
+        {lyric:'Que Jesus é o caminho dos céus.',anchors:[{pos:7,chord:'F'},{pos:26,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Ó vem, vem, vem, vem!',anchors:[{pos:8,chord:'Bb'}]},
+        {lyric:'Vem à Assembléia e louvemos',anchors:[{pos:1,chord:'Bb'},{pos:25,chord:'Eb'}]},
+        {lyric:'Ao nosso bom Deus Redentor,',anchors:[{pos:4,chord:'F'},{pos:23,chord:'Bb'}]},
+        {lyric:'Pois maior alegria não temos,',anchors:[{pos:8,chord:'Eb'},{pos:22,chord:'Bb'}]},
+        {lyric:'Que fruir Seu imenso amor.',anchors:[{pos:6,chord:'Bb/F'},{pos:16,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Vem, irmão, à Assembléia dos Santos,',anchors:[{pos:7,chord:'Bb'},{pos:33,chord:'Eb'}]},
+        {lyric:'Sentir o poder do Senhor',anchors:[{pos:4,chord:'F'},{pos:21,chord:'Bb'}]},
+        {lyric:'E ali entoar lindos cantos',anchors:[{pos:2,chord:'Eb'},{pos:21,chord:'Bb'}]},
+        {lyric:'Exultando no Consolador.',anchors:[{pos:5,chord:'F'},{pos:21,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Na Assembléia de Deus tu estejas',anchors:[{pos:8,chord:'Bb'},{pos:29,chord:'Eb'}]},
+        {lyric:'Humilde aos pés do Senhor;',anchors:[{pos:3,chord:'F'},{pos:22,chord:'Bb'}]},
+        {lyric:'Santidade convém à Igreja,',anchors:[{pos:5,chord:'Eb'},{pos:20,chord:'Bb'}]},
+        {lyric:'P’ra gozarmos celeste amor.',anchors:[{pos:8,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Nós sentimos a santa presença',anchors:[{pos:7,chord:'Bb'},{pos:27,chord:'Eb'}]},
+        {lyric:'Do nosso querido Jesus;',anchors:[{pos:4,chord:'F'},{pos:19,chord:'Bb'}]},
+        {lyric:'Anulada foi tua sentença;',anchors:[{pos:3,chord:'Eb'},{pos:19,chord:'Bb'}]},
+        {lyric:'Deixa as trevas e vem para a luz.',anchors:[{pos:10,chord:'F'},{pos:29,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   147 — SERVIR A JESUS
+========================= */
+
+{
+  id:'147-harpa2',
+  number:'147',
+  title:'SERVIR A JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quero eu servir-Te, ó meu Rei Jesus,',anchors:[{pos:1,chord:'C'}]},
+        {lyric:'E contigo sempre caminhar na luz,',anchors:[{pos:0,chord:'F'},{pos:23,chord:'C'},{pos:30,chord:'G'}]},
+        {lyric:'Tendo com o povo de Deus comunhão',anchors:[{pos:1,chord:'C'}]},
+        {lyric:'E dos meus pecados purificação.',anchors:[{pos:7,chord:'G'},{pos:28,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Sim, ó meu Senhor,',anchors:[{pos:0,chord:'C'},{pos:15,chord:'F'}]},
+        {lyric:'Quero seguir-Te, ó Deus de amor.',anchors:[{pos:9,chord:'C'},{pos:29,chord:'G'}]},
+        {lyric:'Sempre Te servindo,',anchors:[{pos:1,chord:'C'},{pos:13,chord:'F'}]},
+        {lyric:'E também dando a Ti louvor.',anchors:[{pos:10,chord:'G'},{pos:24,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'No Teu bom serviço tenho eu prazer,',anchors:[{pos:0,chord:'C'}]},
+        {lyric:'Nele muita graça eu vou receber;',anchors:[{pos:1,chord:'F'},{pos:24,chord:'C'},{pos:29,chord:'G'}]},
+        {lyric:'Sempre falarei assim do Teu amor,',anchors:[{pos:1,chord:'C'}]},
+        {lyric:'E Te glorificarei, meu Salvador.',anchors:[{pos:6,chord:'G'},{pos:29,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Desça Tua graça sobre mim, Senhor,',anchors:[{pos:1,chord:'C'}]},
+        {lyric:'Para trabalhar com mais e mais fervor,',anchors:[{pos:0,chord:'F'},{pos:27,chord:'C'},{pos:35,chord:'G'}]},
+        {lyric:'Dá-me entendimento e veraz saber,',anchors:[{pos:1,chord:'C'}]},
+        {lyric:'Para alegre, eu fazer o Teu querer.',anchors:[{pos:6,chord:'G'},{pos:32,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Só em Ti confio, meu Senhor e Rei;',anchors:[{pos:0,chord:'C'}]},
+        {lyric:'Só em Ti vitória eu alcançarei.',anchors:[{pos:0,chord:'F'},{pos:23,chord:'C'},{pos:28,chord:'G'}]},
+        {lyric:'E contigo quero sempre aqui viver,',anchors:[{pos:0,chord:'C'}]},
+        {lyric:'’ Té que p’ra Sião, me venhas receber.',anchors:[{pos:10,chord:'G'},{pos:35,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   151 — FALA, JESUS QUERIDO
+========================= */
+
+{
+  id:'151-harpa2',
+  number:'151',
+  title:'FALA, JESUS QUERIDO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Fala, Jesus querido; fala-me, hoje sim!',anchors:[{pos:0,chord:'Eb'},{pos:14,chord:'Fm'},{pos:21,chord:'Bb'},{pos:36,chord:'Eb'}]},
+        {lyric:'Fala com Tua bondade; fica ao pé de mim;',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Ab'},{pos:21,chord:'Bb'},{pos:37,chord:'Eb'}]},
+        {lyric:'Meu coração aberto ’stá p’ra Tua voz ouvir,',anchors:[{pos:1,chord:'Eb'},{pos:13,chord:'Fm'},{pos:20,chord:'Bb'},{pos:39,chord:'Eb'}]},
+        {lyric:'Enche-me de louvores e gozo p’ra Te servir.',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Ab'},{pos:20,chord:'Bb'},{pos:40,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Fala-me suavemente! Fala, com muito amor!',anchors:[{pos:0,chord:'Eb'},{pos:13,chord:'Fm'},{pos:20,chord:'Bb'},{pos:38,chord:'Eb'}]},
+        {lyric:'Vencedor para sempre, livre Te hei de pôr,',anchors:[{pos:0,chord:'Eb'},{pos:10,chord:'C'},{pos:14,chord:'Fm'},{pos:22,chord:'Bb'},{pos:39,chord:'Eb'}]},
+        {lyric:'Fala-me cada dia, sempre em ternura e tom;',anchors:[{pos:0,chord:'Eb'},{pos:13,chord:'Fm'},{pos:19,chord:'Bb'},{pos:38,chord:'Eb'}]},
+        {lyric:'Ouvir Tua voz eu quero e neste mesmo som.',anchors:[{pos:0,chord:'Eb'},{pos:10,chord:'C'},{pos:17,chord:'Fm'},{pos:22,chord:'Bb'},{pos:37,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Para teus filhos fala, e, no caminho bom,',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Fm'},{pos:22,chord:'Bb'},{pos:38,chord:'Eb'}]},
+        {lyric:'Pela bondade os guia a pedir o santo dom;',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Ab'},{pos:23,chord:'Bb'},{pos:38,chord:'Eb'}]},
+        {lyric:'Quererão consagrar-se para suas vidas dar.',anchors:[{pos:1,chord:'Eb'},{pos:14,chord:'Fm'},{pos:22,chord:'Bb'},{pos:38,chord:'Eb'}]},
+        {lyric:'Obedecendo a Cristo e com fervor O amar.',anchors:[{pos:0,chord:'Eb'},{pos:14,chord:'Ab'},{pos:19,chord:'Bb'},{pos:36,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Como no tempo antigo, Tu revelaste a lei,',anchors:[{pos:0,chord:'Eb'},{pos:15,chord:'Fm'},{pos:22,chord:'Bb'},{pos:36,chord:'Eb'}]},
+        {lyric:'Mostra-me Tua vontade, e à Tua santa grei;',anchors:[{pos:1,chord:'Eb'},{pos:16,chord:'Ab'},{pos:21,chord:'Bb'},{pos:38,chord:'Eb'}]},
+        {lyric:'Deixa-me gloriar-Te, quero a Ti louvar,',anchors:[{pos:0,chord:'Eb'},{pos:13,chord:'Fm'},{pos:22,chord:'Bb'},{pos:35,chord:'Eb'}]},
+        {lyric:'Cantar alegremente e sempre Te honrar.',anchors:[{pos:1,chord:'Eb'},{pos:13,chord:'Ab'},{pos:18,chord:'Bb'},{pos:34,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   154 — DOCE NOME DE JESUS
+========================= */
+
+{
+  id:'154-harpa2',
+  number:'154',
+  title:'DOCE NOME DE JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Oh! doce nome de Jesus! / Que belo é a Ti cantar,',anchors:[{pos:4,chord:'C'},{pos:15,chord:'G'},{pos:31,chord:'G'},{pos:40,chord:'C'}]},
+        {lyric:'Co’a alma cheia proclamar / O nome bom de Jesus!',anchors:[{pos:5,chord:'C'},{pos:17,chord:'F'},{pos:36,chord:'D'},{pos:43,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Jesus, ó meu doce Rei!',anchors:[{pos:1,chord:'C'},{pos:13,chord:'G'}]},
+        {lyric:'Jesus, verdadeiro Deus!',anchors:[{pos:1,chord:'G'},{pos:13,chord:'C'}]},
+        {lyric:'Jesus, sempre louvarei',anchors:[{pos:1,chord:'C'},{pos:15,chord:'F'}]},
+        {lyric:'De coração, Teu nome.',anchors:[{pos:8,chord:'G'},{pos:18,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Adoro o nome de Jesus; / Jamais me falta Seu amor,',anchors:[{pos:2,chord:'C'},{pos:14,chord:'G'},{pos:28,chord:'G'},{pos:42,chord:'C'}]},
+        {lyric:'E põe, à parte, minha dor, / O nome bom de Jesus.',anchors:[{pos:3,chord:'C'},{pos:17,chord:'F'},{pos:37,chord:'D'},{pos:44,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Tão puro o nome de Jesus! / Que meu pesar pode tirar.',anchors:[{pos:4,chord:'C'},{pos:17,chord:'G'},{pos:33,chord:'G'},{pos:45,chord:'C'}]},
+        {lyric:'A grata paz também me dá / O nome bom de Jesus.',anchors:[{pos:3,chord:'C'},{pos:16,chord:'F'},{pos:35,chord:'D'},{pos:42,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'No doce nome de Jesus, / A minha alma salva está,',anchors:[{pos:4,chord:'C'},{pos:14,chord:'G'},{pos:28,chord:'G'},{pos:38,chord:'C'}]},
+        {lyric:'E nEle tu te salvarás; / No nome bom de Jesus.',anchors:[{pos:3,chord:'C'},{pos:14,chord:'F'},{pos:34,chord:'D'},{pos:41,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   155 — IMPLORAMOS TEU PODER
+========================= */
+
+{
+  id:'155-harpa2',
+  number:'155',
+  title:'IMPLORAMOS TEU PODER',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Imploramos, nosso Salvador,',anchors:[{pos:6,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Divinal, poder renovador,',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Bendita promessa paternal!',anchors:[{pos:3,chord:'Bb'},{pos:23,chord:'F'}]},
+        {lyric:'Vem encher-nos de real valor.',anchors:[{pos:8,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'Do pleno poder celestial,',anchors:[{pos:3,chord:'Bb'},{pos:22,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Com o óleo, sim, vem nos ungir,',anchors:[{pos:6,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Pai celeste, faze-nos fruir,',anchors:[{pos:7,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Tu já prometeste derramar,',anchors:[{pos:3,chord:'Bb'},{pos:23,chord:'F'}]},
+        {lyric:'Tuas bênçãos e nos revestir,',anchors:[{pos:6,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'P’ra Tua Palavra proclamar,',anchors:[{pos:5,chord:'Bb'},{pos:24,chord:'F'}]},
+        {lyric:'Com poder, com poder, com poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Com o fogo vem nos inflamar,',anchors:[{pos:7,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'E de toda a mancha nos limpar,',anchors:[{pos:6,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Aquece os frios, ó Senhor,',anchors:[{pos:2,chord:'Bb'},{pos:23,chord:'F'}]},
+        {lyric:'Faze os que dormem despertar.',anchors:[{pos:5,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'Nós Te suplicamos com fervor,',anchors:[{pos:4,chord:'Bb'},{pos:26,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Como a brisa, queiras assoprar,',anchors:[{pos:8,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Deus bendito, vem nos outorgar,',anchors:[{pos:9,chord:'F'}]},
+        {lyric:'Teu poder, Teu poder, Teu poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Perene e doce comunhão,',anchors:[{pos:2,chord:'Bb'},{pos:20,chord:'F'}]},
+        {lyric:'Quero aqui contigo, ó Pai, gozar;',anchors:[{pos:8,chord:'C'},{pos:30,chord:'F'}]},
+        {lyric:'Depressa nos enche o coração,',anchors:[{pos:3,chord:'Bb'},{pos:26,chord:'F'}]},
+        {lyric:'Com poder, com poder, com poder.',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   156 — A OVELHA PERDIDA
+========================= */
+
+{
+  id:'156-harpa2',
+  number:'156',
+  title:'A OVELHA PERDIDA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'O bom Pastor buscou-me,',anchors:[{pos:3,chord:'G'},{pos:17,chord:'D'}]},
+        {lyric:'Já longe do redil,',anchors:[{pos:4,chord:'D'},{pos:15,chord:'G'}]},
+        {lyric:'E com ternura achou-me,',anchors:[{pos:3,chord:'G'},{pos:17,chord:'C'}]},
+        {lyric:'Caído, triste, vil!',anchors:[{pos:2,chord:'A'},{pos:16,chord:'D'}]},
+        {lyric:'As chagas com amor pensou,',anchors:[{pos:4,chord:'D'},{pos:11,chord:'G'},{pos:16,chord:'D'},{pos:23,chord:'G'}]},
+        {lyric:'E ao lar nos braços me levou.',anchors:[{pos:5,chord:'A'},{pos:20,chord:'D'},{pos:22,chord:'A'},{pos:26,chord:'D'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Sim, Jesus amou-me,',anchors:[{pos:1,chord:'G'},{pos:13,chord:'D'}]},
+        {lyric:'Com amor buscou-me,',anchors:[{pos:1,chord:'G'}]},
+        {lyric:'Ele mesmo restaurou-me a Deus;',anchors:[{pos:0,chord:'G'},{pos:11,chord:'D'},{pos:17,chord:'G'},{pos:26,chord:'D'}]},
+        {lyric:'Por Seu sangue restaurou-me a Deus.',anchors:[{pos:1,chord:'G'},{pos:9,chord:'C'},{pos:16,chord:'D'},{pos:31,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Seguiu-me, bem distante,',anchors:[{pos:4,chord:'G'},{pos:19,chord:'D'}]},
+        {lyric:'Do Seu lugar, no céu,',anchors:[{pos:4,chord:'D'},{pos:18,chord:'G'}]},
+        {lyric:'E disse, em voz amante:',anchors:[{pos:3,chord:'G'},{pos:18,chord:'C'}]},
+        {lyric:'“Achei-te, tu és Meu”.',anchors:[{pos:4,chord:'D'},{pos:11,chord:'A'},{pos:18,chord:'D'}]},
+        {lyric:'Jamais senti tão grande amor,',anchors:[{pos:3,chord:'D'},{pos:10,chord:'G'},{pos:19,chord:'D'},{pos:26,chord:'G'}]},
+        {lyric:'Como este do meu bom Pastor.',anchors:[{pos:5,chord:'A'},{pos:18,chord:'D'},{pos:22,chord:'A'},{pos:25,chord:'D'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Por Ele sou querido,',anchors:[{pos:4,chord:'G'},{pos:16,chord:'D'}]},
+        {lyric:'Que graça singular!',anchors:[{pos:5,chord:'D'},{pos:16,chord:'G'}]},
+        {lyric:'Pois Ele foi ferido,',anchors:[{pos:5,chord:'G'},{pos:15,chord:'C'}]},
+        {lyric:'A fim de me salvar;',anchors:[{pos:2,chord:'D'},{pos:9,chord:'A'},{pos:16,chord:'D'}]},
+        {lyric:'Assim, ovelha dEle sou,',anchors:[{pos:2,chord:'D'},{pos:8,chord:'G'},{pos:15,chord:'D'},{pos:20,chord:'G'}]},
+        {lyric:'E com o Seu rebanho vou.',anchors:[{pos:3,chord:'A'},{pos:15,chord:'D'},{pos:17,chord:'A'},{pos:21,chord:'D'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Prossigo alegre agora,',anchors:[{pos:4,chord:'G'},{pos:18,chord:'D'}]},
+        {lyric:'Deus dá poder cabal',anchors:[{pos:6,chord:'D'},{pos:17,chord:'G'}]},
+        {lyric:'E graça salvadora,',anchors:[{pos:3,chord:'G'},{pos:14,chord:'C'}]},
+        {lyric:'Protege-me do mal,',anchors:[{pos:3,chord:'D'},{pos:8,chord:'A'},{pos:15,chord:'D'}]},
+        {lyric:'O bom Pastor comigo está,',anchors:[{pos:3,chord:'D'},{pos:10,chord:'G'},{pos:16,chord:'D'},{pos:23,chord:'G'}]},
+        {lyric:'Meus passos Ele guiará.',anchors:[{pos:6,chord:'A'},{pos:17,chord:'D'},{pos:19,chord:'A'},{pos:21,chord:'D'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   166 — DEIXA ENTRAR O REI DA GLÓRIA
+========================= */
+
+{
+  id:'166-harpa2',
+  number:'166',
+  title:'DEIXA ENTRAR O REI DA GLÓRIA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Ouves tu? Jesus te chama, / Sim, te chama, ó pecador!',anchors:[{pos:0,chord:'Bb'},{pos:19,chord:'Eb'},{pos:22,chord:'Bb'},{pos:29,chord:'F'},{pos:50,chord:'Bb'}]},
+        {lyric:'A Jesus, que salva e ama, / Vem agora, sem temor.',anchors:[{pos:0,chord:'Bb'},{pos:20,chord:'Eb'},{pos:23,chord:'Bb'},{pos:29,chord:'F'},{pos:46,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Deixa entrar o Rei da glória',anchors:[{pos:1,chord:'F'},{pos:23,chord:'Bb'}]},
+        {lyric:'Em ti mesmo, ó pecador;',anchors:[{pos:0,chord:'Eb'},{pos:20,chord:'F'}]},
+        {lyric:'Quem é este Rei da glória?',anchors:[{pos:1,chord:'Bb'}]},
+        {lyric:'É Jesus, o teu Senhor. Amém',anchors:[{pos:0,chord:'Eb'},{pos:5,chord:'F'},{pos:18,chord:'Bb'},{pos:21,chord:'Eb/Bb'},{pos:26,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Para o mundo e o pecado / Tens no coração lugar,',anchors:[{pos:0,chord:'Bb'},{pos:19,chord:'Eb'},{pos:21,chord:'Bb'},{pos:27,chord:'F'},{pos:44,chord:'Bb'}]},
+        {lyric:'Mas Jesus ressuscitado, / Tu não podes abrigar?',anchors:[{pos:0,chord:'Bb'},{pos:17,chord:'Eb'},{pos:20,chord:'Bb'},{pos:27,chord:'F'},{pos:43,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Do prazer, a vista linda, / Deste mundo sedutor,',anchors:[{pos:0,chord:'Bb'},{pos:19,chord:'Eb'},{pos:22,chord:'Bb'},{pos:29,chord:'F'},{pos:44,chord:'Bb'}]},
+        {lyric:'Sim, um dia aqui se finda, / Com a morte, ó pecador!',anchors:[{pos:1,chord:'Bb'},{pos:20,chord:'Eb'},{pos:23,chord:'Bb'},{pos:30,chord:'F'},{pos:49,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Hoje é dia aceitável / Para vires t’entregar',anchors:[{pos:0,chord:'Bb'},{pos:15,chord:'Eb'},{pos:18,chord:'Bb'},{pos:24,chord:'F'},{pos:42,chord:'Bb'}]},
+        {lyric:'A Jesus, que mui amável, / Quer, e pode te salvar.',anchors:[{pos:0,chord:'Bb'},{pos:18,chord:'Eb'},{pos:20,chord:'Bb'},{pos:28,chord:'F'},{pos:47,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   169 — OH! JESUS ME AMA
+========================= */
+
+{
+  id:'169-harpa2',
+  number:'169',
+  title:'OH! JESUS ME AMA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Longe do Senhor, andava,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'No caminho de horror,',anchors:[{pos:1,chord:'D'},{pos:18,chord:'A'}]},
+        {lyric:'Por Jesus não perguntava,',anchors:[{pos:1,chord:'D'},{pos:20,chord:'G'}]},
+        {lyric:'Nem queria o Seu amor.',anchors:[{pos:1,chord:'D'},{pos:14,chord:'A'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Oh! por que Jesus me ama?',anchors:[{pos:0,chord:'G'},{pos:21,chord:'D'}]},
+        {lyric:'Eu não posso t’explicar!',anchors:[{pos:0,chord:'D'},{pos:21,chord:'A'}]},
+        {lyric:'Mas, a ti também te chama,',anchors:[{pos:1,chord:'D'},{pos:22,chord:'G'}]},
+        {lyric:'Pois deseja te salvar!',anchors:[{pos:1,chord:'D'},{pos:12,chord:'A'},{pos:19,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'No juízo não pensava,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Nem na minha perdição,',anchors:[{pos:1,chord:'D'},{pos:19,chord:'A'}]},
+        {lyric:'Nem minh’alma desejava',anchors:[{pos:1,chord:'D'},{pos:18,chord:'G'}]},
+        {lyric:'A eterna salvação.',anchors:[{pos:0,chord:'D'},{pos:10,chord:'A'},{pos:15,chord:'D'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Já cansado do pecado,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Fui aos pés do Salvador,',anchors:[{pos:1,chord:'D'},{pos:21,chord:'A'}]},
+        {lyric:'E ali, caiu o fardo',anchors:[{pos:0,chord:'D'},{pos:15,chord:'G'}]},
+        {lyric:'De tristezas e de dor.',anchors:[{pos:0,chord:'D'},{pos:12,chord:'A'},{pos:19,chord:'D'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Como é maravilhoso,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Pertencer ao meu Jesus!',anchors:[{pos:1,chord:'D'},{pos:20,chord:'A'}]},
+        {lyric:'Ter a graça, o repouso,',anchors:[{pos:1,chord:'D'},{pos:18,chord:'G'}]},
+        {lyric:'E ficar ao pé da cruz!',anchors:[{pos:0,chord:'D'},{pos:12,chord:'A'},{pos:19,chord:'D'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   171 — UM PECADOR REMIDO
+========================= */
+
+{
+  id:'171-harpa2',
+  number:'171',
+  title:'UM PECADOR REMIDO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Era um pecador, andava sem Jesus,',anchors:[{pos:0,chord:'Bb'},{pos:29,chord:'Cm'}]},
+        {lyric:'Não tinha esperança, nem divina luz;',anchors:[{pos:1,chord:'F'},{pos:33,chord:'Bb'}]},
+        {lyric:'Hoje sou remido, Cristo me salvou,',anchors:[{pos:0,chord:'Bb'},{pos:30,chord:'Eb'}]},
+        {lyric:'Co’o Seu sangue me lavou!',anchors:[{pos:1,chord:'F'},{pos:22,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Que amor me concedeu Jesus,',anchors:[{pos:1,chord:'Bb'},{pos:23,chord:'Cm'}]},
+        {lyric:'Gozo santo e celeste luz;',anchors:[{pos:1,chord:'F'},{pos:21,chord:'Bb'}]},
+        {lyric:'Cristo, breve, do céu descerá,',anchors:[{pos:1,chord:'Bb'},{pos:27,chord:'Eb'}]},
+        {lyric:'E consigo, então, me levará.',anchors:[{pos:0,chord:'Cm'},{pos:14,chord:'F'},{pos:25,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'O Consolador já veio em mim morar,',anchors:[{pos:0,chord:'Bb'},{pos:29,chord:'Cm'}]},
+        {lyric:'A Palavra santa veio iluminar;',anchors:[{pos:0,chord:'F'},{pos:26,chord:'Bb'}]},
+        {lyric:'Quero ser guiado por tão clara luz,',anchors:[{pos:1,chord:'Bb'},{pos:31,chord:'Eb'}]},
+        {lyric:'Que a Cristo me conduz.',anchors:[{pos:1,chord:'F'},{pos:20,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Vem, Jesus amado, vem sem demorar,',anchors:[{pos:0,chord:'Bb'},{pos:30,chord:'Cm'}]},
+        {lyric:'Eu estou ansioso p’ra no céu entrar;',anchors:[{pos:1,chord:'F'},{pos:31,chord:'Bb'}]},
+        {lyric:'Vem sem mais tardança, faz raiar a luz,',anchors:[{pos:0,chord:'Bb'},{pos:35,chord:'Eb'}]},
+        {lyric:'“Ora vem, Senhor Jesus”',anchors:[{pos:1,chord:'F'},{pos:19,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Queres, pecador, gozar a salvação?',anchors:[{pos:1,chord:'Bb'},{pos:30,chord:'Cm'}]},
+        {lyric:'Vem a Cristo, hoje, receber perdão,',anchors:[{pos:1,chord:'F'},{pos:31,chord:'Bb'}]},
+        {lyric:'Cristo te aceita, pobre pecador,',anchors:[{pos:1,chord:'Bb'},{pos:28,chord:'Eb'}]},
+        {lyric:'Nos Seus braços de amor!',anchors:[{pos:1,chord:'F'},{pos:20,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   175 — IRMÃOS AMADOS
+========================= */
+
+{
+  id:'175-harpa2',
+  number:'175',
+  title:'IRMÃOS AMADOS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Irmãos amados - E resgatados,',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'Segui avante - E triunfantes,',anchors:[{pos:7,chord:'Bb'},{pos:22,chord:'Eb'}]},
+        {lyric:'Combateremos - E venceremos,',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'No nome santo de Jesus!',anchors:[{pos:9,chord:'Ab'},{pos:14,chord:'Bb'},{pos:20,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'No nome santo - alegre canto:',anchors:[{pos:8,chord:'Ab'},{pos:24,chord:'Eb'}]},
+        {lyric:'Eu fui lavado - Santificado;',anchors:[{pos:9,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'Vivi perdido - Mas sou remido.',anchors:[{pos:7,chord:'Ab'},{pos:25,chord:'Eb'}]},
+        {lyric:'No nome santo de Jesus!',anchors:[{pos:8,chord:'Bb'},{pos:19,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Irmãos amados - Santificados,',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'Vivei unidos - Pois sois remidos,',anchors:[{pos:7,chord:'Bb'},{pos:27,chord:'Eb'}]},
+        {lyric:'Não mais temendo - O bem fazendo,',anchors:[{pos:12,chord:'Eb'}]},
+        {lyric:'No nome santo de Jesus!',anchors:[{pos:9,chord:'Ab'},{pos:14,chord:'Bb'},{pos:19,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Irmãos amados - Purificados,',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'Sede valentes - E mui prudentes,',anchors:[{pos:7,chord:'Bb'},{pos:25,chord:'Eb'}]},
+        {lyric:'Estais lavados - E libertados,',anchors:[{pos:9,chord:'Eb'}]},
+        {lyric:'No nome santo de Jesus!',anchors:[{pos:8,chord:'Ab'},{pos:14,chord:'Bb'},{pos:19,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   185 — INVOCAÇÃO E LOUVOR
+========================= */
+
+{
+  id:'185-harpa2',
+  number:'185',
+  title:'INVOCAÇÃO E LOUVOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Vem Tu, ó Rei dos reis,',anchors:[{pos:0,chord:'F'},{pos:3,chord:'Dm'},{pos:7,chord:'Bb'},{pos:11,chord:'C'}]},
+        {lyric:'Guiar os teus fiéis p’ra Te louvar.',anchors:[{pos:0,chord:'F'},{pos:10,chord:'C'},{pos:16,chord:'Dm'},{pos:20,chord:'Bb'},{pos:25,chord:'C'},{pos:31,chord:'F'}]},
+        {lyric:'Grande e glorioso Ser, Pai de todo o poder,',anchors:[{pos:2,chord:'F'},{pos:23,chord:'C'}]},
+        {lyric:'Vem sobre nós reger, oh! Deus sem par!',anchors:[{pos:1,chord:'F'},{pos:21,chord:'Bb'},{pos:26,chord:'C'},{pos:35,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Vem Tu, Verbo de Deus,',anchors:[{pos:1,chord:'F'},{pos:3,chord:'Dm'},{pos:8,chord:'Bb'},{pos:12,chord:'C'}]},
+        {lyric:'Fazer chegar aos céus nossa oração,',anchors:[{pos:1,chord:'F'},{pos:10,chord:'C'},{pos:17,chord:'Dm'},{pos:22,chord:'Bb'},{pos:26,chord:'C'},{pos:32,chord:'F'}]},
+        {lyric:'Vem, sim, abençoar teu povo e prosperar',anchors:[{pos:1,chord:'F'},{pos:20,chord:'C'}]},
+        {lyric:'Mensagem que falar da salvação.',anchors:[{pos:1,chord:'F'},{pos:19,chord:'Bb'},{pos:23,chord:'C'},{pos:28,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Vem, Tu, Consolador,',anchors:[{pos:1,chord:'F'},{pos:5,chord:'Dm'},{pos:9,chord:'Bb'},{pos:13,chord:'C'}]},
+        {lyric:'Inspira e dá fervor às orações;',anchors:[{pos:0,chord:'F'},{pos:10,chord:'C'},{pos:17,chord:'Dm'},{pos:20,chord:'Bb'},{pos:23,chord:'C'},{pos:27,chord:'F'}]},
+        {lyric:'Espírito de paz, afasta Satanás,',anchors:[{pos:0,chord:'F'},{pos:17,chord:'C'}]},
+        {lyric:'E plena graça traz aos corações.',anchors:[{pos:0,chord:'F'},{pos:19,chord:'Bb'},{pos:24,chord:'C'},{pos:28,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Ao grande trino Deus',anchors:[{pos:0,chord:'F'},{pos:2,chord:'Dm'},{pos:7,chord:'Bb'},{pos:11,chord:'C'}]},
+        {lyric:'Louvem os anjos Seus e nós também,',anchors:[{pos:1,chord:'F'},{pos:10,chord:'C'},{pos:16,chord:'Dm'},{pos:20,chord:'Bb'},{pos:24,chord:'C'},{pos:31,chord:'F'}]},
+        {lyric:'A Deus nosso Senhor: Pai, Filho e Condutor',anchors:[{pos:0,chord:'F'},{pos:22,chord:'C'}]},
+        {lyric:'Louvemos com fervor, p’ra sempre. Amém.',anchors:[{pos:1,chord:'F'},{pos:21,chord:'Bb'},{pos:27,chord:'C'},{pos:36,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   186 — DE VALOR EM VALOR
+========================= */
+
+{
+  id:'186-harpa2',
+  number:'186',
+  title:'DE VALOR EM VALOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Pela fé que uma vez me foi dada,',anchors:[{pos:6,chord:'F'},{pos:28,chord:'C'}]},
+        {lyric:'P’ra seguir o Cordeiro de Deus,',anchors:[{pos:9,chord:'C'},{pos:27,chord:'F'}]},
+        {lyric:'Pela graça de Deus enviada,',anchors:[{pos:6,chord:'F'},{pos:22,chord:'Bb'}]},
+        {lyric:'Andarei, com valor, para os céus.',anchors:[{pos:5,chord:'C'},{pos:29,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Quero andar de valor em valor',anchors:[{pos:9,chord:'F'},{pos:18,chord:'D'},{pos:26,chord:'Gm'}]},
+        {lyric:'E seguir a Jesus, meu Senhor;',anchors:[{pos:6,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'Té que um dia receba no céu',anchors:[{pos:11,chord:'F'},{pos:24,chord:'Bb'}]},
+        {lyric:'A coroa, que me dará Deus.',anchors:[{pos:5,chord:'C'},{pos:22,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'De Deus, quero vestir a armadura,',anchors:[{pos:10,chord:'F'},{pos:29,chord:'C'}]},
+        {lyric:'P’ra lutar com coragem e valor,',anchors:[{pos:8,chord:'C'},{pos:28,chord:'F'}]},
+        {lyric:'Pois aqui a peleja é dura,',anchors:[{pos:7,chord:'F'},{pos:21,chord:'Bb'}]},
+        {lyric:'Contra as hostes do vil tentador.',anchors:[{pos:11,chord:'C'},{pos:30,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Em Jesus eu farei mil proezas,',anchors:[{pos:6,chord:'F'},{pos:25,chord:'C'}]},
+        {lyric:'No combate da fé e do amor;',anchors:[{pos:7,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'NEle tenho vigor e destreza,',anchors:[{pos:6,chord:'F'},{pos:22,chord:'Bb'}]},
+        {lyric:'P’ra lutar e p’ra ser vencedor!',anchors:[{pos:8,chord:'C'},{pos:28,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Eu direi, ao findar esta liça:',anchors:[{pos:6,chord:'F'},{pos:25,chord:'C'}]},
+        {lyric:'Combati o combate de amor',anchors:[{pos:5,chord:'C'},{pos:23,chord:'F'}]},
+        {lyric:'E coroa terei de justiça,',anchors:[{pos:4,chord:'F'},{pos:19,chord:'Bb'}]},
+        {lyric:'Que no céu me dará o Senhor.',anchors:[{pos:8,chord:'C'},{pos:25,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   187 — MAIS PERTO, MEU DEUS, DE TI!
+========================= */
+
+{
+  id:'187-harpa2',
+  number:'187',
+  title:'MAIS PERTO, MEU DEUS, DE TI!',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Mais perto quero estar / Meu Deus, de Ti!',anchors:[{pos:1,chord:'F'},{pos:12,chord:'Bb'},{pos:26,chord:'F'},{pos:38,chord:'C'}]},
+        {lyric:'Inda que seja a dor / Que me una a Ti,',anchors:[{pos:0,chord:'F'},{pos:9,chord:'Bb'},{pos:23,chord:'C'},{pos:35,chord:'F'}]},
+        {lyric:'Sempre hei de suplicar / Mais perto quero estar',anchors:[{pos:1,chord:'F'},{pos:26,chord:'F'},{pos:45,chord:'C'}]},
+        {lyric:'Mais perto quero estar / Meu Deus, de Ti!',anchors:[{pos:1,chord:'F'},{pos:12,chord:'Bb'},{pos:26,chord:'C'},{pos:38,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Andando triste, aqui / Na solidão,',anchors:[{pos:0,chord:'F'},{pos:8,chord:'Bb'},{pos:24,chord:'F'},{pos:31,chord:'C'}]},
+        {lyric:'Paz e descanso a mim / Teus braços dão;',anchors:[{pos:1,chord:'F'},{pos:9,chord:'Bb'},{pos:23,chord:'C'},{pos:36,chord:'F'}]},
+        {lyric:'Nas trevas vou sonhar, / Mais perto quero estar,',anchors:[{pos:1,chord:'F'},{pos:26,chord:'F'},{pos:45,chord:'C'}]},
+        {lyric:'Mais perto quero estar, / Meu Deus, de Ti!',anchors:[{pos:1,chord:'F'},{pos:12,chord:'Bb'},{pos:27,chord:'C'},{pos:39,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Minh’alma cantará / A Ti, Senhor!',anchors:[{pos:1,chord:'F'},{pos:10,chord:'Bb'},{pos:20,chord:'F'},{pos:30,chord:'C'}]},
+        {lyric:'E em Betel alçará / Padrão de amor,',anchors:[{pos:1,chord:'F'},{pos:10,chord:'Bb'},{pos:21,chord:'C'},{pos:32,chord:'F'}]},
+        {lyric:'Eu sempre hei de rogar / Mais perto quero estar,',anchors:[{pos:1,chord:'F'},{pos:26,chord:'F'},{pos:45,chord:'C'}]},
+        {lyric:'Mais perto quero estar, / Meu Deus, de Ti!',anchors:[{pos:1,chord:'F'},{pos:12,chord:'Bb'},{pos:27,chord:'C'},{pos:39,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'E, quando Cristo, enfim, / Me vier chamar,',anchors:[{pos:0,chord:'F'},{pos:10,chord:'Bb'},{pos:27,chord:'F'},{pos:39,chord:'C'}]},
+        {lyric:'Nos céus com serafins, / Irei morar.',anchors:[{pos:1,chord:'F'},{pos:13,chord:'Bb'},{pos:24,chord:'C'},{pos:33,chord:'F'}]},
+        {lyric:'Então me alegrarei / Perto de Ti, meu Rei.',anchors:[{pos:1,chord:'F'},{pos:22,chord:'F'},{pos:39,chord:'C'}]},
+        {lyric:'Perto de Ti, meu Rei, / Meus Deus, de Ti!',anchors:[{pos:1,chord:'F'},{pos:13,chord:'Bb'},{pos:26,chord:'C'},{pos:38,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   192 — PELO SANGUE
+========================= */
+
+{
+  id:'192-harpa2',
+  number:'192',
+  title:'PELO SANGUE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Pelo mundo brilha a luz, / Desde que morreu Jesus,',anchors:[{pos:6,chord:'Eb'},{pos:27,chord:'Bb'},{pos:33,chord:'Cm'},{pos:46,chord:'Ab'}]},
+        {lyric:'Pendurado lá na cruz do Calvário! / Os pecados carregou',anchors:[{pos:5,chord:'Eb'},{pos:27,chord:'Bb'},{pos:41,chord:'Eb'}]},
+        {lyric:'E de culpa nos livrou, / Com o sangue que manou, no Calvário!',anchors:[{pos:5,chord:'Ab'},{pos:32,chord:'Eb'},{pos:55,chord:'Bb'},{pos:57,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Pelo sangue, pelo sangue,',anchors:[{pos:5,chord:'Ab'},{pos:19,chord:'Eb'}]},
+        {lyric:'Somos redimidos, sim',anchors:[{pos:6,chord:'Bb'}]},
+        {lyric:'Pelo sangue carmezim;',anchors:[{pos:5,chord:'Eb'}]},
+        {lyric:'Pelo sangue, pelo sangue,',anchors:[{pos:5,chord:'Ab'},{pos:19,chord:'Eb'}]},
+        {lyric:'Pelo sangue de Jesus, no Calvário!',anchors:[{pos:5,chord:'Eb'},{pos:28,chord:'Bb'},{pos:30,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Antes, tinha mui temor, / Mas, agora, tenho amor,',anchors:[{pos:7,chord:'Eb'},{pos:26,chord:'Bb'},{pos:32,chord:'Cm'},{pos:46,chord:'Ab'}]},
+        {lyric:'Pois compreendo o valor do Calvário; / Eu vivi na perdição',anchors:[{pos:9,chord:'Eb'},{pos:30,chord:'Bb'},{pos:43,chord:'Eb'}]},
+        {lyric:'Mas achei a salvação / Pela grande redenção: o Calvário!',anchors:[{pos:6,chord:'Ab'},{pos:28,chord:'Eb'},{pos:50,chord:'Bb'},{pos:52,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'És um grande pecador? / Eis aqui Teu Salvador!',anchors:[{pos:7,chord:'Eb'},{pos:24,chord:'Bb'},{pos:29,chord:'Cm'},{pos:43,chord:'Ab'}]},
+        {lyric:'Tema do bom pregador: o Calvário, / O Cordeiro divinal',anchors:[{pos:5,chord:'Eb'},{pos:26,chord:'Bb'},{pos:41,chord:'Eb'}]},
+        {lyric:'Padeceu na cruz teu mal, / E oferece graça tal, no Calvário.',anchors:[{pos:4,chord:'Ab'},{pos:32,chord:'Eb'},{pos:54,chord:'Bb'},{pos:56,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   193 — A ALMA ABATIDA
+========================= */
+
+{
+  id:'193-harpa2',
+  number:'193',
+  title:'A ALMA ABATIDA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Se tu, minh’alma, a Deus suplicas,',anchors:[{pos:12,chord:'F'}]},
+        {lyric:'E não recebes, confiando fica',anchors:[{pos:8,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'Em Suas promessas, que são mui ricas,',anchors:[{pos:12,chord:'F'}]},
+        {lyric:'E infalíveis p’ra te valer.',anchors:[{pos:6,chord:'C'},{pos:24,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Por que te abates, ó minha alma?',anchors:[{pos:13,chord:'C'},{pos:27,chord:'F'}]},
+        {lyric:'E te comoves, perdendo a calma?',anchors:[{pos:8,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'Não tenhas medo, em Deus espera,',anchors:[{pos:11,chord:'Bb'},{pos:28,chord:'F'}]},
+        {lyric:'Porque bem cedo, Jesus virá.',anchors:[{pos:11,chord:'C'},{pos:25,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Ele intercede por ti, minh’alma;',anchors:[{pos:10,chord:'F'}]},
+        {lyric:'Espera nEle, com fé e calma;',anchors:[{pos:7,chord:'C'},{pos:23,chord:'F'}]},
+        {lyric:'Jesus de todos teus males salva,',anchors:[{pos:10,chord:'F'}]},
+        {lyric:'E te abençoa, dos altos céus.',anchors:[{pos:9,chord:'C'},{pos:25,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Terás em breve, as dores findas,',anchors:[{pos:11,chord:'F'}]},
+        {lyric:'No dia alegre da Sua vinda;',anchors:[{pos:8,chord:'C'},{pos:22,chord:'F'}]},
+        {lyric:'Se Cristo tarda, espera ainda',anchors:[{pos:11,chord:'F'}]},
+        {lyric:'Mais um pouquinho, e O verás.',anchors:[{pos:12,chord:'C'},{pos:26,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   196 — UMA FLOR GLORIOSA
+========================= */
+
+{
+  id:'196-harpa2',
+  number:'196',
+  title:'UMA FLOR GLORIOSA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Já achei uma flor gloriosa, / E quem deseja a mesma terá;',anchors:[{pos:6,chord:'C'},{pos:23,chord:'G'},{pos:37,chord:'G'},{pos:54,chord:'C'}]},
+        {lyric:'A rosa de Saron preciosa / Entre mil mais beleza terá;',anchors:[{pos:4,chord:'C'},{pos:21,chord:'G'},{pos:34,chord:'G'},{pos:51,chord:'C'}]},
+        {lyric:'No vale de sombra e morte, / Nas alturas de glória e luz,',anchors:[{pos:5,chord:'C'},{pos:21,chord:'F'},{pos:34,chord:'G'},{pos:54,chord:'C'}]},
+        {lyric:'Esta rosa será a minha sorte, / Precioso p’ra mim é Jesus!',anchors:[{pos:6,chord:'C'},{pos:24,chord:'F'},{pos:37,chord:'G'},{pos:55,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Precioso p’ra mim é Jesus!',anchors:[{pos:4,chord:'C'},{pos:23,chord:'G'}]},
+        {lyric:'Precioso p’ra mim é Jesus!',anchors:[{pos:4,chord:'G'},{pos:23,chord:'C'}]},
+        {lyric:'Eu confesso na vida e na morte',anchors:[{pos:6,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'Que tudo p’ra mim é Jesus!',anchors:[{pos:5,chord:'G'},{pos:23,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Já de muitos foi achada a rosa',anchors:[{pos:7,chord:'C'},{pos:27,chord:'G'}]},
+        {lyric:'E provado o excelente odor',anchors:[{pos:6,chord:'G'},{pos:24,chord:'C'}]},
+        {lyric:'E o poder desta flor gloriosa / Que dá vida ao vil pecador.',anchors:[{pos:7,chord:'C'},{pos:25,chord:'G'},{pos:37,chord:'G'},{pos:57,chord:'C'}]},
+        {lyric:'Mui zeloso pela lei foi Saulo, / Perseguia o povo de Deus,',anchors:[{pos:6,chord:'C'},{pos:25,chord:'F'},{pos:39,chord:'G'},{pos:54,chord:'C'}]},
+        {lyric:'Mas transformado foi em um Paulo, / ',anchors:[{pos:10,chord:'C'},{pos:28,chord:'F'}]},
+        {lyric:'Pois achou ele a rosa dos céus.',anchors:[{pos:8,chord:'G'},{pos:27,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Vai buscar a Jesus precioso, / Vai depressa, a noite já vem,',anchors:[{pos:8,chord:'C'},{pos:24,chord:'G'},{pos:39,chord:'G'},{pos:57,chord:'C'}]},
+        {lyric:'E, se perdes o amor glorioso, / Será triste p’ra ti o além;',anchors:[{pos:7,chord:'C'},{pos:25,chord:'G'},{pos:39,chord:'G'},{pos:56,chord:'C'}]},
+        {lyric:'Esta flor hoje é ofertada / A quem humildemente a buscar;',anchors:[{pos:7,chord:'C'},{pos:22,chord:'F'},{pos:35,chord:'G'},{pos:54,chord:'C'}]},
+        {lyric:'Será logo da terra tirada, / Para brilhar em outro lugar.',anchors:[{pos:6,chord:'C'},{pos:21,chord:'F'},{pos:35,chord:'G'},{pos:54,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   198 — JESUS, O BOM AMIGO
+========================= */
+
+{
+  id:'198-harpa2',
+  number:'198',
+  title:'JESUS, O BOM AMIGO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Achei um bom amigo, / Jesus, o Salvador,',anchors:[{pos:3,chord:'F'},{pos:25,chord:'Bb'},{pos:37,chord:'F'}]},
+        {lyric:'O escolhido dos milhares para mim;',anchors:[{pos:7,chord:'F'},{pos:31,chord:'C'}]},
+        {lyric:'Dos vales é o lírio, é o forte Mediador,',anchors:[{pos:5,chord:'F'},{pos:26,chord:'Bb'},{pos:37,chord:'F'}]},
+        {lyric:'Que me purifica e guarda para Si,',anchors:[{pos:8,chord:'F'},{pos:20,chord:'Bb'},{pos:26,chord:'C'},{pos:30,chord:'F'}]},
+        {lyric:'Consolador amado, meu protetor do mal,',anchors:[{pos:3,chord:'Bb'},{pos:22,chord:'F'}]},
+        {lyric:' Solicitude minha toma a Si.',anchors:[{pos:4,chord:'F'},{pos:25,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Dos vales é o lírio, a estrela da manhã,',anchors:[{pos:5,chord:'F'},{pos:25,chord:'Bb'},{pos:37,chord:'F'}]},
+        {lyric:'O escolhido dos milhares para mim.',anchors:[{pos:7,chord:'F'},{pos:19,chord:'Bb'},{pos:26,chord:'C'},{pos:31,chord:'F'}]},
+        {lyric:'Consolador amado, meu protetor do mal,',anchors:[{pos:3,chord:'Bb'},{pos:23,chord:'F'}]},
+        {lyric:'Solicitude minha toma a Si,',anchors:[{pos:2,chord:'F'},{pos:24,chord:'C'}]},
+        {lyric:'Dos vales é o lírio, a estrela da manhã,',anchors:[{pos:5,chord:'F'},{pos:26,chord:'Bb'},{pos:37,chord:'F'}]},
+        {lyric:'O escolhido dos milhares para mim.',anchors:[{pos:7,chord:'F'},{pos:19,chord:'Bb'},{pos:26,chord:'C'},{pos:31,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Levou-me as dores todas, / As mágoas lhe entreguei;',anchors:[{pos:2,chord:'F'},{pos:30,chord:'Bb'},{pos:48,chord:'F'}]},
+        {lyric:'Minha fortaleza é, na tentação.',anchors:[{pos:6,chord:'F'},{pos:28,chord:'C'}]},
+        {lyric:'Deixei, por Ele tudo; os ídolos queimei;',anchors:[{pos:4,chord:'F'},{pos:24,chord:'Bb'},{pos:37,chord:'F'}]},
+        {lyric:'Ele me conserva santo o coração,',anchors:[{pos:5,chord:'F'},{pos:16,chord:'Bb'},{pos:24,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Que o mundo me abandone; persiga o tentador;',anchors:[{pos:7,chord:'Bb'},{pos:28,chord:'F'}]},
+        {lyric:'Jesus me guarda até da vida o fim.',anchors:[{pos:2,chord:'F'},{pos:31,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Não desampara nunca, / Nem me abandonará,',anchors:[{pos:5,chord:'F'},{pos:28,chord:'Bb'},{pos:38,chord:'F'}]},
+        {lyric:'Se fiel e obediente eu viver;',anchors:[{pos:5,chord:'F'},{pos:26,chord:'C'}]},
+        {lyric:'Um muro é de fogo, que me protegerá,',anchors:[{pos:4,chord:'F'},{pos:25,chord:'Bb'},{pos:33,chord:'F'}]},
+        {lyric:'Té que venha a mim o tempo de morrer,',anchors:[{pos:8,chord:'F'},{pos:21,chord:'Bb'},{pos:27,chord:'C'},{pos:34,chord:'F'}]},
+        {lyric:'Ao céu então voando, Sua glória eu verei',anchors:[{pos:3,chord:'Bb'},{pos:26,chord:'F'}]},
+        {lyric:'Onde a dor e a morte nunca vêm.',anchors:[{pos:5,chord:'F'},{pos:29,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   200 — O BONDOSO AMIGO
+========================= */
+
+{
+  id:'200-harpa2',
+  number:'200',
+  title:'O BONDOSO AMIGO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quão bondoso amigo é Cristo! / Carregou a nossa dor ',anchors:[{pos:0,chord:'F'},{pos:8,chord:'F7'},{pos:22,chord:'Bb'},{pos:32,chord:'F'},{pos:49,chord:'C'}]},
+        {lyric:'E nos manda que levemos / Os cuidados ao Senhor',anchors:[{pos:7,chord:'F7'},{pos:18,chord:'Bb'},{pos:26,chord:'C'},{pos:45,chord:'F'}]},
+        {lyric:'Falta ao coração dorido / Gozo, paz, consolação?',anchors:[{pos:0,chord:'C7'},{pos:19,chord:'F'},{pos:26,chord:'Bb'},{pos:45,chord:'C'}]},
+        {lyric:'Isso é porque não levamos / Tudo a Deus em oração',anchors:[{pos:0,chord:'F'},{pos:7,chord:'F7'},{pos:20,chord:'Bb'},{pos:28,chord:'C'},{pos:47,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Tu estás fraco e carregado / De cuidados e temor',anchors:[{pos:0,chord:'F'},{pos:10,chord:'F7'},{pos:22,chord:'Bb'},{pos:30,chord:'F'},{pos:46,chord:'C'}]},
+        {lyric:'A Jesus, refúgio eterno, / Vai com fé teu mal expor',anchors:[{pos:0,chord:'F'},{pos:6,chord:'F7'},{pos:18,chord:'Bb'},{pos:27,chord:'C'},{pos:49,chord:'F'}]},
+        {lyric:'Teus amigos te desprezam? / Conta-Lhe isto em oração',anchors:[{pos:0,chord:'C7'},{pos:19,chord:'F'},{pos:29,chord:'Bb'},{pos:50,chord:'C'}]},
+        {lyric:'E com seu amor tão terno / Paz terás no coração',anchors:[{pos:0,chord:'F'},{pos:6,chord:'F7'},{pos:19,chord:'Bb'},{pos:27,chord:'C'},{pos:45,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Cristo é verdadeiro amigo, / Disto provas nos mostrou',anchors:[{pos:0,chord:'F'},{pos:8,chord:'F7'},{pos:21,chord:'Bb'},{pos:30,chord:'F'},{pos:51,chord:'C'}]},
+        {lyric:'Quando pra levar consigo / O culpado encarnou',anchors:[{pos:1,chord:'F'},{pos:6,chord:'F7'},{pos:19,chord:'Bb'},{pos:27,chord:'C'},{pos:43,chord:'F'}]},
+        {lyric:'Derramou seu sangue puro, / Nossa mancha pra lavar',anchors:[{pos:0,chord:'C7'},{pos:21,chord:'F'},{pos:29,chord:'Bb'},{pos:48,chord:'C'}]},
+        {lyric:'Gozo em vida e no futuro / NEle podemos alcançar',anchors:[{pos:1,chord:'F'},{pos:7,chord:'F7'},{pos:20,chord:'Bb'},{pos:28,chord:'C'},{pos:46,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   202 — LUGAR DE DELÍCIAS
+========================= */
+
+{
+  id:'202-harpa2',
+  number:'202',
+  title:'LUGAR DE DELÍCIAS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Junto ao trono de Deus preparado,',anchors:[{pos:6,chord:'C'},{pos:19,chord:'F'},{pos:29,chord:'C'}]},
+        {lyric:'Há, cristão, um lugar para ti;',anchors:[{pos:9,chord:'G'},{pos:27,chord:'C'}]},
+        {lyric:'Há perfumes, há gozo exaltado,',anchors:[{pos:6,chord:'C'},{pos:17,chord:'F'},{pos:25,chord:'C'}]},
+        {lyric:'Há delícias profusas ali;',anchors:[{pos:5,chord:'D'},{pos:23,chord:'G'}]},
+        {lyric:'Sim, ali; sim, ali,',anchors:[{pos:6,chord:'G'},{pos:16,chord:'C'}]},
+        {lyric:'De Seus anjos fiéis rodeado,',anchors:[{pos:9,chord:'F'},{pos:16,chord:'D'},{pos:24,chord:'G'}]},
+        {lyric:'Numa esfera de glória e de luz,',anchors:[{pos:7,chord:'C'},{pos:28,chord:'F'}]},
+        {lyric:'Junto a Deus nos espera Jesus.',anchors:[{pos:9,chord:'G'},{pos:27,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Os encantos da terra não podem,',anchors:[{pos:6,chord:'C'},{pos:16,chord:'F'},{pos:26,chord:'C'}]},
+        {lyric:'Dar idéia do gozo dali;',anchors:[{pos:6,chord:'G'},{pos:20,chord:'C'}]},
+        {lyric:'Se na terra os prazeres acodem,',anchors:[{pos:7,chord:'C'},{pos:19,chord:'F'},{pos:26,chord:'C'}]},
+        {lyric:'São prazeres que acabam-se aqui;',anchors:[{pos:8,chord:'D'},{pos:29,chord:'G'}]},
+        {lyric:'Mas ali, mal ali,',anchors:[{pos:5,chord:'G'},{pos:14,chord:'C'}]},
+        {lyric:'As venturas eternas concorrem',anchors:[{pos:7,chord:'F'},{pos:14,chord:'D'},{pos:24,chord:'G'}]},
+        {lyric:'Co’a existência perpétua da luz,',anchors:[{pos:10,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'A tornar-nos felizes com Jesus.',anchors:[{pos:6,chord:'G'},{pos:28,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Conservemos em nossa lembrança,',anchors:[{pos:6,chord:'C'},{pos:15,chord:'F'},{pos:25,chord:'C'}]},
+        {lyric:'As riquezas do lindo país,',anchors:[{pos:6,chord:'G'},{pos:23,chord:'C'}]},
+        {lyric:'E guardemos conosco a esperança,',anchors:[{pos:7,chord:'C'},{pos:15,chord:'F'},{pos:27,chord:'C'}]},
+        {lyric:'De uma vida melhor, mais feliz;',anchors:[{pos:7,chord:'D'},{pos:27,chord:'G'}]},
+        {lyric:'Pois dali, pois dali,',anchors:[{pos:7,chord:'G'},{pos:18,chord:'C'}]},
+        {lyric:'Uma voz verdadeira não cansa',anchors:[{pos:5,chord:'F'},{pos:14,chord:'D'},{pos:24,chord:'G'}]},
+        {lyric:'De oferecer-nos do reino da luz,',anchors:[{pos:8,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'O amor protetor de Jesus.',anchors:[{pos:4,chord:'G'},{pos:22,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Se quisermos gozar da ventura,',anchors:[{pos:6,chord:'C'},{pos:16,chord:'F'},{pos:26,chord:'C'}]},
+        {lyric:'Que no belo país haverá,',anchors:[{pos:7,chord:'G'},{pos:22,chord:'C'}]},
+        {lyric:'É somente pedir de alma pura,',anchors:[{pos:5,chord:'C'},{pos:13,chord:'F'},{pos:25,chord:'C'}]},
+        {lyric:'Que de graça Jesus nos dará.',anchors:[{pos:8,chord:'D'},{pos:25,chord:'G'}]},
+        {lyric:'Pois dali, pois dali,',anchors:[{pos:7,chord:'G'},{pos:18,chord:'C'}]},
+        {lyric:'Todo cheio de amor, de ternura,',anchors:[{pos:7,chord:'F'},{pos:16,chord:'D'},{pos:27,chord:'G'}]},
+        {lyric:'Desse amor que mostrou-nos na cruz,',anchors:[{pos:8,chord:'C'},{pos:31,chord:'F'}]},
+        {lyric:'Nos escuta, nos ouve Jesus.',anchors:[{pos:6,chord:'G'},{pos:24,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   205 — GRAÇA, GRAÇA
+========================= */
+
+{
+  id:'205-harpa2',
+  number:'205',
+  title:'GRAÇA, GRAÇA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'A graça de Deus revelada,',anchors:[{pos:2,chord:'Bb'},{pos:11,chord:'Eb'},{pos:20,chord:'Bb'}]},
+        {lyric:'Em Cristo Jesus, meu Senhor,',anchors:[{pos:3,chord:'Bb'},{pos:13,chord:'C'},{pos:25,chord:'F'}]},
+        {lyric:'Ao mundo perdido é dada,',anchors:[{pos:4,chord:'Bb'},{pos:12,chord:'Eb'},{pos:19,chord:'Bb'}]},
+        {lyric:'Por Deus d\'infinito favor.',anchors:[{pos:4,chord:'Eb'},{pos:15,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Graça, graça,',anchors:[{pos:0,chord:'Bb'},{pos:7,chord:'Eb'}]},
+        {lyric:'A mim basta a graça de Deus: Jesus;',anchors:[{pos:3,chord:'F'},{pos:24,chord:'Bb'}]},
+        {lyric:'Graça, graça,',anchors:[{pos:0,chord:'Bb'},{pos:7,chord:'Eb'},{pos:10,chord:'C'}]},
+        {lyric:'A graça eu achei em Jesus.',anchors:[{pos:3,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'A graça de Deus é mais doce,',anchors:[{pos:2,chord:'Bb'},{pos:12,chord:'Eb'},{pos:23,chord:'Bb'}]},
+        {lyric:'Do que bens terrestres daqui;',anchors:[{pos:3,chord:'Bb'},{pos:15,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'Em gozo meu choro tornou-se,',anchors:[{pos:3,chord:'Bb'},{pos:13,chord:'Eb'},{pos:21,chord:'Bb'}]},
+        {lyric:'Correndo Sua graça p\'ra mim.',anchors:[{pos:2,chord:'Eb'},{pos:14,chord:'F'},{pos:25,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Mais alta que nuvens celestes,',anchors:[{pos:5,chord:'Bb'},{pos:14,chord:'Eb'},{pos:23,chord:'Bb'}]},
+        {lyric:'Mais funda que profundo mar,',anchors:[{pos:5,chord:'Bb'},{pos:16,chord:'C'},{pos:25,chord:'F'}]},
+        {lyric:'A fonte da vida fizeste,',anchors:[{pos:2,chord:'Bb'},{pos:11,chord:'Eb'},{pos:18,chord:'Bb'}]},
+        {lyric:'Na qual nos podemos fartar.',anchors:[{pos:4,chord:'Eb'},{pos:15,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'A graça de Deus hoje prova,',anchors:[{pos:2,chord:'Bb'},{pos:12,chord:'Eb'},{pos:22,chord:'Bb'}]},
+        {lyric:'Tu que vives na perdição,',anchors:[{pos:3,chord:'Bb'},{pos:13,chord:'C'},{pos:22,chord:'F'}]},
+        {lyric:'Pois Ele te salva, renova,',anchors:[{pos:4,chord:'Bb'},{pos:12,chord:'Eb'},{pos:21,chord:'Bb'}]},
+        {lyric:'Também limpa teu coração.',anchors:[{pos:3,chord:'Eb'},{pos:14,chord:'F'},{pos:21,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   210 — FALA, FALA, SENHOR
+========================= */
+
+{
+  id:'210-harpa2',
+  number:'210',
+  title:'FALA, FALA, SENHOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Fala, fala, Senhor, nesta hora,',anchors:[{pos:7,chord:'G'},{pos:27,chord:'D'}]},
+        {lyric:'Que ansioso te quero ouvir;',anchors:[{pos:8,chord:'D'},{pos:24,chord:'G'}]},
+        {lyric:'Teu falar dá valor e restaura,',anchors:[{pos:6,chord:'C'},{pos:25,chord:'G'}]},
+        {lyric:'E mais sábio me faz no porvir.',anchors:[{pos:8,chord:'D'},{pos:27,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Oh! Bendito o Teu nome em eterno,',anchors:[{pos:7,chord:'G'},{pos:28,chord:'D'}]},
+        {lyric:'Que Tu falas a quem escutar,',anchors:[{pos:7,chord:'D'},{pos:25,chord:'G'}]},
+        {lyric:'De saúde e repouso superno,',anchors:[{pos:5,chord:'C'},{pos:22,chord:'G'}]},
+        {lyric:'De alegria e paz eternal.',anchors:[{pos:7,chord:'D'},{pos:22,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Fala, fala, Senhor, que conservo,',anchors:[{pos:7,chord:'G'},{pos:28,chord:'D'}]},
+        {lyric:'Tuas palavras de vida e vigor;',anchors:[{pos:7,chord:'D'},{pos:27,chord:'G'}]},
+        {lyric:'Estou pronto a seguir-Te com zelo,',anchors:[{pos:7,chord:'C'},{pos:29,chord:'G'}]},
+        {lyric:'Pelas Tuas veredas de amor.',anchors:[{pos:7,chord:'D'},{pos:24,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Fala, fala, Senhor, que eu ouço,',anchors:[{pos:7,chord:'G'},{pos:27,chord:'D'}]},
+        {lyric:'Tuas palavras com todo fervor,',anchors:[{pos:7,chord:'D'},{pos:23,chord:'G'}]},
+        {lyric:'Pois conduzem ao eterno repouso,',anchors:[{pos:9,chord:'C'},{pos:27,chord:'G'}]},
+        {lyric:'São conselhos mui ricos de amor.',anchors:[{pos:8,chord:'D'},{pos:29,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   212 — OS GUERREIROS SE PREPARAM
+========================= */
+
+{
+  id:'212-harpa2',
+  number:'212',
+  title:'OS GUERREIROS SE PREPARAM',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Os guerreiros se preparam para a grande luta',anchors:[{pos:0,chord:'Bb'},{pos:27,chord:'F'},{pos:40,chord:'Bb'}]},
+        {lyric:'É Jesus, o Capitão, que avante os levará.',anchors:[{pos:0,chord:'Eb'},{pos:11,chord:'Bb'},{pos:26,chord:'C'},{pos:38,chord:'F'}]},
+        {lyric:'A milícia dos remidos marcha impoluta;',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'F'},{pos:33,chord:'Bb'}]},
+        {lyric:'Certa que vitória alcançará!',anchors:[{pos:0,chord:'Eb'},{pos:11,chord:'Bb'},{pos:21,chord:'F'},{pos:25,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Eu quero estar com Cristo,',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'Onde a luta se travar,',anchors:[{pos:7,chord:'Bb'},{pos:18,chord:'F'}]},
+        {lyric:'No lance imprevisto',anchors:[{pos:5,chord:'F'},{pos:14,chord:'Bb'}]},
+        {lyric:'Na frente m’encontrar.',anchors:[{pos:5,chord:'C'},{pos:19,chord:'F'}]},
+        {lyric:'Até que O possa ver na glória,',anchors:[{pos:11,chord:'Bb'}]},
+        {lyric:'Se alegrando da vitória,',anchors:[{pos:7,chord:'Eb'},{pos:17,chord:'Bb'}]},
+        {lyric:'Onde Deus vai me coroar!',anchors:[{pos:5,chord:'Bb'},{pos:17,chord:'F'},{pos:21,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Eis os batalhões de Cristo prosseguindo avante,',anchors:[{pos:0,chord:'Bb'},{pos:29,chord:'F'},{pos:41,chord:'Bb'}]},
+        {lyric:'Não os vês com que valor combatem contra o mal?',anchors:[{pos:0,chord:'Eb'},{pos:15,chord:'Bb'},{pos:28,chord:'C'},{pos:44,chord:'F'}]},
+        {lyric:'Podes tu ficar dormindo, mesmo vacilante,',anchors:[{pos:0,chord:'Bb'},{pos:26,chord:'F'},{pos:35,chord:'Bb'}]},
+        {lyric:'Quando atacam outros a Belial?',anchors:[{pos:1,chord:'Eb'},{pos:14,chord:'Bb'},{pos:24,chord:'F'},{pos:27,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Dá-te pressa, não vaciles, hoje Deus te chama',anchors:[{pos:0,chord:'Bb'},{pos:28,chord:'F'},{pos:41,chord:'Bb'}]},
+        {lyric:'Para vires pelejar ao lado do Senhor;',anchors:[{pos:0,chord:'Eb'},{pos:11,chord:'Bb'},{pos:23,chord:'C'},{pos:33,chord:'F'}]},
+        {lyric:'Entra na batalha onde mais o fogo inflama,',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'F'},{pos:36,chord:'Bb'}]},
+        {lyric:'E peleja contra o vil tentador!',anchors:[{pos:0,chord:'Eb'},{pos:9,chord:'Bb'},{pos:19,chord:'F'},{pos:28,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'A peleja é tremenda, torna-se renhida,',anchors:[{pos:0,chord:'Bb'},{pos:22,chord:'F'},{pos:33,chord:'Bb'}]},
+        {lyric:'Mas são poucos os soldados para batalhar;',anchors:[{pos:1,chord:'Eb'},{pos:15,chord:'Bb'},{pos:28,chord:'C'},{pos:37,chord:'F'}]},
+        {lyric:'Ó vem libertar as pobres almas oprimidas',anchors:[{pos:0,chord:'Bb'},{pos:25,chord:'F'},{pos:35,chord:'Bb'}]},
+        {lyric:'De quem furioso, as quer tragar!',anchors:[{pos:0,chord:'Eb'},{pos:11,chord:'Bb'},{pos:21,chord:'F'},{pos:28,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   214 — DESEJAMOS IR LÁ
+========================= */
+
+{
+  id:'214-harpa2',
+  number:'214',
+  title:'DESEJAMOS IR LÁ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://youtu.be/9pMY9ogillk'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://youtu.be/TxrapIRW7W4?list=RDTxrapIRW7W4'
+    }
+  ],
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Nosso Redentor foi preparar,',anchors:[{pos:7,chord:'F'},{pos:16,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'Um lugar de repouso e esplendor;',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Brevemente chamará para a casa a descansar,',anchors:[{pos:6,chord:'F'},{pos:26,chord:'C'},{pos:40,chord:'F'}]},
+        {lyric:'Nós, os salvos, do mundo enganador.',anchors:[{pos:9,chord:'F'},{pos:20,chord:'C'},{pos:32,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Desejamos ir lá,',anchors:[{pos:5,chord:'F'},{pos:12,chord:'Dm'}]},
+        {lyric:'Desejamos ir lá;',anchors:[{pos:5,chord:'C'},{pos:13,chord:'F'}]},
+        {lyric:'Que alegria será,',anchors:[{pos:8,chord:'F'}]},
+        {lyric:'Quando nós nos encontrarmos lá.',anchors:[{pos:8,chord:'F'},{pos:15,chord:'C'},{pos:28,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Nesta terra tesouros não há,',anchors:[{pos:7,chord:'F'},{pos:15,chord:'C'},{pos:25,chord:'F'}]},
+        {lyric:'Que nos possam aqui segurar;',anchors:[{pos:9,chord:'F'}]},
+        {lyric:'Desejamos ir ao céu onde Cristo já está,',anchors:[{pos:5,chord:'F'},{pos:26,chord:'C'},{pos:37,chord:'F'}]},
+        {lyric:'Ao lugar onde iremos descansar.',anchors:[{pos:6,chord:'F'},{pos:15,chord:'C'},{pos:28,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Neste lar com Jesus, o Senhor,',anchors:[{pos:7,chord:'F'},{pos:16,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'Nós havemos de sempre reinar.',anchors:[{pos:7,chord:'F'}]},
+        {lyric:'Vamos nós ali cantar, novos hinos de louvor,',anchors:[{pos:7,chord:'F'},{pos:29,chord:'C'},{pos:40,chord:'F'}]},
+        {lyric:'Ao Cordeiro que veio nos salvar.',anchors:[{pos:7,chord:'F'},{pos:17,chord:'C'},{pos:29,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   224 — É O TEMPO DE SEGAR
+========================= */
+
+{
+  id:'224-harpa2',
+  number:'224',
+  title:'É O TEMPO DE SEGAR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'É o tempo de segar e tu sem vacilar,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Declaraste sem temor: “Não posso trabalhar?”',anchors:[{pos:1,chord:'A'},{pos:28,chord:'D'},{pos:34,chord:'E'},{pos:40,chord:'A'}]},
+        {lyric:'Vem, enquanto Cristo, o Mestre, está a te chamar,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'“Jovem, jovem, ó vem trabalhar!”',anchors:[{pos:2,chord:'A'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Vem e vê os campos brancos já estão',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Aguardando braços que os segarão;',anchors:[{pos:0,chord:'D7'},{pos:19,chord:'A'}]},
+        {lyric:'Jovem, desperta, faz-te pronto e alerta!',anchors:[{pos:0,chord:'A'},{pos:25,chord:'D'}]},
+        {lyric:'Queiras logo responder: “Eis-me aqui, Senhor”.',anchors:[{pos:9,chord:'E'},{pos:34,chord:'A'}]},
+        {lyric:'Olha que a seara bem madura está;',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Que colheita gloriosa não será!',anchors:[{pos:1,chord:'D7'},{pos:18,chord:'A'}]},
+        {lyric:'Jovem, desperta. Faz-te pronto e alerta!',anchors:[{pos:0,chord:'A'},{pos:25,chord:'D'}]},
+        {lyric:'Poucos dias são que restam para o segador!',anchors:[{pos:7,chord:'G'},{pos:19,chord:'E/G#'},{pos:34,chord:'A'},{pos:39,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'As gavelas que recolhes: jóias de esplendor,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Brilharão na tua coroa, e darão fulgor;',anchors:[{pos:1,chord:'A'},{pos:24,chord:'D'},{pos:29,chord:'E'},{pos:36,chord:'A'}]},
+        {lyric:'Busca logo essas jóias, Deus é premiador;',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Jovem, jovem, entra no labor!',anchors:[{pos:1,chord:'A'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'A manhã já vai passando, não mais voltará;',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Da colheita o tempo brevemente findará;',anchors:[{pos:1,chord:'A'},{pos:26,chord:'D'},{pos:32,chord:'E'},{pos:36,chord:'A'}]},
+        {lyric:'E perante o teu Senhor vazio t’acharás;',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Jovem, jovem, obedece já!',anchors:[{pos:1,chord:'A'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   225 — SÊ VALENTE
+========================= */
+
+{
+  id:'225-harpa2',
+  number:'225',
+  title:'SÊ VALENTE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Na batalha contra o mal, sê valente!',anchors:[{pos:3,chord:'Ab'}]},
+        {lyric:'Segue em marcha triunfal, sê valente!',anchors:[{pos:10,chord:'Eb'}]},
+        {lyric:'Olha o alvo que é Jesus,',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'Que à vitória te conduz;',anchors:[{pos:8,chord:'Db'}]},
+        {lyric:'Ó não deixes tua cruz,',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'Sê valente!',anchors:[{pos:5,chord:'Eb'},{pos:8,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Sê valente! Pelejando por Jesus,',anchors:[{pos:5,chord:'Ab'},{pos:28,chord:'Eb'}]},
+        {lyric:'Sê valente! Nunca rejeitando a cruz!',anchors:[{pos:5,chord:'Eb'},{pos:32,chord:'Ab'}]},
+        {lyric:'Firme sempre no amor,',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'Com indômito valor,',anchors:[{pos:6,chord:'Db'}]},
+        {lyric:'Cheio do Consolador,',anchors:[{pos:6,chord:'Ab'},{pos:16,chord:'Fm'}]},
+        {lyric:'Sê valente!',anchors:[{pos:5,chord:'Eb'},{pos:8,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Se o maligno t’enfrentar, sê valente!',anchors:[{pos:7,chord:'Ab'}]},
+        {lyric:'Lutarás sem recuar, sê valente!',anchors:[{pos:4,chord:'Eb'}]},
+        {lyric:'Seja aqui, ou onde for,',anchors:[{pos:7,chord:'Ab'}]},
+        {lyric:'Escudado no Senhor,',anchors:[{pos:4,chord:'Db'}]},
+        {lyric:'Mostrarás o teu valor;',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'Sê valente!',anchors:[{pos:5,chord:'Eb'},{pos:8,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Co’altruísmo, com poder, sê valente!',anchors:[{pos:7,chord:'Ab'}]},
+        {lyric:'Franco, sem o mal temer, sê valente!',anchors:[{pos:9,chord:'Eb'}]},
+        {lyric:'Aos caídos em redor,',anchors:[{pos:5,chord:'Ab'}]},
+        {lyric:'Manifesta-lhes o amor;',anchors:[{pos:4,chord:'Db'}]},
+        {lyric:'E serás um vencedor;',anchors:[{pos:4,chord:'Ab'}]},
+        {lyric:'Sê valente!',anchors:[{pos:5,chord:'Eb'},{pos:8,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'O Evangelho a proclamar, sê valente!',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'No Brasil, em terra ou mar, sê valente!',anchors:[{pos:6,chord:'Eb'}]},
+        {lyric:'Tua vida enobrecer!',anchors:[{pos:4,chord:'Ab'}]},
+        {lyric:'Sempre com Jesus viver,',anchors:[{pos:8,chord:'Db'}]},
+        {lyric:'E a ti também vencer;',anchors:[{pos:3,chord:'Ab'}]},
+        {lyric:'Sê valente!',anchors:[{pos:5,chord:'Eb'},{pos:8,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   227 — DEUS AMOU ESTE MUNDO
+========================= */
+
+{
+  id:'227-harpa2',
+  number:'227',
+  title:'DEUS AMOU ESTE MUNDO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Deus amou de tal maneira',anchors:[{pos:7,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Este mundo sofredor,',anchors:[{pos:6,chord:'Bb'},{pos:17,chord:'Eb'}]},
+        {lyric:'Que à humanidade inteira,',anchors:[{pos:8,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Deus Seu Filho para Salvador.',anchors:[{pos:9,chord:'Bb'},{pos:25,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'E agora nunca mais perece',anchors:[{pos:3,chord:'Eb'}]},
+        {lyric:'O que crê, mais vida eterna tem;',anchors:[{pos:7,chord:'Eb'}]},
+        {lyric:'Quem em Cristo permanece,',anchors:[{pos:8,chord:'Bb'},{pos:20,chord:'Eb'}]},
+        {lyric:'Vai ser coroado além.',anchors:[{pos:9,chord:'F'},{pos:17,chord:'Bb'}]},
+        {lyric:'O pecado na cruz foi vencido,',anchors:[{pos:4,chord:'Eb'}]},
+        {lyric:'Podes, pela fé, vencer também;',anchors:[{pos:7,chord:'Eb'}]},
+        {lyric:'De justiça, ó sê vestido,',anchors:[{pos:5,chord:'Bb'},{pos:19,chord:'Eb'}]},
+        {lyric:'E receberás coroa além.',anchors:[{pos:0,chord:'Ab'},{pos:4,chord:'Bb'},{pos:20,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Prisioneiro do pecado,',anchors:[{pos:7,chord:'Eb'},{pos:17,chord:'Ab'}]},
+        {lyric:'Vagas sem esperança ter;',anchors:[{pos:6,chord:'Bb'},{pos:20,chord:'Eb'}]},
+        {lyric:'Mas Jesus foi enviado,',anchors:[{pos:6,chord:'Eb'},{pos:17,chord:'Ab'}]},
+        {lyric:'Para liberdade te trazer.',anchors:[{pos:4,chord:'Bb'},{pos:21,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Tu que vives desviado,',anchors:[{pos:7,chord:'Eb'},{pos:17,chord:'Ab'}]},
+        {lyric:'Sem a paz de Deus gozar,',anchors:[{pos:6,chord:'Bb'},{pos:20,chord:'Eb'}]},
+        {lyric:'Ouve a voz do Pai amado,',anchors:[{pos:7,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Que te espera para te abraçar.',anchors:[{pos:9,chord:'Bb'},{pos:26,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   231 — NÃO FOI COM OURO
+========================= */
+
+{
+  id:'231-harpa2',
+  number:'231',
+  title:'NÃO FOI COM OURO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Nós, os salvos do Senhor, / Caminhemos com valor;',anchors:[{pos:1,chord:'C'},{pos:16,chord:'G'},{pos:29,chord:'G'},{pos:46,chord:'C'}]},
+        {lyric:'Ele guarda o coração, / Cristo é a nossa salvação.',anchors:[{pos:0,chord:'C'},{pos:14,chord:'F'},{pos:25,chord:'G'},{pos:47,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Não foi com ouro que nos comprou Jesus,',anchors:[{pos:1,chord:'C'},{pos:22,chord:'G'}]},
+        {lyric:'Mas com Seu sangue vertido lá na cruz;',anchors:[{pos:1,chord:'G'},{pos:22,chord:'C'}]},
+        {lyric:'Nós, que somos salvos, vamos sem temer,',anchors:[{pos:1,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'Sempre por Seu sangue o mal vencer.',anchors:[{pos:1,chord:'D'},{pos:15,chord:'C/G'},{pos:25,chord:'G'},{pos:32,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Pela morte de Jesus, / Recebemos vida e luz;',anchors:[{pos:1,chord:'C'},{pos:12,chord:'G'},{pos:24,chord:'G'},{pos:41,chord:'C'}]},
+        {lyric:'Do abismo de horror, / Não temos mais nenhum temor.',anchors:[{pos:1,chord:'C'},{pos:11,chord:'F'},{pos:24,chord:'G'},{pos:48,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Seguiremos o Senhor, / Pois nos guia ao Criador;',anchors:[{pos:1,chord:'C'},{pos:11,chord:'G'},{pos:24,chord:'G'},{pos:45,chord:'C'}]},
+        {lyric:'Nos concede paz real, / Nos dá repouso eternal!',anchors:[{pos:1,chord:'C'},{pos:13,chord:'F'},{pos:25,chord:'G'},{pos:44,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Tu que não tens salvação, / Abre já teu coração.',anchors:[{pos:1,chord:'C'},{pos:17,chord:'G'},{pos:28,chord:'G'},{pos:45,chord:'C'}]},
+        {lyric:'Deixa Cristo te salvar, / E para o céu te preparar.',anchors:[{pos:1,chord:'C'},{pos:14,chord:'F'},{pos:26,chord:'G'},{pos:48,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   242 — EU CONFIO FIRMEMENTE
+========================= */
+
+{
+  id:'242-harpa2',
+  number:'242',
+  title:'EU CONFIO FIRMEMENTE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Eu confio firmemente, / Que no céu vou descansar',anchors:[{pos:6,chord:'D'},{pos:32,chord:'G'}]},
+        {lyric:'Com Jesus alegremente, aleluia! / Que prazer celeste sente',anchors:[{pos:7,chord:'A'},{pos:27,chord:'D'},{pos:41,chord:'D'}]},
+        {lyric:'A minh’alma em pensar, / Na glória que no céu eu vou gozar!',anchors:[{pos:6,chord:'G'},{pos:29,chord:'A'},{pos:56,chord:'D'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Que eterna glória vou no céu gozar!',anchors:[{pos:6,chord:'D'}]},
+        {lyric:'Com Jesus, que do pecado me salvou;',anchors:[{pos:7,chord:'G'},{pos:32,chord:'A'}]},
+        {lyric:'Santa paz e alegria lá no céu vou desfrutar;',anchors:[{pos:7,chord:'D'},{pos:27,chord:'G'}]},
+        {lyric:'Eterna glória Cristo me comprou!',anchors:[{pos:1,chord:'A'},{pos:28,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'No céu vou ver o Cordeiro, / Que por mim quis expirar,',anchors:[{pos:8,chord:'D'},{pos:38,chord:'G'}]},
+        {lyric:'Pendurado no madeiro, aleluia! / Que me fez também herdeiro',anchors:[{pos:5,chord:'A'},{pos:25,chord:'D'},{pos:41,chord:'D'}]},
+        {lyric:'Do que nunca vai murchar, / Da glória que no céu eu vou gozar!',anchors:[{pos:8,chord:'G'},{pos:32,chord:'A'},{pos:59,chord:'D'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'De Jesus, o rosto santo, / No céu hei de contemplar,',anchors:[{pos:6,chord:'D'},{pos:35,chord:'G'}]},
+        {lyric:'Onde não há dor ou pranto, aleluia! / Mas sim um sublime canto',anchors:[{pos:6,chord:'A'},{pos:30,chord:'D'},{pos:46,chord:'D'}]},
+        {lyric:'Que p’ra sempre vai soar / Na glória, que no céu eu vou gozar!',anchors:[{pos:10,chord:'G'},{pos:31,chord:'A'},{pos:59,chord:'D'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quando for ao céu chegado / E a glória alcançar',anchors:[{pos:8,chord:'D'},{pos:33,chord:'G'}]},
+        {lyric:'Por ter Cristo ao meu lado, aleluia! / No Seu trono assentado,',anchors:[{pos:9,chord:'A'},{pos:31,chord:'D'},{pos:47,chord:'D'}]},
+        {lyric:'A Jesus vou adorar; / Eterna glória vou no céu gozar!',anchors:[{pos:5,chord:'G'},{pos:24,chord:'A'},{pos:50,chord:'D'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   243 — AO ABRIR O CULTO
+========================= */
+
+{
+  id:'243-harpa2',
+  number:'243',
+  title:'AO ABRIR O CULTO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Nós abrimos este culto / Em Teu nome, ó Jesus Cristo!',anchors:[{pos:6,chord:'Bb'},{pos:33,chord:'F'},{pos:47,chord:'Bb'}]},
+        {lyric:'Ao pequeno e ao adulto, / Luz divina vem dar por isto;',anchors:[{pos:6,chord:'Bb'},{pos:31,chord:'Eb'},{pos:42,chord:'F'},{pos:48,chord:'Bb'}]},
+        {lyric:'Gozaremos em Tua face, / Ó Cordeiro ressuscitado!',anchors:[{pos:3,chord:'Gm'},{pos:17,chord:'D'},{pos:30,chord:'Gm'},{pos:45,chord:'D'}]},
+        {lyric:'Com doçura, sim, nos enlaces, / P’ra ouvir o que nos for dado.',anchors:[{pos:6,chord:'Bb'},{pos:39,chord:'Eb'},{pos:50,chord:'F'},{pos:57,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Ó nos manda Tua Palavra / Pelo Teu Espírito Santo,',anchors:[{pos:7,chord:'Bb'},{pos:32,chord:'F'},{pos:45,chord:'Bb'}]},
+        {lyric:'Que no peito um fogo lavra, / Que enxuga também o pranto;',anchors:[{pos:6,chord:'Bb'},{pos:36,chord:'Eb'},{pos:45,chord:'F'},{pos:51,chord:'Bb'}]},
+        {lyric:'Nosso Pai, nós Te suplicamos / Nova vida p’ra Tua Igreja;',anchors:[{pos:6,chord:'Gm'},{pos:24,chord:'D'},{pos:36,chord:'Gm'},{pos:52,chord:'D'}]},
+        {lyric:'Ó não tardes, pois desejamos / Que pureza em nós Tu vejas.',anchors:[{pos:6,chord:'Bb'},{pos:37,chord:'Eb'},{pos:46,chord:'F'},{pos:52,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Abençoa, ó Deus santo, / Os Teus servos em todo o mundo;',anchors:[{pos:4,chord:'Bb'},{pos:34,chord:'F'},{pos:51,chord:'Bb'}]},
+        {lyric:'Abençoa o nosso canto / E dá vida aos moribundos;',anchors:[{pos:4,chord:'Bb'},{pos:28,chord:'Eb'},{pos:39,chord:'F'},{pos:43,chord:'Bb'}]},
+        {lyric:'Abençoa aos cordeirinhos, / A família dos Teus amados,',anchors:[{pos:4,chord:'Gm'},{pos:18,chord:'D'},{pos:32,chord:'Gm'},{pos:49,chord:'D'}]},
+        {lyric:'Como ave, que no seu ninho, / Tem seus filhos bem abrigados.',anchors:[{pos:4,chord:'Bb'},{pos:38,chord:'Eb'},{pos:49,chord:'F'},{pos:53,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   244 — LOUVAI A JESUS
+========================= */
+
+{
+  id:'244-harpa2',
+  number:'244',
+  title:'LOUVAI A JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Louvai a Jesus, amoroso; / Na cruz os pecados levou,',anchors:[{pos:3,chord:'Bb'},{pos:31,chord:'F'},{pos:48,chord:'Bb'}]},
+        {lyric:'Que nos enche de santo gozo; / Com sangue o céu nos ganhou.',anchors:[{pos:4,chord:'Bb'},{pos:36,chord:'F'},{pos:55,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Ao meu Senhor,',anchors:[{pos:4,chord:'Eb'},{pos:11,chord:'Bb'}]},
+        {lyric:'Que tenho no meu coração,',anchors:[{pos:5,chord:'F'},{pos:21,chord:'Bb'}]},
+        {lyric:'Eu dou louvor,',anchors:[{pos:4,chord:'Eb'},{pos:10,chord:'Bb'}]},
+        {lyric:'Pois Ele me deu salvação.',anchors:[{pos:5,chord:'F'},{pos:21,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Louvai a Jesus poderoso, / Que veio livrar da prisão',anchors:[{pos:3,chord:'Bb'},{pos:32,chord:'F'},{pos:49,chord:'Bb'}]},
+        {lyric:'Um povo cativo, medroso, / Que não tinha consolação.',anchors:[{pos:3,chord:'Bb'},{pos:32,chord:'F'},{pos:48,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Louvai a Jesus, vosso guia / No mundo de tribulação;',anchors:[{pos:3,chord:'Bb'},{pos:33,chord:'F'},{pos:48,chord:'Bb'}]},
+        {lyric:'E não têm temor, quem confia / Em Deus, mas real proteção.',anchors:[{pos:3,chord:'Bb'},{pos:35,chord:'F'},{pos:54,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Louvai a Jesus, dai-Lhe glória, / Pois Rei e Senhor Ele é;',anchors:[{pos:3,chord:'Bb'},{pos:40,chord:'F'},{pos:55,chord:'Bb'}]},
+        {lyric:'Na cruz nos ganhou a vitória; / Vencei com Jesus pela fé.',anchors:[{pos:4,chord:'Bb'},{pos:35,chord:'F'},{pos:53,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   255 — MEU REDENTOR
+========================= */
+
+{
+  id:'255-harpa2',
+  number:'255',
+  title:'MEU REDENTOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Na cruz morrendo meu Redentor; / Minhas maldades todas levou;',anchors:[{pos:0,chord:'C'},{pos:18,chord:'F'},{pos:27,chord:'C'},{pos:34,chord:'G'},{pos:58,chord:'C'}]},
+        {lyric:'Se O recebes, tens Seu amor, / Pois teus pecados, Jesus perdoou.',anchors:[{pos:1,chord:'C'},{pos:15,chord:'F'},{pos:32,chord:'F'},{pos:44,chord:'G'},{pos:61,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Quando Deus, o sangue vir,',anchors:[{pos:8,chord:'C'}]},
+        {lyric:'Que Jesus já verteu,',anchors:[{pos:7,chord:'G'},{pos:17,chord:'C'}]},
+        {lyric:'Passará sem te ferir,',anchors:[{pos:6,chord:'C'},{pos:18,chord:'F'}]},
+        {lyric:'No Egito assim sucedeu.',anchors:[{pos:5,chord:'G'},{pos:20,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Deus quer salvar ao vil malfeitor, / Como promete, sempre fará;',anchors:[{pos:1,chord:'C'},{pos:21,chord:'F'},{pos:31,chord:'C'},{pos:38,chord:'G'},{pos:60,chord:'C'}]},
+        {lyric:'NEle confia, ó pecador, / E pela fé vida nova terás.',anchors:[{pos:1,chord:'C'},{pos:13,chord:'F'},{pos:26,chord:'F'},{pos:33,chord:'G'},{pos:49,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Breve se finda a tua luz, / E no juízo tu vais entrar;',anchors:[{pos:1,chord:'C'},{pos:15,chord:'F'},{pos:22,chord:'C'},{pos:28,chord:'G'},{pos:51,chord:'C'}]},
+        {lyric:'Não te detenhas, vem a Jesus, / Que teus pecados deseja apagar.',anchors:[{pos:1,chord:'C'},{pos:18,chord:'F'},{pos:33,chord:'F'},{pos:44,chord:'G'},{pos:60,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Que maravilha, que grande amor! / Se hoje creres, salvo serás!',anchors:[{pos:1,chord:'C'},{pos:16,chord:'F'},{pos:28,chord:'C'},{pos:35,chord:'G'},{pos:59,chord:'C'}]},
+        {lyric:'Cristo te chama, vem pecador, / E gozo eterno no céu fruirás.',anchors:[{pos:1,chord:'C'},{pos:18,chord:'F'},{pos:32,chord:'F'},{pos:41,chord:'G'},{pos:58,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   259 — CREIO EU NA BÍBLIA
+========================= */
+
+{
+  id:'259-harpa2',
+  number:'259',
+  title:'CREIO EU NA BÍBLIA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Creio eu na Bíblia, o livro do Senhor,',anchors:[{pos:2,chord:'D'}]},
+        {lyric:'Pois de Jesus Cristo mostra o doce amor;',anchors:[{pos:1,chord:'D'},{pos:37,chord:'A'}]},
+        {lyric:'Todos meus pecados apagados estão,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Paz e gozo tenho em meu coração.',anchors:[{pos:1,chord:'D'},{pos:25,chord:'A'},{pos:29,chord:'D'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Creio eu na Bíblia, livro de meu Deus;',anchors:[{pos:2,chord:'D'}]},
+        {lyric:'Para mim a Bíblia é o maná dos céus!',anchors:[{pos:1,chord:'D'},{pos:32,chord:'A'}]},
+        {lyric:'Mostra-me o caminho para o lar celestial;',anchors:[{pos:1,chord:'D'},{pos:28,chord:'G'},{pos:37,chord:'D'}]},
+        {lyric:'Acho eu na Bíblia, graça divinal!',anchors:[{pos:0,chord:'D'},{pos:25,chord:'A'},{pos:30,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Creio eu na Bíblia, ensina-me a cantar',anchors:[{pos:2,chord:'D'}]},
+        {lyric:'Cantos de vitória, e de amor sem par;',anchors:[{pos:1,chord:'D'},{pos:34,chord:'A'}]},
+        {lyric:'Lindas melodias, eu cantando vou,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Porque redimido pelo sangue estou!',anchors:[{pos:1,chord:'D'},{pos:22,chord:'A'},{pos:31,chord:'D'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Só a santa Bíblia a santidade dá,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Este dom de Cristo, prometido já;',anchors:[{pos:0,chord:'D'},{pos:30,chord:'A'}]},
+        {lyric:'Todos os que buscam plena salvação,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'Estas bênçãos, só em Cristo, acharão.',anchors:[{pos:1,chord:'D'},{pos:29,chord:'A'},{pos:34,chord:'D'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Lemos hoje a Bíblia p’ra todo o pecador,',anchors:[{pos:0,chord:'D'}]},
+        {lyric:'Para que encontre Cristo, o Salvador;',anchors:[{pos:1,chord:'D'},{pos:34,chord:'A'}]},
+        {lyric:'Sendo sua vida, livre de pecar,',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'O divino livro, ele vai honrar!',anchors:[{pos:0,chord:'D'},{pos:21,chord:'A'},{pos:28,chord:'D'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   277 — SALVO ESTÁS? LIMPO ESTÁS?
+========================= */
+
+{
+  id:'277-harpa2',
+  number:'277',
+  title:'SALVO ESTÁS? LIMPO ESTÁS?',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Tens achado em Cristo plena salvação,',anchors:[{pos:7,chord:'Ab'}]},
+        {lyric:'Pelo sangue vertido na cruz?',anchors:[{pos:5,chord:'Ab'},{pos:24,chord:'Eb'}]},
+        {lyric:'Toda mancha lava de teu coração,',anchors:[{pos:6,chord:'Ab'},{pos:24,chord:'Db'}]},
+        {lyric:'Este sangue eficaz de Jesus.',anchors:[{pos:5,chord:'Ab'},{pos:15,chord:'Eb'},{pos:24,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Salvo estás, limpo estás,',anchors:[{pos:8,chord:'Ab'},{pos:21,chord:'Db'}]},
+        {lyric:'Pelo sangue de Cristo Jesus?',anchors:[{pos:5,chord:'Ab'},{pos:24,chord:'Eb'}]},
+        {lyric:'Tens teu coração mais alvo que a luz,',anchors:[{pos:9,chord:'Ab'},{pos:27,chord:'Db'}]},
+        {lyric:'Foste limpo no sangue eficaz?',anchors:[{pos:6,chord:'Eb'},{pos:25,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Vives sempre ao lado do teu Salvador,',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'Pelo sangue que mana da cruz?',anchors:[{pos:5,chord:'Ab'},{pos:25,chord:'Eb'}]},
+        {lyric:'Do pecado foste sempre vencedor,',anchors:[{pos:5,chord:'Ab'},{pos:23,chord:'Db'}]},
+        {lyric:'Como foi teu bendito Jesus?',anchors:[{pos:5,chord:'Ab'},{pos:16,chord:'Eb'},{pos:23,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Terás roupa branca quando vier Jesus,',anchors:[{pos:6,chord:'Ab'}]},
+        {lyric:'Foste limpo na fonte de amor?',anchors:[{pos:6,chord:'Ab'},{pos:26,chord:'Eb'}]},
+        {lyric:'Estás pronto p’ra seguir ao céu de luz,',anchors:[{pos:6,chord:'Ab'},{pos:29,chord:'Db'}]},
+        {lyric:'Pelo sangue purificador?',anchors:[{pos:5,chord:'Ab'},{pos:13,chord:'Eb'},{pos:20,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Cristo hoje dá pureza e mui poder,',anchors:[{pos:7,chord:'Ab'}]},
+        {lyric:'Fita os olhos na cruz do Senhor,',anchors:[{pos:7,chord:'Ab'},{pos:28,chord:'Eb'}]},
+        {lyric:'Dela, fonte sai que te enche de prazer,',anchors:[{pos:6,chord:'Ab'},{pos:29,chord:'Db'}]},
+        {lyric:'Que te farta de vida e vigor.',anchors:[{pos:7,chord:'Ab'},{pos:16,chord:'Eb'},{pos:25,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   290 — TEU ESPÍRITO VEM DERRAMAR
+========================= */
+
+{
+  id:'290-harpa2',
+  number:'290',
+  title:'TEU ESPÍRITO VEM DERRAMAR',
+  category:'Harpa Cristã 2',
+  skipChorusAfterLastVerse:true,
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Ó Senhor, nós esperamos / Que escutes a oração;',anchors:[{pos:5,chord:'F'},{pos:18,chord:'C'},{pos:32,chord:'F'},{pos:38,chord:'C'},{pos:44,chord:'F'}]},
+        {lyric:'Nós, Teus servos, já clamamos, / Com humilde coração.',anchors:[{pos:11,chord:'F'},{pos:25,chord:'C'},{pos:40,chord:'F'},{pos:46,chord:'C'},{pos:50,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Teu Espírito, vem, derrama,',anchors:[{pos:6,chord:'F'},{pos:21,chord:'Gm'}]},
+        {lyric:'Sobre cada coração!',anchors:[{pos:6,chord:'F'},{pos:16,chord:'C'}]},
+        {lyric:'E no crente, que a Ti clama,',anchors:[{pos:6,chord:'F'},{pos:23,chord:'C'}]},
+        {lyric:'Vem, confirma a petição.',anchors:[{pos:8,chord:'F'},{pos:16,chord:'C'},{pos:20,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Deixa o fogo do Espírito, / Sim, nos corações arder,',anchors:[{pos:8,chord:'F'},{pos:19,chord:'C'},{pos:38,chord:'F'},{pos:42,chord:'C'},{pos:49,chord:'F'}]},
+        {lyric:'P’ra que tudo que é finito, / Jamais possa se reter.',anchors:[{pos:9,chord:'F'},{pos:23,chord:'C'},{pos:38,chord:'F'},{pos:43,chord:'C'},{pos:49,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Ó Senhor, me purifica, / Tira o mal que está em mim,',anchors:[{pos:5,chord:'F'},{pos:17,chord:'C'},{pos:33,chord:'F'},{pos:42,chord:'C'},{pos:49,chord:'F'}]},
+        {lyric:'A minh’alma santifica, / E me guarda até o fim.',anchors:[{pos:6,chord:'F'},{pos:17,chord:'C'},{pos:31,chord:'F'},{pos:38,chord:'C'},{pos:44,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Dá-nos mais da Tua graça, / E enche-nos do Teu poder,',anchors:[{pos:8,chord:'F'},{pos:20,chord:'C'},{pos:37,chord:'F'},{pos:44,chord:'C'},{pos:50,chord:'F'}]},
+        {lyric:'Do Teu templo, ó Deus, se faça, / A Tua voz se perceber.',anchors:[{pos:7,chord:'F'},{pos:26,chord:'C'},{pos:41,chord:'F'},{pos:48,chord:'C'},{pos:53,chord:'F'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Dá-nos dons do Teu Espírito, / Faz milagres, ó Senhor,',anchors:[{pos:8,chord:'F'},{pos:22,chord:'C'},{pos:37,chord:'F'},{pos:45,chord:'C'},{pos:50,chord:'F'}]},
+        {lyric:'P’ra que tudo, que tens dito, / Cumpra-se, meu Redentor.',anchors:[{pos:9,chord:'F'},{pos:24,chord:'C'},{pos:39,chord:'F'},{pos:48,chord:'C'},{pos:53,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Refrão',
+      lines:[
+        {lyric:'Dou-te graças, Rei da glória,',anchors:[{pos:8,chord:'F'},{pos:22,chord:'Gm'}]},
+        {lyric:'Pois ouviste a petição;',anchors:[{pos:7,chord:'F'},{pos:20,chord:'C'}]},
+        {lyric:'Belos hinos de vitória,',anchors:[{pos:7,chord:'F'},{pos:18,chord:'C'}]},
+        {lyric:'Mais Tu deste ao coração.',anchors:[{pos:9,chord:'F'},{pos:18,chord:'C'},{pos:22,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   291 — A MENSAGEM DA CRUZ
+========================= */
+
+{
+  id:'291-harpa2',
+  number:'291',
+  title:'A MENSAGEM DA CRUZ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Rude cruz se erguiu, / Dela o dia fugiu,',anchors:[{pos:5,chord:'Bb'},{pos:29,chord:'Eb'}]},
+        {lyric:'Como emblema de vergonha e dor; / Mas contemplo esta cruz,',anchors:[{pos:8,chord:'F'},{pos:27,chord:'Bb'},{pos:41,chord:'Bb'}]},
+        {lyric:'Porque nela Jesus / Deu a vida por mim, pecador.',anchors:[{pos:7,chord:'Eb'},{pos:27,chord:'F'},{pos:44,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Sim, eu amo a mensagem da cruz',anchors:[{pos:8,chord:'F'},{pos:27,chord:'Bb'}]},
+        {lyric:'Até morrer eu a vou proclamar;',anchors:[{pos:7,chord:'Eb'},{pos:26,chord:'Bb'}]},
+        {lyric:'Levarei eu também minha cruz',anchors:[{pos:4,chord:'Bb'},{pos:25,chord:'Eb'}]},
+        {lyric:'Até por uma coroa trocar.',anchors:[{pos:8,chord:'F'},{pos:21,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Desde a glória dos céus, / O Cordeiro de Deus,',anchors:[{pos:8,chord:'Bb'},{pos:32,chord:'Eb'}]},
+        {lyric:'Ao Calvário humilhante baixou; / Essa cruz tem n’a mim',anchors:[{pos:6,chord:'F'},{pos:26,chord:'Bb'},{pos:39,chord:'Bb'}]},
+        {lyric:'Atrativos sem fim, / Porque nela Jesus me salvou.',anchors:[{pos:4,chord:'Eb'},{pos:29,chord:'F'},{pos:45,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Nesta cruz padeceu / E por mim já morreu,',anchors:[{pos:7,chord:'Bb'},{pos:27,chord:'Eb'}]},
+        {lyric:'Meu Jesus, para dar-me o perdão / E eu me alegro na cruz,',anchors:[{pos:7,chord:'F'},{pos:29,chord:'Bb'},{pos:43,chord:'Bb'}]},
+        {lyric:'Dela vem graça e luz, / Para minha santificação.',anchors:[{pos:5,chord:'Eb'},{pos:30,chord:'F'},{pos:44,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Eu aqui com Jesus, / A vergonha da cruz',anchors:[{pos:4,chord:'Bb'},{pos:26,chord:'Eb'}]},
+        {lyric:'Quero sempre levar e sofrer; / Cristo vem me buscar,',anchors:[{pos:7,chord:'F'},{pos:24,chord:'Bb'},{pos:39,chord:'Bb'}]},
+        {lyric:'E com Ele, no lar, / Uma parte da glória hei de ter.',anchors:[{pos:6,chord:'Eb'},{pos:25,chord:'F'},{pos:47,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   296 — NO JARDIM
+========================= */
+
+{
+  id:'296-harpa2',
+  number:'296',
+  title:'NO JARDIM',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'No jardim, Jesus Cristo clamava, / Quando os ímpios O foram prender;',anchors:[{pos:7,chord:'D'},{pos:18,chord:'G'},{pos:28,chord:'D'},{pos:44,chord:'D'},{pos:55,chord:'A'},{pos:65,chord:'D'}]},
+        {lyric:'E falando co’o Pai suplicava, / Pelo cálice que ia beber.',anchors:[{pos:4,chord:'D'},{pos:16,chord:'G'},{pos:24,chord:'D'},{pos:38,chord:'A'},{pos:54,chord:'D'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Com Jesus a minh’alma deseja estar',anchors:[{pos:7,chord:'A'},{pos:25,chord:'D'}]},
+        {lyric:'No jardim, em constante oração;',anchors:[{pos:6,chord:'A'},{pos:28,chord:'D'}]},
+        {lyric:'Quando a noite chegar, e o mal me cercar,',anchors:[{pos:10,chord:'D'},{pos:28,chord:'G'}]},
+        {lyric:'Quero estar em constante oração.',anchors:[{pos:9,chord:'A'},{pos:29,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Qual orvalho que dá vida às flores, / Assim é para o crente a oração;',anchors:[{pos:7,chord:'D'},{pos:17,chord:'G'},{pos:29,chord:'D'},{pos:44,chord:'D'},{pos:54,chord:'A'},{pos:66,chord:'D'}]},
+        {lyric:'Meus cuidados, tristezas e dores, / Cristo as sabe por minha oração.',anchors:[{pos:8,chord:'D'},{pos:19,chord:'G'},{pos:28,chord:'D'},{pos:47,chord:'E'},{pos:65,chord:'A'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Jesus teve completa vitória, / Porque sempre viveu em oração,',anchors:[{pos:6,chord:'D'},{pos:15,chord:'G'},{pos:23,chord:'D'},{pos:39,chord:'D'},{pos:48,chord:'A'},{pos:58,chord:'D'}]},
+        {lyric:'Muitos santos chegaram à glória, / Sob o manto da doce oração.',anchors:[{pos:8,chord:'D'},{pos:18,chord:'G'},{pos:26,chord:'D'},{pos:42,chord:'E'},{pos:59,chord:'A'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Renovados em forças seremos, / Nós teremos a nova unção;',anchors:[{pos:4,chord:'D'},{pos:14,chord:'G'},{pos:23,chord:'D'},{pos:38,chord:'D'},{pos:46,chord:'A'},{pos:53,chord:'D'}]},
+        {lyric:'E com Deus, no jardim falaremos, / Se vivermos sempre em oração.',anchors:[{pos:7,chord:'D'},{pos:19,chord:'G'},{pos:27,chord:'D'},{pos:41,chord:'E'},{pos:60,chord:'A'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   298 — AVANTE, SERVOS DE JESUS
+========================= */
+
+{
+  id:'298-harpa2',
+  number:'298',
+  title:'AVANTE, SERVOS DE JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Avante, servos de Jesus, por nosso Deus;',anchors:[{pos:1,chord:'Bb'},{pos:15,chord:'Eb'},{pos:20,chord:'Bb'},{pos:26,chord:'F'},{pos:36,chord:'Bb'}]},
+        {lyric:'Nas trevas brilhe vossa luz, a luz lá dos céus.',anchors:[{pos:5,chord:'Bb'},{pos:18,chord:'Eb'},{pos:25,chord:'Bb'},{pos:32,chord:'F'},{pos:42,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Glória a Deus, pois vencerei,',anchors:[{pos:9,chord:'Bb'}]},
+        {lyric:'Glória a Deus, pois vencerei,',anchors:[{pos:9,chord:'Eb'}]},
+        {lyric:'Triunfante sigo, levando a cruz!',anchors:[{pos:6,chord:'F'},{pos:19,chord:'Bb'}]},
+        {lyric:'Glória a Deus, pois vencerei,',anchors:[{pos:10,chord:'Bb'}]},
+        {lyric:'Glória a Deus, pois vencerei,',anchors:[{pos:10,chord:'Eb'}]},
+        {lyric:'Em nome de Jesus!',anchors:[{pos:4,chord:'F'},{pos:13,chord:'Bb'}]},
+        {lyric:'Levanta Josué pendão, com mui valor;',anchors:[{pos:2,chord:'Bb'},{pos:11,chord:'Eb'},{pos:18,chord:'Bb'},{pos:23,chord:'F'},{pos:32,chord:'Bb'}]},
+        {lyric:'E o inimigo foge, então, com grande pavor.',anchors:[{pos:3,chord:'Bb'},{pos:12,chord:'Eb'},{pos:20,chord:'Bb'},{pos:30,chord:'F'},{pos:38,chord:'Bb'}]},
+        {lyric:'Sai com trezentos Gideão, a combater;',anchors:[{pos:5,chord:'Bb'},{pos:18,chord:'Eb'},{pos:21,chord:'Bb'},{pos:25,chord:'F'},{pos:33,chord:'Bb'}]},
+        {lyric:'Os midianitas logo vão a guerra perder.',anchors:[{pos:3,chord:'Bb'},{pos:13,chord:'Eb'},{pos:19,chord:'Bb'},{pos:26,chord:'F'},{pos:35,chord:'Bb'}]},
+        {lyric:'Golias mui soberbo está, zomba de Deus.',anchors:[{pos:1,chord:'Bb'},{pos:13,chord:'Eb'},{pos:20,chord:'Bb'},{pos:25,chord:'F'},{pos:35,chord:'Bb'}]},
+        {lyric:'Mas vem Davi, e nele dá, com ajuda do céu.',anchors:[{pos:4,chord:'Bb'},{pos:16,chord:'Eb'},{pos:21,chord:'Bb'},{pos:30,chord:'F'},{pos:38,chord:'Bb'}]},
+        {lyric:'Cerrai fileiras, ó fiéis, sempre avançai;',anchors:[{pos:3,chord:'Bb'},{pos:16,chord:'Eb'},{pos:21,chord:'Bb'},{pos:27,chord:'F'},{pos:37,chord:'Bb'}]},
+        {lyric:'No céu coroas e lauréis, Jesus vai nos dar.',anchors:[{pos:3,chord:'Bb'},{pos:13,chord:'Eb'},{pos:19,chord:'Bb'},{pos:28,chord:'F'},{pos:39,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   299 — HÁ UM CANTO NOVO
+========================= */
+
+{
+  id:'299-harpa2',
+  number:'299',
+  title:'HÁ UM CANTO NOVO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'HÁ UM CANTO NOVO',anchors:[]},
+        {lyric:'Há um canto novo no meu ser, / E a voz de meu Jesus,',anchors:[{pos:0,chord:'Ab'},{pos:16,chord:'Bb'},{pos:33,chord:'Eb'},{pos:49,chord:'Ab'}]},
+        {lyric:'Que me chama: “Vem em mim obter / A paz, que eu ganhei na cruz”.',anchors:[{pos:0,chord:'Ab'},{pos:20,chord:'Bb'},{pos:40,chord:'Eb'},{pos:60,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Cristo, Cristo, Cristo, nome sem igual;',anchors:[{pos:0,chord:'Ab'},{pos:19,chord:'Eb'},{pos:37,chord:'Ab'}]},
+        {lyric:'Enches o contrito, de prazer celestial.',anchors:[{pos:0,chord:'Ab'},{pos:16,chord:'Db'},{pos:27,chord:'Eb'},{pos:37,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Preso no pecado eu me achei, / Sem paz no meu coração;',anchors:[{pos:0,chord:'Ab'},{pos:17,chord:'Bb'},{pos:34,chord:'Eb'},{pos:51,chord:'Ab'}]},
+        {lyric:'Mas em Cristo eu já encontrei / Doce paz e proteção.',anchors:[{pos:0,chord:'Ab'},{pos:16,chord:'Bb'},{pos:33,chord:'Eb'},{pos:49,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Tenho Sua graça divinal, / Sob as asas de amor,',anchors:[{pos:0,chord:'Ab'},{pos:15,chord:'Bb'},{pos:29,chord:'Eb'},{pos:44,chord:'Ab'}]},
+        {lyric:'E riquezas que fluem em caudal, / Lá do trono do Senhor.',anchors:[{pos:0,chord:'Ab'},{pos:18,chord:'Bb'},{pos:35,chord:'Eb'},{pos:53,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Pelas águas fundas me levou, / Provas muitas encontrei;',anchors:[{pos:0,chord:'Ab'},{pos:17,chord:'Bb'},{pos:34,chord:'Eb'},{pos:52,chord:'Ab'}]},
+        {lyric:'Mas Jesus bendito me guiou / Por Seu sangue vencerei.',anchors:[{pos:0,chord:'Ab'},{pos:17,chord:'Bb'},{pos:33,chord:'Eb'},{pos:50,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   300 — NOSSA ESPERANÇA
+========================= */
+
+{
+  id:'300-harpa2',
+  number:'300',
+  title:'NOSSA ESPERANÇA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Jesus, sim, vem do céu, em glória Ele vem!',anchors:[{pos:3,chord:'C'}]},
+        {lyric:'Ecoa a nova pelo mundo além;',anchors:[{pos:1,chord:'G'}]},
+        {lyric:'Oh esperança que a Sua Igreja tem!',anchors:[{pos:3,chord:'C'},{pos:14,chord:'F'}]},
+        {lyric:'Dai glória a Deus, Jesus em breve vem!',anchors:[{pos:5,chord:'C'},{pos:22,chord:'G'},{pos:35,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Nossa esperança é Sua vinda',anchors:[{pos:11,chord:'C'}]},
+        {lyric:'O Rei dos reis vem nos buscar;',anchors:[{pos:11,chord:'C'},{pos:27,chord:'G'}]},
+        {lyric:'Nós aguardamos, Jesus, ainda,',anchors:[{pos:9,chord:'G'}]},
+        {lyric:'Té a luz da manhã raiar.',anchors:[{pos:9,chord:'G'},{pos:21,chord:'C'}]},
+        {lyric:'Nossa esperança é Sua vinda',anchors:[{pos:11,chord:'C'}]},
+        {lyric:'O Rei dos reis vem nos buscar;',anchors:[{pos:11,chord:'C'},{pos:27,chord:'F'}]},
+        {lyric:'Nós aguardamos, Jesus, ainda,',anchors:[{pos:7,chord:'F#dim'},{pos:24,chord:'C'}]},
+        {lyric:'Té a luz da manhã raiar.',anchors:[{pos:9,chord:'F'},{pos:15,chord:'G'},{pos:21,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Jesus, sim, vem, os mortos esperando estão;',anchors:[{pos:3,chord:'C'}]},
+        {lyric:'O gran momento da ressurreição',anchors:[{pos:3,chord:'G'}]},
+        {lyric:'E do sepulcro em breve se levantarão!',anchors:[{pos:3,chord:'C'},{pos:18,chord:'F'}]},
+        {lyric:'Dai glória a Deus, Jesus em breve vem!',anchors:[{pos:6,chord:'C'},{pos:22,chord:'G'},{pos:35,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Jesus, sim, vem do céu cercado de esplendor,',anchors:[{pos:3,chord:'C'}]},
+        {lyric:'Aniquilando a corrupção e a dor,',anchors:[{pos:2,chord:'G'}]},
+        {lyric:'Quebrando os laços do astuto usurpador,',anchors:[{pos:4,chord:'C'},{pos:20,chord:'F'}]},
+        {lyric:'Dai glória a Deus, Jesus em breve vem!',anchors:[{pos:5,chord:'C'},{pos:22,chord:'G'},{pos:35,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Jesus, sim, vem, completamente restaurar',anchors:[{pos:3,chord:'C'}]},
+        {lyric:'O mundo que se arruína sem parar;',anchors:[{pos:3,chord:'G'}]},
+        {lyric:'Sim, todas as coisas vem depressa transformar',anchors:[{pos:5,chord:'C'},{pos:22,chord:'F'}]},
+        {lyric:'Dai glória a Deus, Jesus em breve vem!',anchors:[{pos:5,chord:'C'},{pos:22,chord:'G'},{pos:35,chord:'C'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Jesus, sim, vem, em sempiterna adoração',anchors:[{pos:3,chord:'C'}]},
+        {lyric:'Daremos nós ao Rei de coração;',anchors:[{pos:3,chord:'G'}]},
+        {lyric:'Ao grande autor da nossa eterna salvação,',anchors:[{pos:4,chord:'C'},{pos:20,chord:'F'}]},
+        {lyric:'Dai glória a Deus, Jesus em breve vem!',anchors:[{pos:5,chord:'C'},{pos:22,chord:'G'},{pos:35,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   301 — “VEM CEAR”
+========================= */
+
+{
+  id:'301-harpa2',
+  number:'301',
+  title:'“VEM CEAR”',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Cristo já nos preparou,',anchors:[{pos:7,chord:'C'}]},
+        {lyric:'Um manjar que nos comprou,',anchors:[{pos:7,chord:'F'}]},
+        {lyric:'E, agora, nos convida a cear;',anchors:[{pos:6,chord:'G'},{pos:26,chord:'C'}]},
+        {lyric:'Com celestial maná',anchors:[{pos:6,chord:'C'}]},
+        {lyric:'Que de graça Deus te dá,',anchors:[{pos:8,chord:'F'}]},
+        {lyric:'Vem, faminto, tua alma saciar.',anchors:[{pos:7,chord:'G'},{pos:27,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'“Vem cear”, o Mestre chama - “vem cear”.',anchors:[{pos:7,chord:'G'},{pos:36,chord:'C'}]},
+        {lyric:'Mesmo hoje tu te podes saciar;',anchors:[{pos:6,chord:'F'},{pos:17,chord:'D'},{pos:27,chord:'G'}]},
+        {lyric:'Poucos pães multiplicou,',anchors:[{pos:8,chord:'C'}]},
+        {lyric:'Água em vinho transformou,',anchors:[{pos:8,chord:'C'},{pos:23,chord:'F'}]},
+        {lyric:'Vem, faminto, a Jesus, “vem cear”.',anchors:[{pos:8,chord:'G'},{pos:30,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Eis discípulos a voltar,',anchors:[{pos:7,chord:'C'}]},
+        {lyric:'Sem os peixes apanhar,',anchors:[{pos:8,chord:'F'}]},
+        {lyric:'Mas Jesus os manda outra vez partir,',anchors:[{pos:7,chord:'G'},{pos:32,chord:'C'}]},
+        {lyric:'Ao tornar à praia, então,',anchors:[{pos:7,chord:'C'}]},
+        {lyric:'Vêem no fogo peixe e pão,',anchors:[{pos:8,chord:'F'}]},
+        {lyric:'E Jesus, que os convida à ceia vir.',anchors:[{pos:5,chord:'G'},{pos:32,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Quem sedento se achar,',anchors:[{pos:8,chord:'C'}]},
+        {lyric:'Venha a Cristo sem tardar,',anchors:[{pos:9,chord:'F'}]},
+        {lyric:'Pois o vinho sem mistura Ele dá,',anchors:[{pos:7,chord:'G'},{pos:29,chord:'C'}]},
+        {lyric:'E também dá vida, o pão,',anchors:[{pos:6,chord:'C'}]},
+        {lyric:'Que nos traz consolação;',anchors:[{pos:9,chord:'F'}]},
+        {lyric:'Eis que tudo preparado já está.',anchors:[{pos:9,chord:'G'},{pos:28,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Breve Cristo vai descer,',anchors:[{pos:7,chord:'C'}]},
+        {lyric:'E a Noiva receber',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Seu lugar ao lado do Senhor Jesus;',anchors:[{pos:7,chord:'G'},{pos:31,chord:'C'}]},
+        {lyric:'Quem a fome suportou,',anchors:[{pos:8,chord:'C'}]},
+        {lyric:'E a sede já passou,',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Lá no céu irá cear em santa luz.',anchors:[{pos:7,chord:'G'},{pos:29,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   302 — NÃO MURMURES: CANTA
+========================= */
+
+{
+  id:'302-harpa2',
+  number:'302',
+  title:'NÃO MURMURES: CANTA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'No mundo murmura-se tanto,',anchors:[{pos:4,chord:'Eb'},{pos:20,chord:'Fm'}]},
+        {lyric:'Entre os que cristãos dizem ser;',anchors:[{pos:3,chord:'Bb'},{pos:28,chord:'Eb'}]},
+        {lyric:'Em vez de louvores há pranto,',anchors:[{pos:3,chord:'Eb'},{pos:22,chord:'Fm'}]},
+        {lyric:'Fraqueza em lugar de poder.',anchors:[{pos:4,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'Murmuram - assim no deserto,',anchors:[{pos:3,chord:'Cm'},{pos:23,chord:'G'}]},
+        {lyric:'Em Mara, Israel murmurou;',anchors:[{pos:3,chord:'Fm'},{pos:22,chord:'G'}]},
+        {lyric:'Oh! Não vêem que Deus está perto;',anchors:[{pos:5,chord:'Eb'},{pos:27,chord:'Fm'}]},
+        {lyric:'Jamais Seu auxílio negou.',anchors:[{pos:2,chord:'Bb'},{pos:21,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Em vez de murmurares, canta',anchors:[{pos:3,chord:'Ab'},{pos:23,chord:'Eb'}]},
+        {lyric:'Um hino de louvor a Deus;',anchors:[{pos:2,chord:'Bb'},{pos:21,chord:'Eb'}]},
+        {lyric:'Jesus quer te dar vida santa,',anchors:[{pos:2,chord:'Ab'},{pos:23,chord:'Eb'}]},
+        {lyric:'Qual noiva levar-te p\'ra os céus.',anchors:[{pos:5,chord:'Bb'},{pos:28,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Tu vives, irmão, murmurando,',anchors:[{pos:2,chord:'Eb'},{pos:22,chord:'Fm'}]},
+        {lyric:'Tal como um escravo do mal;',anchors:[{pos:4,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'Se Deus a tua fé \'stá provando,',anchors:[{pos:4,chord:'Eb'},{pos:25,chord:'Fm'}]},
+        {lyric:'Tu não tens razão para tal.',anchors:[{pos:3,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'Deus castiga aquele a quem ama,',anchors:[{pos:5,chord:'Cm'},{pos:27,chord:'G'}]},
+        {lyric:'De ti, também não se esqueceu;',anchors:[{pos:1,chord:'Fm'},{pos:27,chord:'G'}]},
+        {lyric:'Qual pai amoroso te chama,',anchors:[{pos:5,chord:'Eb'},{pos:20,chord:'Fm'}]},
+        {lyric:'E cuida, sim, do que é Seu.',anchors:[{pos:2,chord:'Bb'},{pos:23,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'E mesmo se as ondas rugirem,',anchors:[{pos:3,chord:'Eb'},{pos:22,chord:'Fm'}]},
+        {lyric:'No revolto e bravio mar,',anchors:[{pos:3,chord:'Bb'},{pos:21,chord:'Eb'}]},
+        {lyric:'Os céus poderás ver se abrirem,',anchors:[{pos:3,chord:'Eb'},{pos:24,chord:'Fm'}]},
+        {lyric:'Se um hino tua alma cantar,',anchors:[{pos:6,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'Não temas ciladas, nem morte,',anchors:[{pos:3,chord:'Cm'},{pos:24,chord:'G'}]},
+        {lyric:'P\'ra cima tu deves olhar;',anchors:[{pos:4,chord:'Fm'},{pos:21,chord:'G'}]},
+        {lyric:'O leme segura bem forte,',anchors:[{pos:2,chord:'Eb'},{pos:18,chord:'Fm'}]},
+        {lyric:'Até do céu a luz raiar.',anchors:[{pos:1,chord:'Bb'},{pos:20,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Se um hino cantar tu puderes,',anchors:[{pos:2,chord:'Eb'},{pos:23,chord:'Fm'}]},
+        {lyric:'Nas horas de grande aflição,',anchors:[{pos:3,chord:'Bb'},{pos:25,chord:'Eb'}]},
+        {lyric:'Então voarás, se quiseres,',anchors:[{pos:2,chord:'Eb'},{pos:20,chord:'Fm'}]},
+        {lyric:'Até a celeste mansão;',anchors:[{pos:1,chord:'Bb'},{pos:18,chord:'Eb'}]},
+        {lyric:'Nas asas da águia levado,',anchors:[{pos:2,chord:'Cm'},{pos:21,chord:'G'}]},
+        {lyric:'Bem perto do mar de cristal',anchors:[{pos:4,chord:'Fm'},{pos:24,chord:'G'}]},
+        {lyric:'E por fim então libertado,',anchors:[{pos:2,chord:'Eb'},{pos:21,chord:'Fm'}]},
+        {lyric:'À terra, chegar, celestial.',anchors:[{pos:2,chord:'Bb'},{pos:24,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   303 — PRECISAMOS DE JESUS
+========================= */
+
+{
+  id:'303-harpa2',
+  number:'303',
+  title:'PRECISAMOS DE JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quando o sol brilhar em qualquer lugar,',anchors:[{pos:10,chord:'G'}]},
+        {lyric:'Tu precisas de Jesus;',anchors:[{pos:1,chord:'G'},{pos:12,chord:'Em'},{pos:18,chord:'D'}]},
+        {lyric:'Quando escurecer, tudo fenecer, / Tu precisas de Jesus!',anchors:[{pos:10,chord:'G'},{pos:35,chord:'G'},{pos:47,chord:'D'},{pos:52,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Eu preciso de Jesus,',anchors:[{pos:1,chord:'G'},{pos:17,chord:'D'}]},
+        {lyric:'Tu precisas de Jesus;',anchors:[{pos:1,chord:'D'},{pos:18,chord:'G'}]},
+        {lyric:'Pecador, vem para a luz',anchors:[{pos:1,chord:'G'}]},
+        {lyric:'Que resplandece na cruz;',anchors:[{pos:8,chord:'C'}]},
+        {lyric:'Tu precisas de Jesus!',anchors:[{pos:0,chord:'G'},{pos:12,chord:'D'},{pos:18,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'P\'ra obter perdão, plena salvação, / Tu precisas de Jesus;',anchors:[{pos:8,chord:'G'},{pos:38,chord:'G'},{pos:49,chord:'Em'},{pos:55,chord:'D'}]},
+        {lyric:'Para caminhar firme, sem errar; / Tu precisas de Jesus!',anchors:[{pos:5,chord:'G'},{pos:35,chord:'G'},{pos:46,chord:'D'},{pos:52,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Mesmo havendo paz, calma mui veraz, ',anchors:[{pos:9,chord:'G'}]},
+        {lyric:'Tu precisas de Jesus;',anchors:[{pos:0,chord:'G'},{pos:12,chord:'Em'},{pos:18,chord:'D'}]},
+        {lyric:'Na perseguição, na tribulação, / Tu precisas de Jesus!',anchors:[{pos:7,chord:'G'},{pos:34,chord:'G'},{pos:45,chord:'D'},{pos:51,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quando a morte entrar em teu próprio lar,',anchors:[{pos:10,chord:'G'}]},
+        {lyric:'Tu precisas de Jesus;',anchors:[{pos:1,chord:'G'},{pos:12,chord:'Em'},{pos:18,chord:'D'}]},
+        {lyric:'Ante o tribunal, decisão final, / Tu precisas de Jesus!',anchors:[{pos:8,chord:'G'},{pos:35,chord:'G'},{pos:46,chord:'D'},{pos:52,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   305 — CAMPEÕES DA LUZ
+========================= */
+
+{
+  id:'305-harpa2',
+  number:'305',
+  title:'CAMPEÕES DA LUZ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Soldados somos de Jesus / E campeões do bem, da luz;',anchors:[{pos:10,chord:'G'},{pos:33,chord:'G'},{pos:49,chord:'D'}]},
+        {lyric:'Nos exércitos de Deus, / Batalhamos pelos céus,',anchors:[{pos:6,chord:'D'},{pos:30,chord:'D'},{pos:43,chord:'G'}]},
+        {lyric:'Cantando, vamos combater, / O vil pecado e seu poder;',anchors:[{pos:10,chord:'G'},{pos:37,chord:'G'},{pos:50,chord:'C'}]},
+        {lyric:'A batalha ganha está; / A vitória Deus nos dá.',anchors:[{pos:4,chord:'C'},{pos:18,chord:'G'},{pos:29,chord:'C'},{pos:35,chord:'D'},{pos:44,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Breve vamos terminar a batalha aqui,',anchors:[{pos:1,chord:'G'},{pos:33,chord:'D'}]},
+        {lyric:'E p’ra sempre descansar com Jesus ali;',anchors:[{pos:0,chord:'D'},{pos:35,chord:'G'}]},
+        {lyric:'Todos os que são fiéis ao bom Capitão,',anchors:[{pos:1,chord:'G'},{pos:35,chord:'C'}]},
+        {lyric:'Hão de receber lauréis como galardão.',anchors:[{pos:1,chord:'C'},{pos:12,chord:'G'},{pos:24,chord:'D'},{pos:34,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Levai o escudo, sim, da fé, / Pois a peleja dura é,',anchors:[{pos:11,chord:'G'},{pos:39,chord:'G'},{pos:48,chord:'D'}]},
+        {lyric:'Mas promessa temos nós / De jamais lutarmos sós.',anchors:[{pos:8,chord:'D'},{pos:31,chord:'D'},{pos:45,chord:'G'}]},
+        {lyric:'As flechas do mal não temer, / Mas combater até vencer,',anchors:[{pos:11,chord:'G'},{pos:41,chord:'G'},{pos:52,chord:'C'}]},
+        {lyric:'Olham os campeões p’ros céus, / A vitória vem de Deus.',anchors:[{pos:10,chord:'C'},{pos:25,chord:'G'},{pos:37,chord:'C'},{pos:43,chord:'D'},{pos:50,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Se alguém cansado se encontrar, / Sem forças para pelejar,',anchors:[{pos:13,chord:'G'},{pos:45,chord:'G'},{pos:55,chord:'D'}]},
+        {lyric:'O Senhor quer te ajudar / A vitória alcançar;',anchors:[{pos:5,chord:'D'},{pos:31,chord:'D'},{pos:42,chord:'G'}]},
+        {lyric:'O mal vencendo avançai, / E hinos a Jesus cantai,',anchors:[{pos:9,chord:'G'},{pos:33,chord:'G'},{pos:46,chord:'C'}]},
+        {lyric:'E da salvação falai; / Almas ao Senhor levai.',anchors:[{pos:5,chord:'C'},{pos:17,chord:'G'},{pos:29,chord:'C'},{pos:35,chord:'D'},{pos:42,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   306 — A PALAVRA DE DEUS É UM TESOURO
+========================= */
+
+{
+  id:'306-harpa2',
+  number:'306',
+  title:'A PALAVRA DE DEUS É UM TESOURO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'A Palavra de Deus é para mim,',anchors:[{pos:0,chord:'Bb'},{pos:25,chord:'Cm'}]},
+        {lyric:'Um tesouro sem igual em valor!',anchors:[{pos:1,chord:'F'},{pos:26,chord:'Bb'}]},
+        {lyric:'Fala do amor de Deus, / do amor que não tem fim;',anchors:[{pos:0,chord:'Bb'},{pos:9,chord:'Cm'},{pos:25,chord:'F'},{pos:37,chord:'Bb'}]},
+        {lyric:'Mais precioso do que ouro é este amor!',anchors:[{pos:1,chord:'Bb'},{pos:26,chord:'F'},{pos:34,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'A Palavra de Deus é doce, / mais que o mel,',anchors:[{pos:0,chord:'Bb'},{pos:39,chord:'Cm'}]},
+        {lyric:'O que a toma pela fé há de ser fiel,',anchors:[{pos:0,chord:'F'},{pos:32,chord:'Bb'}]},
+        {lyric:'Porque Deus nos concedeu o Emanuel,',anchors:[{pos:1,chord:'Bb'},{pos:31,chord:'Eb'}]},
+        {lyric:'Rocha viva donde mana leite e mel.',anchors:[{pos:0,chord:'Eb'},{pos:11,chord:'Bb'},{pos:23,chord:'F'},{pos:30,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Luz que guia pela senda da paz,',anchors:[{pos:1,chord:'Bb'},{pos:27,chord:'Cm'}]},
+        {lyric:'E alumia os que em trevas estão;',anchors:[{pos:0,chord:'F'},{pos:29,chord:'Bb'}]},
+        {lyric:'Lâmpada que nos faz ver os ardis de Satanás,',anchors:[{pos:1,chord:'Bb'},{pos:12,chord:'Cm'},{pos:24,chord:'F'},{pos:36,chord:'Bb'}]},
+        {lyric:'E que brilha mesmo na escuridão.',anchors:[{pos:0,chord:'Bb'},{pos:24,chord:'F'},{pos:29,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'É um farol que sempre resplandeceu,',anchors:[{pos:0,chord:'Bb'},{pos:31,chord:'Cm'}]},
+        {lyric:'E que mostra o porto da salvação;',anchors:[{pos:0,chord:'F'},{pos:29,chord:'Bb'}]},
+        {lyric:'Quem na arca já entrou e / do mundo se esqueceu,',anchors:[{pos:1,chord:'Bb'},{pos:12,chord:'Cm'},{pos:22,chord:'F'},{pos:37,chord:'Bb'}]},
+        {lyric:'Chegará por certo à eternal mansão.',anchors:[{pos:1,chord:'Bb'},{pos:24,chord:'F'},{pos:31,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   310 — AVANTE EU VOU
+========================= */
+
+{
+  id:'310-harpa2',
+  number:'310',
+  title:'AVANTE EU VOU',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:9,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Jesus é o Redentor, que veio nos salvar,',anchors:[{pos:3,chord:'A'}]},
+        {lyric:'Do mundo de horror, das ondas deste mar;',anchors:[{pos:4,chord:'D'},{pos:16,chord:'A'},{pos:24,chord:'E'}]},
+        {lyric:'A todo o que crer vitória lhe dará,',anchors:[{pos:2,chord:'A'}]},
+        {lyric:'Também real poder, que gozo lhe trará.',anchors:[{pos:4,chord:'D'},{pos:15,chord:'A'},{pos:23,chord:'E'},{pos:36,chord:'A'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Avante eu vou, avante eu vou,',anchors:[{pos:11,chord:'E'},{pos:26,chord:'A'}]},
+        {lyric:'Para entrar no céu, na divinal mansão;',anchors:[{pos:8,chord:'A'},{pos:35,chord:'E'}]},
+        {lyric:'Tenho gozo mui profundo; Jesus no coração,',anchors:[{pos:7,chord:'A'},{pos:28,chord:'D'},{pos:39,chord:'A'}]},
+        {lyric:'Não olhando para o mundo, avante eu vou.',anchors:[{pos:6,chord:'A'},{pos:20,chord:'E'},{pos:37,chord:'A'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Jesus meu Salvador, ao céu me levará,',anchors:[{pos:3,chord:'A'}]},
+        {lyric:'E do destruidor, o corpo esmagará;',anchors:[{pos:2,chord:'D'},{pos:13,chord:'A'},{pos:20,chord:'E'}]},
+        {lyric:'Ao caro Redentor, fiel aqui serei,',anchors:[{pos:4,chord:'A'}]},
+        {lyric:'A Ele, com fervor, somente seguirei.',anchors:[{pos:2,chord:'D'},{pos:15,chord:'A'},{pos:22,chord:'E'},{pos:33,chord:'A'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Trombeta soará do nosso Criador;',anchors:[{pos:4,chord:'A'}]},
+        {lyric:'A grei se elevará dos santos do Senhor;',anchors:[{pos:4,chord:'D'},{pos:16,chord:'A'},{pos:23,chord:'E'}]},
+        {lyric:'Em glória e poder Jesus regressará,',anchors:[{pos:4,chord:'A'}]},
+        {lyric:'Seus servos hão de O ver, pois breve voltará.',anchors:[{pos:6,chord:'D'},{pos:22,chord:'A'},{pos:32,chord:'E'},{pos:42,chord:'A'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Eis que virá Jesus, a fim de me levar,',anchors:[{pos:5,chord:'A'}]},
+        {lyric:'A desfrutar em luz, o Seu amor sem par;',anchors:[{pos:3,chord:'D'},{pos:16,chord:'A'},{pos:23,chord:'E'}]},
+        {lyric:'Abraão, Isaque e Jó ali no céu verei,',anchors:[{pos:4,chord:'A'}]},
+        {lyric:'Ao lado de Jacó, com eles cearei.',anchors:[{pos:4,chord:'D'},{pos:13,chord:'A'},{pos:21,chord:'E'},{pos:30,chord:'A'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   334 — O FIM VEM, CUIDADO!
+========================= */
+
+{
+  id:'334-harpa2',
+  number:'334',
+  title:'O FIM VEM, CUIDADO!',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'O fim de todas coisas vem, não tarda, cuidado!',anchors:[{pos:3,chord:'F'},{pos:32,chord:'C'},{pos:42,chord:'F'}]},
+        {lyric:'Não queiras hoje recusar a graça do Salvador;',anchors:[{pos:5,chord:'F'},{pos:28,chord:'C'},{pos:42,chord:'F'}]},
+        {lyric:'Procura bem depressa, ficar abrigado,',anchors:[{pos:4,chord:'C'},{pos:16,chord:'F'},{pos:25,chord:'C'},{pos:33,chord:'F'}]},
+        {lyric:'No sangue do Cordeiro, no sangue remidor.',anchors:[{pos:4,chord:'F'},{pos:27,chord:'C'},{pos:38,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Que sangue precioso, saiu de meu Jesus!',anchors:[{pos:5,chord:'F'},{pos:7,chord:'Gm'},{pos:15,chord:'C'},{pos:18,chord:'F'},{pos:23,chord:'C'},{pos:36,chord:'F'}]},
+        {lyric:'Que sangue glorioso, vertido foi, na cruz!',anchors:[{pos:5,chord:'F'},{pos:16,chord:'C'},{pos:18,chord:'F'},{pos:23,chord:'Gm'},{pos:34,chord:'C'},{pos:39,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'O fundamento do cristão é a rocha eleita,',anchors:[{pos:3,chord:'F'},{pos:29,chord:'C'},{pos:36,chord:'F'}]},
+        {lyric:'Por isso pode resistir os ventos da tentação.',anchors:[{pos:4,chord:'F'},{pos:27,chord:'C'},{pos:42,chord:'F'}]},
+        {lyric:'A todo o que sincero, a Cristo aceita,',anchors:[{pos:3,chord:'C'},{pos:16,chord:'F'},{pos:25,chord:'C'},{pos:33,chord:'F'}]},
+        {lyric:'O sangue do Cordeiro garante salvação.',anchors:[{pos:3,chord:'F'},{pos:24,chord:'C'},{pos:35,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Quem pois ouvir, há de viver com Cristo na glória,',anchors:[{pos:6,chord:'F'},{pos:34,chord:'C'},{pos:45,chord:'F'}]},
+        {lyric:'Quem não ouvir há de morrer, tormentos padecerá,',anchors:[{pos:6,chord:'F'},{pos:33,chord:'C'},{pos:45,chord:'F'}]},
+        {lyric:'Pois quem deseja sobre o mal a vitória,',anchors:[{pos:6,chord:'C'},{pos:18,chord:'F'},{pos:26,chord:'C'},{pos:34,chord:'F'}]},
+        {lyric:'No sangue do Cordeiro poder encontrará.',anchors:[{pos:4,chord:'F'},{pos:25,chord:'C'},{pos:36,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   340 — UM POVO FORTE
+========================= */
+
+{
+  id:'340-harpa2',
+  number:'340',
+  title:'UM POVO FORTE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Eis que surge um povo forte, / Revestido de poder;',anchors:[{pos:9,chord:'Bb'},{pos:35,chord:'Bb'},{pos:41,chord:'Eb'},{pos:46,chord:'Bb'}]},
+        {lyric:'E não teme nem a morte, / Quem a ele pertencer;',anchors:[{pos:6,chord:'Bb'},{pos:33,chord:'F'}]},
+        {lyric:'E terá sublime sorte, / Pois com Cristo ao céu vai,',anchors:[{pos:3,chord:'Bb'},{pos:34,chord:'Bb'},{pos:40,chord:'Eb'},{pos:47,chord:'Bb'}]},
+        {lyric:'Podes tu dizer também. / "Sou um dos tais"?',anchors:[{pos:6,chord:'Bb'},{pos:19,chord:'F'},{pos:37,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Um dos tais. Um dos tais.',anchors:[{pos:7,chord:'Bb'}]},
+        {lyric:'Podes tu também dizer: "Sou um dos tais"?',anchors:[{pos:5,chord:'Bb'},{pos:18,chord:'Gm'},{pos:28,chord:'C'},{pos:36,chord:'F'}]},
+        {lyric:'Um dos tais, um dos tais.',anchors:[{pos:7,chord:'Bb'}]},
+        {lyric:'Podes tu também dizer: "Sou um dos tais"?',anchors:[{pos:6,chord:'F'},{pos:35,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'No Cenáculo reunidos, / O poder buscavam então,',anchors:[{pos:5,chord:'Bb'},{pos:28,chord:'Bb'},{pos:35,chord:'Eb'},{pos:43,chord:'Bb'}]},
+        {lyric:'Pelo amor de Deus unidos / A clamar em oração;',anchors:[{pos:6,chord:'Bb'},{pos:33,chord:'F'}]},
+        {lyric:'Eis que um vento é descido / E o fogo do céu cai;',anchors:[{pos:11,chord:'Bb'},{pos:33,chord:'Bb'},{pos:38,chord:'Eb'},{pos:45,chord:'Bb'}]},
+        {lyric:'Podes tu dizer também: / "Sou um dos tais"?',anchors:[{pos:6,chord:'Bb'},{pos:19,chord:'F'},{pos:37,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Este povo destemido, / (São os discípulos de Jesus)',anchors:[{pos:5,chord:'Bb'},{pos:34,chord:'Bb'},{pos:42,chord:'Eb'},{pos:47,chord:'Bb'}]},
+        {lyric:'Pelo mundo perseguido, / Por levar a sua cruz,',anchors:[{pos:6,chord:'Bb'},{pos:32,chord:'F'}]},
+        {lyric:'E agora revestido / Com poder ao mundo sai;',anchors:[{pos:2,chord:'Bb'},{pos:26,chord:'Bb'},{pos:33,chord:'Eb'},{pos:39,chord:'Bb'}]},
+        {lyric:'Podes tu dizer também: / "Sou um dos tais"?',anchors:[{pos:6,chord:'Bb'},{pos:19,chord:'F'},{pos:37,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Ó não sejas descuidado / P\'ra buscar o dom de Deus,',anchors:[{pos:5,chord:'Bb'},{pos:33,chord:'Bb'},{pos:40,chord:'Eb'},{pos:47,chord:'Bb'}]},
+        {lyric:'Dom que te fará ditoso, / Dar-te-á visões do céu.',anchors:[{pos:7,chord:'Bb'},{pos:33,chord:'F'}]},
+        {lyric:'E Jesus maravilhoso / Proclamando aos outros vais,',anchors:[{pos:4,chord:'Bb'},{pos:28,chord:'Bb'},{pos:38,chord:'Eb'},{pos:45,chord:'Bb'}]},
+        {lyric:'Poderás então dizer: / "Sou um dos tais".',anchors:[{pos:4,chord:'Bb'},{pos:17,chord:'F'},{pos:36,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   350 — A HISTÓRIA DA CRUZ
+========================= */
+
+{
+  id:'350-harpa2',
+  number:'350',
+  title:'A HISTÓRIA DA CRUZ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Tens tu lido a história da dura cruz,',anchors:[{pos:7,chord:'Ab'},{pos:27,chord:'Db'},{pos:33,chord:'Ab'}]},
+        {lyric:'Na qual Jesus morreu,',anchors:[{pos:4,chord:'Ab'},{pos:11,chord:'Eb'},{pos:18,chord:'Ab'}]},
+        {lyric:'Desfazendo as trevas raiou a luz,',anchors:[{pos:5,chord:'Db'},{pos:24,chord:'Ab'},{pos:29,chord:'Eb'}]},
+        {lyric:'Mandando o sangue Seu?',anchors:[{pos:3,chord:'Db'},{pos:11,chord:'Eb'},{pos:19,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Jesus padeceu na cruz por ti;',anchors:[{pos:2,chord:'Eb'},{pos:18,chord:'Ab'}]},
+        {lyric:'Jesus padeceu na cruz!',anchors:[{pos:2,chord:'Ab'},{pos:18,chord:'Eb'}]},
+        {lyric:'Oh! Grande amor do Salvador',anchors:[{pos:5,chord:'Ab'},{pos:19,chord:'Db'}]},
+        {lyric:'Morrendo na cruz por mim!',anchors:[{pos:3,chord:'Eb'},{pos:21,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Tens tu lido que Cristo não se queixou,',anchors:[{pos:8,chord:'Ab'},{pos:27,chord:'Db'},{pos:35,chord:'Ab'}]},
+        {lyric:'No lenho, em grande dor,',anchors:[{pos:2,chord:'Ab'},{pos:14,chord:'Eb'},{pos:21,chord:'Ab'}]},
+        {lyric:'Mas ao Pai o perdão \'inda suplicou',anchors:[{pos:7,chord:'Db'},{pos:26,chord:'Ab'},{pos:32,chord:'Eb'}]},
+        {lyric:'P\'ra o povo pecador?',anchors:[{pos:7,chord:'Db'},{pos:12,chord:'Eb'},{pos:17,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Tens tu lido que Cristo salvou, por fim,',anchors:[{pos:8,chord:'Ab'},{pos:27,chord:'Db'},{pos:36,chord:'Ab'}]},
+        {lyric:'Na cruz, um malfeitor?',anchors:[{pos:3,chord:'Ab'},{pos:12,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Que sofrendo na cruz Lhe rogou: “De mim,',anchors:[{pos:7,chord:'Db'},{pos:28,chord:'Ab'},{pos:36,chord:'Eb'}]},
+        {lyric:'ó lembra-Te, Senhor”?',anchors:[{pos:2,chord:'Db'},{pos:9,chord:'Eb'},{pos:16,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Tens tu lido que Cristo exclamou na cruz:',anchors:[{pos:8,chord:'Ab'},{pos:29,chord:'Db'},{pos:37,chord:'Ab'}]},
+        {lyric:'“Eis consumado está”,',anchors:[{pos:5,chord:'Ab'},{pos:11,chord:'Eb'},{pos:17,chord:'Ab'}]},
+        {lyric:'Foi por mim, foi por ti, que morreu Jesus,',anchors:[{pos:8,chord:'Db'},{pos:32,chord:'Ab'},{pos:38,chord:'Eb'}]},
+        {lyric:'Aceita Cristo já.',anchors:[{pos:1,chord:'Db'},{pos:7,chord:'Eb'},{pos:13,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   355 — FALA DO AMOR DE CRISTO
+========================= */
+
+{
+  id:'355-harpa2',
+  number:'355',
+  title:'FALA DO AMOR DE CRISTO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Fala do amor de Cristo / Ao triste pecador,',anchors:[{pos:1,chord:'G'},{pos:25,chord:'G'},{pos:40,chord:'D'}]},
+        {lyric:'Amor por todos visto / Na cruz do Redentor;',anchors:[{pos:0,chord:'D'},{pos:24,chord:'D'},{pos:40,chord:'G'}]},
+        {lyric:'Com alegria canta / A paz que vem do céu;',anchors:[{pos:1,chord:'G'},{pos:20,chord:'G'},{pos:38,chord:'C'}]},
+        {lyric:'A tua voz levanta / Em glória a Deus.',anchors:[{pos:0,chord:'C'},{pos:12,chord:'G'},{pos:14,chord:'Em'},{pos:24,chord:'D'},{pos:33,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Cristo na cruz ganhou-nos',anchors:[{pos:1,chord:'G'}]},
+        {lyric:'Eterna salvação.',anchors:[{pos:0,chord:'G'},{pos:13,chord:'D'}]},
+        {lyric:'Com sangue Seu lavou-nos',anchors:[{pos:1,chord:'D'}]},
+        {lyric:'O Rei da redenção!',anchors:[{pos:0,chord:'D'},{pos:15,chord:'G'}]},
+        {lyric:'No templo, o véu rasgado;',anchors:[{pos:4,chord:'G'}]},
+        {lyric:'Caminho abriu Jesus',anchors:[{pos:1,chord:'G'},{pos:17,chord:'C'}]},
+        {lyric:'Na cruz, inaugurado',anchors:[{pos:0,chord:'C'},{pos:15,chord:'D'}]},
+        {lyric:'P’ro céu de luz!',anchors:[{pos:6,chord:'D'},{pos:13,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Para os aflitos, canta, / As bênçãos que em Deus há;',anchors:[{pos:1,chord:'G'},{pos:26,chord:'G'},{pos:49,chord:'D'}]},
+        {lyric:'Da cruz pendão levanta / Pois ânimo nos dá.',anchors:[{pos:1,chord:'D'},{pos:26,chord:'D'},{pos:41,chord:'G'}]},
+        {lyric:'Canta para os perdidos / A graça de Jesus;',anchors:[{pos:1,chord:'G'},{pos:25,chord:'G'},{pos:39,chord:'C'}]},
+        {lyric:'Seu sangue já vertido, / Que flui da cruz!',anchors:[{pos:1,chord:'C'},{pos:17,chord:'G'},{pos:19,chord:'Em'},{pos:31,chord:'D'},{pos:39,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Canta com esperança, / Na escuridão também,',anchors:[{pos:1,chord:'G'},{pos:23,chord:'G'},{pos:40,chord:'D'}]},
+        {lyric:'Canta com confiança, / Há vida no além;',anchors:[{pos:1,chord:'D'},{pos:24,chord:'D'},{pos:36,chord:'G'}]},
+        {lyric:'Canta no alvor do dia, / E quando a noite vem;',anchors:[{pos:1,chord:'G'},{pos:25,chord:'G'},{pos:43,chord:'C'}]},
+        {lyric:'Em Cristo, harmonia / Com Deus se obtém!',anchors:[{pos:0,chord:'C'},{pos:16,chord:'G'},{pos:17,chord:'Em'},{pos:27,chord:'D'},{pos:37,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   370 — GRATO A TI
+========================= */
+
+{
+  id:'370-harpa2',
+  number:'370',
+  title:'GRATO A TI',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Ó meu Senhor, dá-me mais gratidão,',anchors:[{pos:0,chord:'F'},{pos:21,chord:'Bb'},{pos:31,chord:'F'}]},
+        {lyric:'Por tudo que Tu fizeste por mim!',anchors:[{pos:1,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Por Tua graça no meu coração,',anchors:[{pos:0,chord:'F'},{pos:17,chord:'Bb'},{pos:26,chord:'F'}]},
+        {lyric:'Que me encheu de ventura sem fim!',anchors:[{pos:1,chord:'G'},{pos:30,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Mais grato a Ti, mais grato a Ti.',anchors:[{pos:1,chord:'F'}]},
+        {lyric:'Mais consagrado, ó faz-me, Senhor!',anchors:[{pos:1,chord:'Bb'},{pos:11,chord:'F'},{pos:20,chord:'G'},{pos:30,chord:'C'}]},
+        {lyric:'Mais humilhado e cheio de amor,',anchors:[{pos:1,chord:'F'},{pos:18,chord:'Bb'},{pos:28,chord:'F'}]},
+        {lyric:'Faz-me mais grato a ti, mais grato a Ti!',anchors:[{pos:0,chord:'Bb'},{pos:13,chord:'F'},{pos:25,chord:'C'},{pos:37,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'De graça deste ao meu coração,',anchors:[{pos:1,chord:'F'},{pos:19,chord:'Bb'},{pos:27,chord:'F'}]},
+        {lyric:'A santidade, a paz e a fé;',anchors:[{pos:0,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'Gozo celeste e consolação,',anchors:[{pos:15,chord:'Bb'},{pos:1,chord:'F'},{pos:23,chord:'F'}]},
+        {lyric:'E liberdade de estar aos Teus pés.',anchors:[{pos:0,chord:'G'},{pos:31,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Ó meu Senhor, Tu fizeste por mim,',anchors:[{pos:0,chord:'F'},{pos:19,chord:'Bb'},{pos:30,chord:'F'}]},
+        {lyric:'O que ninguém poderia fazer;',anchors:[{pos:0,chord:'C'},{pos:25,chord:'F'}]},
+        {lyric:'Na cruz pregado verteste, assim,',anchors:[{pos:0,chord:'F'},{pos:19,chord:'Bb'},{pos:29,chord:'F'}]},
+        {lyric:'Sangue, no qual sempre posso vencer!',anchors:[{pos:1,chord:'G'},{pos:33,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   371 — BREVE VEM O DIA
+========================= */
+
+{
+  id:'371-harpa2',
+  number:'371',
+  title:'BREVE VEM O DIA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Breve vem o grande dia / Em que lutas findarão;',anchors:[{pos:6,chord:'Ab'},{pos:31,chord:'Db'},{pos:43,chord:'Ab'}]},
+        {lyric:'Todos males, agonias, / Deste mundo cessarão.',anchors:[{pos:6,chord:'Ab'},{pos:31,chord:'Eb'},{pos:41,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Cessará no céu o pranto,',anchors:[{pos:5,chord:'Db'},{pos:18,chord:'Ab'}]},
+        {lyric:'Pois não haverá mais dor,',anchors:[{pos:9,chord:'Ab'},{pos:21,chord:'Eb'}]},
+        {lyric:'E ouvir-se-á o canto,',anchors:[{pos:4,chord:'Ab'},{pos:16,chord:'Db'}]},
+        {lyric:'Dos remidos do Senhor!',anchors:[{pos:6,chord:'Eb'},{pos:18,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Oh! que gozo, estar com Cristo, / Escutando a Sua voz!',anchors:[{pos:8,chord:'Ab'},{pos:38,chord:'Db'},{pos:49,chord:'Ab'}]},
+        {lyric:'Eu almejo hoje isto, / E segui-Lo sempre após!',anchors:[{pos:5,chord:'Ab'},{pos:27,chord:'Eb'},{pos:42,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Se Jesus Cristo é meu guia, / O caminho hei de trilhar;',anchors:[{pos:5,chord:'Ab'},{pos:34,chord:'Db'},{pos:51,chord:'Ab'}]},
+        {lyric:'Quem assim em Deus confia, / Lá no céu há de chegar.',anchors:[{pos:7,chord:'Ab'},{pos:35,chord:'Eb'},{pos:48,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   372 — VENCERÁ
+========================= */
+
+{
+  id:'372-harpa2',
+  number:'372',
+  title:'VENCERÁ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:9,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quem possui a Cristo, nEle firme está,',anchors:[{pos:1,chord:'A'}]},
+        {lyric:'Achará poder para o mal combater;',anchors:[{pos:0,chord:'E'},{pos:25,chord:'B'},{pos:30,chord:'E'}]},
+        {lyric:'Porque Suas promessas Ele cumprirá,',anchors:[{pos:1,chord:'A'},{pos:22,chord:'Db'},{pos:32,chord:'Gb'}]},
+        {lyric:'Quem está em Cristo, sempre há de vencer.',anchors:[{pos:1,chord:'B'},{pos:14,chord:'E'},{pos:38,chord:'A'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Vencerá, vencerá, por Seu sangue vencerá;',anchors:[{pos:1,chord:'A'},{pos:33,chord:'Bm'}]},
+        {lyric:'Vencerá, vencerá, sempre vencerá;',anchors:[{pos:1,chord:'E'},{pos:30,chord:'A'}]},
+        {lyric:'Pois Jesus que impera, novas forças dá;',anchors:[{pos:1,chord:'A'},{pos:36,chord:'D'}]},
+        {lyric:'E quem nEle espera sempre vencerá.',anchors:[{pos:0,chord:'E'},{pos:31,chord:'A'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Em qualquer batalha, não desmaiará;',anchors:[{pos:1,chord:'A'}]},
+        {lyric:'Do poder das trevas há de triunfar;',anchors:[{pos:1,chord:'E'},{pos:14,chord:'B'},{pos:32,chord:'E'}]},
+        {lyric:'Deus lhe dará forças, nunca falhará;',anchors:[{pos:1,chord:'A'},{pos:22,chord:'Db'},{pos:33,chord:'Gb'}]},
+        {lyric:'Porque Jeová combate em seu lugar.',anchors:[{pos:1,chord:'B'},{pos:10,chord:'E'},{pos:31,chord:'A'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Entre os inimigos, mui audaz será,',anchors:[{pos:1,chord:'A'}]},
+        {lyric:'Quem unido a Cristo nunca vacilar.',anchors:[{pos:2,chord:'E'},{pos:26,chord:'B'},{pos:31,chord:'E'}]},
+        {lyric:'Em Jesus firmado, luz espargirá;',anchors:[{pos:1,chord:'A'},{pos:18,chord:'Db'},{pos:28,chord:'Gb'}]},
+        {lyric:'A luz do Evangelho para os libertar.',anchors:[{pos:0,chord:'B'},{pos:14,chord:'E'},{pos:33,chord:'A'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   380 — ABRAÃO E SEU SACRIFÍCIO
+========================= */
+
+{
+  id:'380-harpa2',
+  number:'380',
+  title:'ABRAÃO E SEU SACRIFÍCIO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Debaixo dumas mui formosas tamareiras,',anchors:[{pos:9,chord:'G'},{pos:22,chord:'C'},{pos:32,chord:'G'}]},
+        {lyric:'Estando já Berseba na escuridão,',anchors:[{pos:8,chord:'D'},{pos:29,chord:'G'}]},
+        {lyric:'As aves escutando, entre as roseiras,',anchors:[{pos:8,chord:'G'},{pos:20,chord:'C'},{pos:30,chord:'Em'},{pos:34,chord:'C'}]},
+        {lyric:'Se vê andar o patriarca Abraão.',anchors:[{pos:9,chord:'D'},{pos:28,chord:'G'}]},
+        {lyric:'Seu coração perante Deus está aflito,',anchors:[{pos:9,chord:'C'},{pos:32,chord:'G'}]},
+        {lyric:'Pois quer que O sirvamos sem murmuração;',anchors:[{pos:14,chord:'A'},{pos:37,chord:'D'}]},
+        {lyric:'E por amor pergunta ao Senhor bendito:',anchors:[{pos:8,chord:'G'},{pos:20,chord:'C'},{pos:33,chord:'G'}]},
+        {lyric:'“O meu amado filho queres Tu, então?”',anchors:[{pos:8,chord:'D'},{pos:33,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'A voz de Jeová potente é ouvida:',anchors:[{pos:10,chord:'G'},{pos:18,chord:'C'},{pos:27,chord:'G'}]},
+        {lyric:'“O teu Isaque oferece para Mim,',anchors:[{pos:9,chord:'D'},{pos:28,chord:'G'}]},
+        {lyric:'Embora fiques com t’alma dolorida,',anchors:[{pos:7,chord:'G'},{pos:20,chord:'C'},{pos:28,chord:'Em'},{pos:32,chord:'C'}]},
+        {lyric:'Pois te abençoo se fizeres tu assim”.',anchors:[{pos:13,chord:'D'},{pos:33,chord:'G'}]},
+        {lyric:'De abatido Abraão se torna forte',anchors:[{pos:6,chord:'C'},{pos:28,chord:'G'}]},
+        {lyric:'E canta hinos, pois com fé medita já:',anchors:[{pos:8,chord:'A'},{pos:33,chord:'D'}]},
+        {lyric:'“Deus pode o meu filho libertar da morte!”',anchors:[{pos:11,chord:'G'},{pos:23,chord:'C'},{pos:36,chord:'G'}]},
+        {lyric:'E não temendo, segue para Moriá.',anchors:[{pos:9,chord:'D'},{pos:30,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Ao pé do monte do supremo sacrifício,',anchors:[{pos:10,chord:'G'},{pos:21,chord:'C'},{pos:31,chord:'G'}]},
+        {lyric:'Profunda dúvida entrou em Abraão:',anchors:[{pos:10,chord:'D'},{pos:30,chord:'G'}]},
+        {lyric:'“Irei perder da minha vida o benefício?”',anchors:[{pos:10,chord:'G'},{pos:22,chord:'C'},{pos:33,chord:'Em'},{pos:37,chord:'C'}]},
+        {lyric:'E triste começou subir com lentidão,',anchors:[{pos:10,chord:'D'},{pos:33,chord:'G'}]},
+        {lyric:'Pois ia dar, do coração a esperança',anchors:[{pos:9,chord:'C'},{pos:31,chord:'G'}]},
+        {lyric:'No seu outono, sacrifício duma flor,',anchors:[{pos:10,chord:'A'},{pos:32,chord:'D'}]},
+        {lyric:'Assim levou o seu cordeiro à matança,',anchors:[{pos:9,chord:'G'},{pos:22,chord:'C'},{pos:32,chord:'G'}]},
+        {lyric:'Em obediência ao mandato do Senhor.',anchors:[{pos:8,chord:'D'},{pos:31,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Isaque com a lenha, presto vai na frente,',anchors:[{pos:8,chord:'G'},{pos:21,chord:'C'},{pos:35,chord:'G'}]},
+        {lyric:'Oh! Quanto é formoso para Abraão!',anchors:[{pos:10,chord:'D'},{pos:30,chord:'G'}]},
+        {lyric:'Mas eis que volta p’ra seu pai suavemente',anchors:[{pos:13,chord:'G'},{pos:27,chord:'C'},{pos:37,chord:'Em'},{pos:40,chord:'C'}]},
+        {lyric:'E lhe dirige esta interrogação:',anchors:[{pos:8,chord:'D'},{pos:28,chord:'G'}]},
+        {lyric:'“O fogo e a lenha estou vendo que trouxemos,',anchors:[{pos:13,chord:'C'},{pos:39,chord:'G'}]},
+        {lyric:'Mas o cordeiro d’holocausto onde está?”',anchors:[{pos:10,chord:'A'},{pos:36,chord:'D'}]},
+        {lyric:'E a resposta de Abraão na Bíblia temos:',anchors:[{pos:8,chord:'G'},{pos:20,chord:'C'},{pos:34,chord:'G'}]},
+        {lyric:'“Meu filho, Deus p’ra Si, cordeiro proverá”.',anchors:[{pos:13,chord:'D'},{pos:40,chord:'G'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Chegando Abraão aonde Deus mandara,',anchors:[{pos:8,chord:'G'},{pos:17,chord:'C'},{pos:31,chord:'G'}]},
+        {lyric:'Fez um altar e nele a lenha arrumou:',anchors:[{pos:10,chord:'D'},{pos:33,chord:'G'}]},
+        {lyric:'E a seu filho, que já dantes amarrara,',anchors:[{pos:8,chord:'G'},{pos:23,chord:'C'},{pos:32,chord:'Em'},{pos:35,chord:'C'}]},
+        {lyric:'Tomando nos seus braços sobre o altar deitou,',anchors:[{pos:9,chord:'D'},{pos:41,chord:'G'}]},
+        {lyric:'Mas quando Abraão foi para imolá-lo,',anchors:[{pos:10,chord:'C'},{pos:31,chord:'G'}]},
+        {lyric:'O Anjo do Senhor bradou-lhe desde os céus:',anchors:[{pos:8,chord:'A'},{pos:38,chord:'D'}]},
+        {lyric:'“A tua mão, ó não estendas p’ra matá-lo;',anchors:[{pos:8,chord:'G'},{pos:21,chord:'C'},{pos:35,chord:'G'}]},
+        {lyric:'Porquanto eu agora sei que temes Deus”.',anchors:[{pos:10,chord:'D'},{pos:34,chord:'G'}]}
+      ]
+    },
+    {
+      label:'6ª estrofe',
+      lines:[
+        {lyric:'Erguendo Abraão seus olhos de repente,',anchors:[{pos:8,chord:'G'},{pos:21,chord:'C'},{pos:33,chord:'G'}]},
+        {lyric:'Vê um cordeiro, que no mato preso está,',anchors:[{pos:10,chord:'D'},{pos:37,chord:'G'}]},
+        {lyric:'E o tomando, oferece-o alegremente;',anchors:[{pos:7,chord:'G'},{pos:16,chord:'C'},{pos:29,chord:'Em'},{pos:33,chord:'C'}]},
+        {lyric:'Assim “No monte do Senhor se proverá”.',anchors:[{pos:11,chord:'D'},{pos:35,chord:'G'}]},
+        {lyric:'A voz do Anjo é ouvida novamente:',anchors:[{pos:10,chord:'C'},{pos:28,chord:'G'}]},
+        {lyric:'“Diz o Senhor: Porque fizeste esta ação,',anchors:[{pos:10,chord:'A'},{pos:37,chord:'D'}]},
+        {lyric:'Deveras, Eu abençoarei a tua semente,',anchors:[{pos:9,chord:'G'},{pos:20,chord:'C'},{pos:32,chord:'G'}]},
+        {lyric:'E nela, as nações benditas se farão”.',anchors:[{pos:8,chord:'D'},{pos:33,chord:'G'}]}
+      ]
+    },
+    {
+      label:'7ª estrofe',
+      lines:[
+        {lyric:'O nosso Isaque oferecemos com firmeza,',anchors:[{pos:10,chord:'G'},{pos:20,chord:'C'},{pos:34,chord:'G'}]},
+        {lyric:'No Moriá onde finda o ideal,',anchors:[{pos:7,chord:'D'},{pos:25,chord:'G'}]},
+        {lyric:'Pois foi ali que alcançaram fortaleza,',anchors:[{pos:10,chord:'G'},{pos:23,chord:'C'},{pos:33,chord:'Em'},{pos:36,chord:'C'}]},
+        {lyric:'Os vencedores, sob canto angelical;',anchors:[{pos:9,chord:'D'},{pos:31,chord:'G'}]},
+        {lyric:'Ali, o nosso Deus jurou fidelidade,',anchors:[{pos:8,chord:'C'},{pos:31,chord:'G'}]},
+        {lyric:'Também os santos se encheram de valor,',anchors:[{pos:11,chord:'A'},{pos:34,chord:'D'}]},
+        {lyric:'E só teremos a perfeita santidade,',anchors:[{pos:7,chord:'G'},{pos:19,chord:'C'},{pos:30,chord:'G'}]},
+        {lyric:'Depois que formos para o monte do Senhor.',anchors:[{pos:12,chord:'D'},{pos:37,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   388 — CANTA, Ó CRENTE
+========================= */
+
+{
+  id:'388-harpa2',
+  number:'388',
+  title:'CANTA, Ó CRENTE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Canta com vida, ó crente! / Doce será cantar!',anchors:[{pos:1,chord:'F'},{pos:19,chord:'Bb'},{pos:22,chord:'F'},{pos:29,chord:'C'},{pos:42,chord:'F'}]},
+        {lyric:'Anda só para a frente, / Deixa o teu pesar;',anchors:[{pos:0,chord:'F'},{pos:15,chord:'Bb'},{pos:19,chord:'F'},{pos:26,chord:'C'},{pos:40,chord:'F'}]},
+        {lyric:'Canta nas noites tristes, / Canta no sol, na luz;',anchors:[{pos:1,chord:'C'},{pos:29,chord:'F'},{pos:42,chord:'G'},{pos:46,chord:'C'}]},
+        {lyric:'O mal assim resistes: / Canta p’ra Jesus!',anchors:[{pos:0,chord:'F'},{pos:14,chord:'Bb'},{pos:18,chord:'F'},{pos:25,chord:'C'},{pos:38,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Canta com vida, ó crente, / Alegra o coração!',anchors:[{pos:1,chord:'F'},{pos:19,chord:'Bb'},{pos:22,chord:'F'},{pos:29,chord:'C'},{pos:42,chord:'F'}]},
+        {lyric:'Louva ao Deus clemente, / Com feliz canção!',anchors:[{pos:1,chord:'F'},{pos:17,chord:'Bb'},{pos:20,chord:'F'},{pos:27,chord:'C'},{pos:39,chord:'F'}]},
+        {lyric:'Cheio está o mundo / De turbação e dor;',anchors:[{pos:1,chord:'C'},{pos:22,chord:'F'},{pos:32,chord:'G'},{pos:36,chord:'C'}]},
+        {lyric:'Canta o amor profundo / Do teu Salvador.',anchors:[{pos:1,chord:'F'},{pos:16,chord:'Bb'},{pos:19,chord:'F'},{pos:25,chord:'C'},{pos:37,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Canta com vida, ó crente! / Deus teu socorro é;',anchors:[{pos:1,chord:'F'},{pos:19,chord:'Bb'},{pos:22,chord:'F'},{pos:29,chord:'C'},{pos:44,chord:'F'}]},
+        {lyric:'Guarda-te a mão potente, / Se tiveres fé.',anchors:[{pos:1,chord:'F'},{pos:18,chord:'Bb'},{pos:22,chord:'F'},{pos:28,chord:'C'},{pos:38,chord:'F'}]},
+        {lyric:'Cristo, sim, te levanta, / Quando medroso estás,',anchors:[{pos:1,chord:'C'},{pos:29,chord:'F'},{pos:42,chord:'G'},{pos:45,chord:'C'}]},
+        {lyric:'Se confiando cantas / Seu amor veraz.',anchors:[{pos:1,chord:'F'},{pos:14,chord:'Bb'},{pos:17,chord:'F'},{pos:23,chord:'C'},{pos:34,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   394 — A MÃO DO ARADO!
+========================= */
+
+{
+  id:'394-harpa2',
+  number:'394',
+  title:'A MÃO DO ARADO!',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quem sua mão ao arado já pôs, / Constante precisa ser;',anchors:[{pos:1,chord:'Eb'},{pos:16,chord:'Fm'},{pos:36,chord:'Bb'},{pos:50,chord:'Eb'}]},
+        {lyric:'O sol declina e, logo após, / Vai escurecer.',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Fm'},{pos:36,chord:'Eb'},{pos:38,chord:'Bb'},{pos:41,chord:'Eb'}]},
+        {lyric:'Avante, em Cristo pensando, / Em oração vigiando,',anchors:[{pos:0,chord:'Eb'},{pos:21,chord:'Bb'},{pos:30,chord:'Bb'},{pos:44,chord:'Eb'}]},
+        {lyric:'Com gozo e amor trabalhando, / P’ra teu Senhor.',anchors:[{pos:1,chord:'Eb'},{pos:21,chord:'Ab'},{pos:36,chord:'Bb'},{pos:43,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Não desanimes, por ser tua cruz / Maior que a de teu irmão;',anchors:[{pos:0,chord:'Eb'},{pos:19,chord:'Fm'},{pos:36,chord:'Bb'},{pos:55,chord:'Eb'}]},
+        {lyric:'A mais pesada levou teu Jesus, / Te consola, então;',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Fm'},{pos:39,chord:'Eb'},{pos:42,chord:'Bb'},{pos:47,chord:'Eb'}]},
+        {lyric:'A tua cruz vai levando, / Como Jesus perdoando,',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Bb'},{pos:26,chord:'Bb'},{pos:42,chord:'Eb'}]},
+        {lyric:'Alegremente andando / P’ra o lindo céu.',anchors:[{pos:0,chord:'Eb'},{pos:14,chord:'Ab'},{pos:28,chord:'Bb'},{pos:36,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Sê bom soldado de Cristo Jesus, / Sofrendo as aflições,',anchors:[{pos:0,chord:'Eb'},{pos:18,chord:'Fm'},{pos:36,chord:'Bb'},{pos:51,chord:'Eb'}]},
+        {lyric:'Não sufocando a mensagem da cruz, / Nas perseguições;',anchors:[{pos:1,chord:'Eb'},{pos:18,chord:'Fm'},{pos:42,chord:'Eb'},{pos:46,chord:'Bb'},{pos:49,chord:'Eb'}]},
+        {lyric:'Vai Seu amor proclamando, / Novas de paz, sim, levando,',anchors:[{pos:1,chord:'Eb'},{pos:19,chord:'Bb'},{pos:28,chord:'Bb'},{pos:50,chord:'Eb'}]},
+        {lyric:'Aos que estão aguardando / A salvação.',anchors:[{pos:1,chord:'Eb'},{pos:19,chord:'Ab'},{pos:29,chord:'Bb'},{pos:34,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quando, enfim, tu largares a cruz, / Jesus te coroará;',anchors:[{pos:1,chord:'Eb'},{pos:21,chord:'Fm'},{pos:39,chord:'Bb'},{pos:51,chord:'Eb'}]},
+        {lyric:'Com santo gozo em glória e luz / Te consolará.',anchors:[{pos:1,chord:'Eb'},{pos:18,chord:'Fm'},{pos:38,chord:'Eb'},{pos:41,chord:'Bb'},{pos:44,chord:'Eb'}]},
+        {lyric:'Esquecerás teus lidares, / Tribulações e pesares,',anchors:[{pos:0,chord:'Eb'},{pos:18,chord:'Bb'},{pos:27,chord:'Bb'},{pos:43,chord:'Eb'}]},
+        {lyric:'Quando no céu desfrutares, / Perfeita paz.',anchors:[{pos:1,chord:'Eb'},{pos:19,chord:'Ab'},{pos:32,chord:'Bb'},{pos:38,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   396 — ALÉM DO NOSSO ENTENDIMENTO
+========================= */
+
+{
+  id:'396-harpa2',
+  number:'396',
+  title:'ALÉM DO NOSSO ENTENDIMENTO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Muito além do nosso entendimento, ',anchors:[{pos:1,chord:'G'},{pos:28,chord:'A'}]},
+        {lyric:'Alto mais que todo o pensamento,',anchors:[{pos:0,chord:'D'},{pos:27,chord:'G'}]},
+        {lyric:'Glorioso em seu sublime intento, ',anchors:[{pos:1,chord:'G'},{pos:27,chord:'A'}]},
+        {lyric:'É o amor de Deus, sem par.',anchors:[{pos:0,chord:'D'},{pos:23,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Grande amor! Amor de Deus!',anchors:[{pos:1,chord:'G'},{pos:8,chord:'Am'},{pos:15,chord:'A'},{pos:22,chord:'D'}]},
+        {lyric:'Enche a terra e enche os céus!',anchors:[{pos:0,chord:'G'},{pos:7,chord:'Am'},{pos:16,chord:'D'},{pos:26,chord:'G'}]},
+        {lyric:'Grande amor! Amor que abrange',anchors:[{pos:1,chord:'E'},{pos:15,chord:'D'}]},
+        {lyric:'A todo o mundo e atinge a mim!',anchors:[{pos:2,chord:'D'},{pos:18,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Fez um sacrifício infinito / Dum valor imenso, inaudito;',anchors:[{pos:1,chord:'G'},{pos:22,chord:'A'},{pos:30,chord:'D'},{pos:52,chord:'G'}]},
+        {lyric:'Dando-nos o Filho Seu bendito; / Calculai o amor de Deus!',anchors:[{pos:1,chord:'G'},{pos:26,chord:'A'},{pos:34,chord:'D'},{pos:53,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Grande, foi mui grande o meu pecado; / Triste, perigoso o meu estado;',anchors:[{pos:1,chord:'G'},{pos:32,chord:'A'},{pos:40,chord:'D'},{pos:65,chord:'G'}]},
+        {lyric:'Mas o amor que nunca foi sondado / Me salvou - o amor de Deus!',anchors:[{pos:1,chord:'G'},{pos:28,chord:'A'},{pos:36,chord:'D'},{pos:58,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Foi quem perdoou os pecadores, / Rogos atendeu de malfeitores,',anchors:[{pos:1,chord:'G'},{pos:25,chord:'A'},{pos:34,chord:'D'},{pos:57,chord:'G'}]},
+        {lyric:'Quem sarou os pobres sofredores,',anchors:[{pos:1,chord:'G'},{pos:26,chord:'A'}]},
+        {lyric:'Esse imenso amor de Deus!',anchors:[{pos:0,chord:'D'},{pos:21,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   400 — EM JESUS
+========================= */
+
+{
+  id:'400-harpa2',
+  number:'400',
+  title:'EM JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Em Jesus, vivendo cada dia, / Em Jesus eu tenho alegria!',anchors:[{pos:0,chord:'Eb'},{pos:23,chord:'Bb'},{pos:33,chord:'Bb'},{pos:52,chord:'Eb'}]},
+        {lyric:'Em Jesus, oh, doce harmonia! / Em Jesus, desfruto a paz de Deus!',anchors:[{pos:0,chord:'Eb'},{pos:26,chord:'Ab'},{pos:38,chord:'Bb'},{pos:59,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Em Jesus, na rocha inabalável, / Em Jesus, no homem incomparável!',anchors:[{pos:0,chord:'Eb'},{pos:26,chord:'Bb'},{pos:39,chord:'Bb'},{pos:60,chord:'Eb'}]},
+        {lyric:'Em Jesus, no Deus tão adorável! / Em Jesus, o mal não temerei!',anchors:[{pos:0,chord:'Eb'},{pos:25,chord:'Ab'},{pos:37,chord:'Bb'},{pos:57,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Em Jesus a graça é infinita, / Em Jesus, oh! bênção inaudita;',anchors:[{pos:0,chord:'Eb'},{pos:25,chord:'Bb'},{pos:36,chord:'Bb'},{pos:56,chord:'Eb'}]},
+        {lyric:'Em Jesus, minh’alma é bendita; / Em Jesus eu tenho salvação!',anchors:[{pos:0,chord:'Eb'},{pos:24,chord:'Ab'},{pos:36,chord:'Bb'},{pos:56,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Em Jesus não temo o mal e a morte, / Em Jesus estou firmado e forte!',anchors:[{pos:0,chord:'Eb'},{pos:28,chord:'Bb'},{pos:40,chord:'Bb'},{pos:63,chord:'Eb'}]},
+        {lyric:'Em Jesus meu barco ruma ao norte; / Em Jesus eu sempre hei de vencer!',anchors:[{pos:0,chord:'Eb'},{pos:28,chord:'Ab'},{pos:41,chord:'Bb'},{pos:64,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+
+/* =========================
+   401 — JESUS VOLTARÁ
+========================= */
+
+{
+  id:'401-harpa2',
+  number:'401',
+  title:'JESUS VOLTARÁ',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:9,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Tudo nos mostra que Cristo já volta; / Breve Jesus voltará!',anchors:[{pos:1,chord:'A'},{pos:21,chord:'E'},{pos:40,chord:'A'},{pos:56,chord:'E'}]},
+        {lyric:'Já deste mundo o mar se revolta; / Breve Jesus voltará.',anchors:[{pos:0,chord:'A'},{pos:18,chord:'E'},{pos:21,chord:'A'},{pos:27,chord:'D'},{pos:36,chord:'D'},{pos:44,chord:'E'},{pos:52,chord:'A'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Breve virá, breve virá,',anchors:[{pos:1,chord:'A'},{pos:13,chord:'D'},{pos:20,chord:'E'}]},
+        {lyric:'Breve Jesus voltará.',anchors:[{pos:1,chord:'A'},{pos:4,chord:'D'},{pos:9,chord:'E'},{pos:17,chord:'A'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Cristão, acorda, Sua vinda é certa: / Breve Jesus voltará!',anchors:[{pos:1,chord:'A'},{pos:22,chord:'E'},{pos:39,chord:'A'},{pos:55,chord:'E'}]},
+        {lyric:'P’ra recebê-Lo estás bem alerta? / Breve Jesus voltará.',anchors:[{pos:1,chord:'A'},{pos:18,chord:'E'},{pos:22,chord:'A'},{pos:27,chord:'D'},{pos:36,chord:'D'},{pos:44,chord:'E'},{pos:52,chord:'A'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Crente proclama para os pecadores: / Breve Jesus voltará!',anchors:[{pos:1,chord:'A'},{pos:21,chord:'E'},{pos:38,chord:'A'},{pos:54,chord:'E'}]},
+        {lyric:'Não haverá mais tristezas nem dores: / Breve Jesus voltará.',anchors:[{pos:1,chord:'A'},{pos:21,chord:'E'},{pos:23,chord:'A'},{pos:31,chord:'D'},{pos:40,chord:'D'},{pos:48,chord:'E'},{pos:56,chord:'A'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Consola o coração que lhe clama, / Breve Jesus voltará!',anchors:[{pos:1,chord:'A'},{pos:15,chord:'E'},{pos:36,chord:'A'},{pos:52,chord:'E'}]},
+        {lyric:'P’ra Suas bodas o bom Rei nos chama: / Breve Jesus voltará.',anchors:[{pos:1,chord:'A'},{pos:19,chord:'E'},{pos:23,chord:'A'},{pos:31,chord:'D'},{pos:40,chord:'D'},{pos:48,chord:'A'},{pos:56,chord:'A'},{pos:58,chord:'A'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   409 — TRABALHADORES DO EVANGELHO
+========================= */
+
+{
+  id:'409-harpa2',
+  number:'409',
+  title:'TRABALHADORES DO EVANGELHO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Trabalhadores do Evangelho, / Em breve ceifareis;',anchors:[{pos:3,chord:'Ab'},{pos:44,chord:'Eb'}]},
+        {lyric:'Quer fracos vós sejais, ou velhos, / Do céu vigor tereis.',anchors:[{pos:6,chord:'Eb'},{pos:40,chord:'Bb'},{pos:52,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Os que esperam no Senhor',anchors:[{pos:3,chord:'Ab'}]},
+        {lyric:'Novas forças obterão;',anchors:[{pos:6,chord:'Ab'},{pos:18,chord:'Eb'}]},
+        {lyric:'Como águias voarão,',anchors:[{pos:4,chord:'Eb'}]},
+        {lyric:'Subirão para as alturas;',anchors:[{pos:5,chord:'Bb'},{pos:21,chord:'Eb'}]},
+        {lyric:'Correrão sem se cansar,',anchors:[{pos:5,chord:'Ab'}]},
+        {lyric:'Sem fatigar hão de andar;',anchors:[{pos:5,chord:'Ab'},{pos:21,chord:'Db'}]},
+        {lyric:'Correrão sem se cansar,',anchors:[{pos:5,chord:'Eb'}]},
+        {lyric:'Sem fatigar hão de andar;',anchors:[{pos:8,chord:'Eb'},{pos:16,chord:'Bb'},{pos:22,chord:'Eb'}]},
+        {lyric:'Correrão sem se cansar,',anchors:[{pos:5,chord:'Ab'},{pos:19,chord:'Db'}]},
+        {lyric:'Até no céu chegar!',anchors:[{pos:1,chord:'Eb'},{pos:14,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'No bom trabalho, quantas vezes, / Estamos a falhar,',anchors:[{pos:3,chord:'Ab'},{pos:47,chord:'Eb'}]},
+        {lyric:'Sempre devemos nos revezes / Em Cristo confiar.',anchors:[{pos:3,chord:'Eb'},{pos:33,chord:'Bb'},{pos:43,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Jesus está ao nosso lado, / Sua força nos dará;',anchors:[{pos:2,chord:'Ab'},{pos:44,chord:'Eb'}]},
+        {lyric:'O nosso Salvador amado, / Sim, tudo suprirá.',anchors:[{pos:2,chord:'Eb'},{pos:31,chord:'Bb'},{pos:41,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Em Cristo sempre confiando / Socorro vamos ter;',anchors:[{pos:3,chord:'Ab'},{pos:43,chord:'Eb'}]},
+        {lyric:'O Salvador do céu baixando / Virá nos socorrer!',anchors:[{pos:2,chord:'Eb'},{pos:31,chord:'Bb'},{pos:43,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   415 — JESUS TE QUER CURAR
+========================= */
+
+{
+  id:'415-harpa2',
+  number:'415',
+  title:'JESUS TE QUER CURAR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'A terna voz do Salvador / Te fala comovida;',anchors:[{pos:2,chord:'Eb'},{pos:28,chord:'Eb'},{pos:37,chord:'Bb'},{pos:40,chord:'Eb'}]},
+        {lyric:'“Ó vem ao médico de amor, / Que dá aos mortos vida”!',anchors:[{pos:4,chord:'Eb'},{pos:32,chord:'Eb'},{pos:45,chord:'Bb'},{pos:48,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Cristo Jesus te quer curar,',anchors:[{pos:1,chord:'Eb'},{pos:17,chord:'Ab'},{pos:23,chord:'Eb'}]},
+        {lyric:'E tem poder p’ra te curar,',anchors:[{pos:0,chord:'Eb'},{pos:16,chord:'Ab'},{pos:22,chord:'Eb'}]},
+        {lyric:'Dos males todos te livrar,',anchors:[{pos:1,chord:'Eb'}]},
+        {lyric:'Se nEle confiares!',anchors:[{pos:4,chord:'Eb'},{pos:11,chord:'Bb'},{pos:15,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Crê tu, a quem já Satanás / Há anos tem ligado;',anchors:[{pos:4,chord:'Eb'},{pos:30,chord:'Eb'},{pos:42,chord:'Bb'},{pos:44,chord:'Eb'}]},
+        {lyric:'A fé te salva, vai-te em paz, / De todo o mal curado!',anchors:[{pos:1,chord:'Eb'},{pos:34,chord:'Eb'},{pos:48,chord:'Bb'},{pos:50,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Os surdos ouvem, cegos vêem, / Pois Cristo é poderoso!',anchors:[{pos:3,chord:'Eb'},{pos:37,chord:'Eb'},{pos:49,chord:'Bb'},{pos:51,chord:'Eb'}]},
+        {lyric:'Os coxos saram e andam bem, / Por Seu poder glorioso!',anchors:[{pos:3,chord:'Eb'},{pos:35,chord:'Eb'},{pos:48,chord:'Bb'},{pos:51,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Sinais p’ra sempre seguirão / Aos verdadeiros crentes!',anchors:[{pos:2,chord:'Eb'},{pos:34,chord:'Eb'},{pos:47,chord:'Bb'},{pos:50,chord:'Eb'}]},
+        {lyric:'Demônios, sim, expulsarão, / E curarão as gentes.',anchors:[{pos:2,chord:'Eb'},{pos:31,chord:'Eb'},{pos:43,chord:'Bb'},{pos:45,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   419 — VINDE, PECADORES
+========================= */
+
+{
+  id:'419-harpa2',
+  number:'419',
+  title:'VINDE, PECADORES',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Vinde todos pecadores / A Jesus, o Salvador;',anchors:[{pos:6,chord:'Ab'},{pos:28,chord:'Eb'},{pos:41,chord:'Ab'}]},
+        {lyric:'Vinde logo, sem temores, / Encontrar o Redentor.',anchors:[{pos:6,chord:'Ab'},{pos:33,chord:'Eb'},{pos:44,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Sim eu sei; Oh! Eu sei,',anchors:[{pos:7,chord:'Eb'},{pos:19,chord:'Ab'}]},
+        {lyric:'Cristo salva o perdido pecador!',anchors:[{pos:7,chord:'Eb'},{pos:28,chord:'Ab'}]},
+        {lyric:'Sim, eu sei; oh! Eu sei,',anchors:[{pos:8,chord:'Eb'},{pos:20,chord:'Ab'}]},
+        {lyric:'Cristo salva o perdido pecador!',anchors:[{pos:7,chord:'Eb'},{pos:28,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Dá aos fracos, fortaleza; / Das montanhas planos faz,',anchors:[{pos:7,chord:'Ab'},{pos:35,chord:'Eb'},{pos:49,chord:'Ab'}]},
+        {lyric:'Ao deserto dá beleza, / E aos crentes, luz e paz.',anchors:[{pos:5,chord:'Ab'},{pos:31,chord:'Eb'},{pos:45,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Nas fraquezas, ei-Lo perto, / Dominando a força má;',anchors:[{pos:7,chord:'Ab'},{pos:34,chord:'Eb'},{pos:48,chord:'Ab'}]},
+        {lyric:'No caminho, guia certo, / E Sua graça sempre dá.',anchors:[{pos:5,chord:'Ab'},{pos:32,chord:'Eb'},{pos:45,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Tenho gozo mui superno / Pelo sangue que verteu,',anchors:[{pos:6,chord:'Ab'},{pos:30,chord:'Eb'},{pos:44,chord:'Ab'}]},
+        {lyric:'Nem o mundo, nem o inferno, / Tiram a vida que me deu.',anchors:[{pos:6,chord:'Ab'},{pos:37,chord:'Eb'},{pos:51,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Quando Cristo vier na glória / A buscar o povo Seu,',anchors:[{pos:8,chord:'Ab'},{pos:36,chord:'Eb'},{pos:48,chord:'Ab'}]},
+        {lyric:'Cantaremos a história, / Do amor de Deus, no céu.',anchors:[{pos:5,chord:'Ab'},{pos:30,chord:'Eb'},{pos:45,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   422 — NO CÉU NÃO ENTRA PECADO
+========================= */
+
+{
+  id:'422-harpa2',
+  number:'422',
+  title:'NO CÉU NÃO ENTRA PECADO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'No céu não entra pecado / Fadiga, tristeza, nem dor;',anchors:[{pos:3,chord:'Eb'},{pos:11,chord:'Bb'},{pos:19,chord:'Eb'},{pos:28,chord:'Eb'},{pos:38,chord:'Bb'},{pos:49,chord:'Eb'}]},
+        {lyric:'Não há coração quebrantado, / Pois todos são cheios de amor;',anchors:[{pos:4,chord:'Eb'},{pos:12,chord:'Bb'},{pos:19,chord:'Eb'},{pos:35,chord:'Eb'},{pos:46,chord:'Bb'},{pos:57,chord:'Eb'}]},
+        {lyric:'As nuvens da vida terrestre / Não podem a glória ofuscar',anchors:[{pos:3,chord:'Eb'},{pos:13,chord:'Ab'},{pos:21,chord:'Eb'},{pos:34,chord:'Eb'},{pos:42,chord:'Bb'},{pos:53,chord:'Eb'}]},
+        {lyric:'Do reino de gozo celeste, / Que Deus quis p’ra mim preparar!',anchors:[{pos:3,chord:'Ab'},{pos:19,chord:'Eb'},{pos:33,chord:'Eb'},{pos:48,chord:'Bb'},{pos:57,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Irei eu p’ra linda cidade,',anchors:[{pos:1,chord:'Eb'}]},
+        {lyric:'Jesus me dará um lugar,',anchors:[{pos:2,chord:'Eb'},{pos:19,chord:'Bb'}]},
+        {lyric:'Co’os crentes de todas idades,',anchors:[{pos:7,chord:'Bb'}]},
+        {lyric:'A Deus hei de sempre louvar.',anchors:[{pos:3,chord:'Bb'},{pos:24,chord:'Eb'}]},
+        {lyric:'Do céu tenho muitas saudades,',anchors:[{pos:3,chord:'Eb'}]},
+        {lyric:'Das glórias que lá hei de ver;',anchors:[{pos:4,chord:'Eb'},{pos:26,chord:'Ab'}]},
+        {lyric:'Oh! Que gozo vou ter,',anchors:[{pos:8,chord:'Ab'},{pos:17,chord:'Eb'}]},
+        {lyric:'Quando eu vir meu Senhor,',anchors:[{pos:10,chord:'Eb'},{pos:21,chord:'Ab'}]},
+        {lyric:'Rodeado de grande esplendor!',anchors:[{pos:2,chord:'Eb'},{pos:12,chord:'Bb'},{pos:25,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Pagar não é necessário / A casa, que lá hei de ter;',anchors:[{pos:2,chord:'Eb'},{pos:9,chord:'Bb'},{pos:17,chord:'Eb'},{pos:27,chord:'Eb'},{pos:36,chord:'Bb'},{pos:47,chord:'Eb'}]},
+        {lyric:'E meu eternal vestuário, / No céu, nunca vai se romper.',anchors:[{pos:2,chord:'Eb'},{pos:10,chord:'Bb'},{pos:18,chord:'Eb'},{pos:31,chord:'Eb'},{pos:41,chord:'Bb'},{pos:52,chord:'Eb'}]},
+        {lyric:'Jamais viverei em pobreza, / Aflito no meu santo lar,',anchors:[{pos:3,chord:'Eb'},{pos:11,chord:'Ab'},{pos:20,chord:'Eb'},{pos:30,chord:'Eb'},{pos:40,chord:'Bb'},{pos:49,chord:'Eb'}]},
+        {lyric:'Ali há bastante riqueza, / Da qual poderei desfrutar.',anchors:[{pos:1,chord:'Ab'},{pos:19,chord:'Eb'},{pos:31,chord:'Eb'},{pos:39,chord:'Bb'},{pos:49,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'No céu o luto é banido, / Enterros não hão de passar;',anchors:[{pos:3,chord:'Eb'},{pos:8,chord:'Bb'},{pos:18,chord:'Eb'},{pos:28,chord:'Eb'},{pos:39,chord:'Bb'},{pos:49,chord:'Eb'}]},
+        {lyric:'Sepulcros jamais são erguidos, / Lá mortos não vou encontrar.',anchors:[{pos:2,chord:'Eb'},{pos:13,chord:'Bb'},{pos:24,chord:'Eb'},{pos:37,chord:'Eb'},{pos:47,chord:'Bb'},{pos:57,chord:'Eb'}]},
+        {lyric:'Os velhos serão transformados; / Mudados nós vamos ficar,',anchors:[{pos:3,chord:'Eb'},{pos:12,chord:'Ab'},{pos:24,chord:'Eb'},{pos:35,chord:'Eb'},{pos:45,chord:'Bb'},{pos:53,chord:'Eb'}]},
+        {lyric:'Quais astros por Deus espalhados / No céu, para sempre brilhar.',anchors:[{pos:6,chord:'Ab'},{pos:18,chord:'Eb'},{pos:27,chord:'Eb'},{pos:38,chord:'Bb'},{pos:59,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   427 — VAI ORANDO
+========================= */
+
+{
+  id:'427-harpa2',
+  number:'427',
+  title:'VAI ORANDO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'De pesar estás cercado, / És provado pela dor?',anchors:[{pos:1,chord:'G'},{pos:26,chord:'C'},{pos:32,chord:'G'},{pos:37,chord:'A'},{pos:43,chord:'D'}]},
+        {lyric:'De sofrer estás cansado, / E também do teu labor?',anchors:[{pos:1,chord:'G'},{pos:27,chord:'C'},{pos:33,chord:'D'},{pos:46,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Vai orando, vai orando,',anchors:[{pos:1,chord:'G'},{pos:13,chord:'D'},{pos:18,chord:'G'}]},
+        {lyric:'Ao soprar do furacão.',anchors:[{pos:0,chord:'Em'},{pos:6,chord:'D'},{pos:14,chord:'G'},{pos:18,chord:'D'}]},
+        {lyric:'O Senhor está velando,',anchors:[{pos:0,chord:'G'}]},
+        {lyric:'Dar-te-á consolação.',anchors:[{pos:1,chord:'G'},{pos:7,chord:'C'},{pos:12,chord:'D'},{pos:17,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Nas doenças, incertezas, / Que tu’alma passará,',anchors:[{pos:1,chord:'G'},{pos:28,chord:'C'},{pos:33,chord:'G'},{pos:39,chord:'A'},{pos:45,chord:'D'}]},
+        {lyric:'Só Jesus dará firmeza, / E também te curará.',anchors:[{pos:1,chord:'G'},{pos:25,chord:'C'},{pos:31,chord:'D'},{pos:42,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Ao Senhor a voz eleva, / Ora a Deus com mui fervor,',anchors:[{pos:1,chord:'G'},{pos:25,chord:'C'},{pos:32,chord:'G'},{pos:41,chord:'A'},{pos:48,chord:'D'}]},
+        {lyric:'Pois as faltas te releva / E mitiga a tua dor.',anchors:[{pos:1,chord:'G'},{pos:27,chord:'C'},{pos:31,chord:'D'},{pos:43,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Tarda Deus em consolar-te? / Vai orando com poder;',anchors:[{pos:1,chord:'G'},{pos:30,chord:'C'},{pos:35,chord:'G'},{pos:41,chord:'A'},{pos:47,chord:'D'}]},
+        {lyric:'Presto, ajuda pode dar-te, / Teu pedido responder.',anchors:[{pos:1,chord:'G'},{pos:30,chord:'C'},{pos:36,chord:'D'},{pos:47,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   432 — CONSAGRADO AO SENHOR
+========================= */
+
+{
+  id:'432-harpa2',
+  number:'432',
+  title:'CONSAGRADO AO SENHOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Minha vida seja sim, / Consagrada a Ti, Senhor;',anchors:[{pos:1,chord:'D'},{pos:24,chord:'A'},{pos:43,chord:'D'}]},
+        {lyric:'Possas sempre Tu por mim, / Operar o Teu amor.',anchors:[{pos:1,chord:'D'},{pos:22,chord:'G'},{pos:28,chord:'A'},{pos:43,chord:'D'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'A minh’alma lava Salvador',anchors:[{pos:0,chord:'G'},{pos:23,chord:'D'}]},
+        {lyric:'No Teu sangue puro, carmezim;',anchors:[{pos:1,chord:'G'},{pos:26,chord:'D'}]},
+        {lyric:'Minha vida toma para ser, Senhor,',anchors:[{pos:1,chord:'D'},{pos:17,chord:'G'},{pos:30,chord:'D'}]},
+        {lyric:'Tua para sempre, sim.',anchors:[{pos:1,chord:'D'},{pos:5,chord:'A'},{pos:18,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Que meus pés somente vão / Onde os santos possam ir;',anchors:[{pos:1,chord:'D'},{pos:28,chord:'A'},{pos:49,chord:'D'}]},
+        {lyric:'Numa eternal canção, / Minha voz se faça ouvir.',anchors:[{pos:1,chord:'D'},{pos:17,chord:'G'},{pos:24,chord:'A'},{pos:43,chord:'D'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Seja o meu tempo já, / Consagrado em Teu labor;',anchors:[{pos:1,chord:'D'},{pos:24,chord:'A'},{pos:44,chord:'D'}]},
+        {lyric:'Que meus lábios, Jeová, / Falem só do Teu amor.',anchors:[{pos:1,chord:'D'},{pos:21,chord:'G'},{pos:27,chord:'A'},{pos:44,chord:'D'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Toma, ó Deus, o meu querer, / Faze-o Teu, ó Salvador,',anchors:[{pos:1,chord:'D'},{pos:31,chord:'A'},{pos:50,chord:'D'}]},
+        {lyric:'Hoje habita no meu ser; / Enche-me do Teu fervor.',anchors:[{pos:1,chord:'D'},{pos:20,chord:'G'},{pos:27,chord:'A'},{pos:46,chord:'D'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Ó recebe-me, Senhor, / Quando venho me prostrar',anchors:[{pos:0,chord:'D'},{pos:24,chord:'A'},{pos:45,chord:'D'}]},
+        {lyric:'A Teus pés, ó Salvador, / Hoje vem me consagrar.',anchors:[{pos:0,chord:'D'},{pos:20,chord:'G'},{pos:27,chord:'A'},{pos:44,chord:'D'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   433 — SOIS BEM-VINDOS
+========================= */
+
+{
+  id:'433-harpa2',
+  number:'433',
+  title:'SOIS BEM-VINDOS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Nossas vozes jubilosas / Elevamos com fervor,',anchors:[{pos:1,chord:'Bb'},{pos:24,chord:'Eb'},{pos:29,chord:'C'},{pos:42,chord:'F'}]},
+        {lyric:'Pela vinda amistosa / Dos obreiros do Senhor.',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'C'},{pos:42,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Sois bem-vindos,',anchors:[{pos:1,chord:'F'}]},
+        {lyric:'Sois bem-vindos,',anchors:[{pos:1,chord:'F'},{pos:9,chord:'Bb'}]},
+        {lyric:'Campeões de Jeová!',anchors:[{pos:0,chord:'Gm'},{pos:5,chord:'Eb'},{pos:15,chord:'D'}]},
+        {lyric:'Parabéns, mas não fingidos,',anchors:[{pos:0,chord:'Bb'},{pos:20,chord:'Bb/D'},{pos:24,chord:'Eb'}]},
+        {lyric:'  A congregação vos dá.',anchors:[{pos:0,chord:'Cm'},{pos:13,chord:'F'},{pos:20,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Recebei os lutadores / Da verdade, do amor,',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'Eb'},{pos:30,chord:'C'},{pos:40,chord:'F'}]},
+        {lyric:'Demos a Jesus louvores, / Que os trouxe com vigor.',anchors:[{pos:1,chord:'Bb'},{pos:27,chord:'C'},{pos:47,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Abraçai os bons soldados / Das fileiras de Jesus,',anchors:[{pos:0,chord:'Bb'},{pos:27,chord:'Eb'},{pos:33,chord:'C'},{pos:46,chord:'F'}]},
+        {lyric:'Aos que lutam denodados / Para difundir a luz.',anchors:[{pos:0,chord:'Bb'},{pos:27,chord:'C'},{pos:43,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Dos fiéis é bem superno / Trabalhar sem dilação;',anchors:[{pos:0,chord:'Bb'},{pos:27,chord:'Eb'},{pos:32,chord:'C'},{pos:45,chord:'F'}]},
+        {lyric:'P’ra fazer que o Rei eterno / Reine em cada coração!',anchors:[{pos:1,chord:'Bb'},{pos:31,chord:'C'},{pos:49,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   437 — O DOM CELESTE
+========================= */
+
+{
+  id:'437-harpa2',
+  number:'437',
+  title:'O DOM CELESTE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Assim que Deus me batizou, / A minha alma viu mais luz,',anchors:[{pos:11,chord:'F'},{pos:37,chord:'F'},{pos:52,chord:'C'}]},
+        {lyric:'Pois dom celeste o Pai mandou, / P’ra dar louvor ao meu Rei Jesus,',anchors:[{pos:12,chord:'C'},{pos:46,chord:'C'},{pos:63,chord:'F'}]},
+        {lyric:'Sou testemunha do meu Senhor, / E sempre dEle vou falar;',anchors:[{pos:10,chord:'F'},{pos:42,chord:'F'},{pos:52,chord:'Bb'}]},
+        {lyric:'Também do selo de amor, / Que o meu cálice faz transbordar.',anchors:[{pos:9,chord:'Bb'},{pos:20,chord:'F'},{pos:37,chord:'C'},{pos:56,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Louvado seja Jesus, o Cristo,',anchors:[{pos:8,chord:'Bb'},{pos:23,chord:'F'}]},
+        {lyric:'Que continua a batizar,',anchors:[{pos:9,chord:'C'},{pos:20,chord:'F'}]},
+        {lyric:'Com língua estranha, nós temos visto,',anchors:[{pos:13,chord:'Bb'},{pos:32,chord:'F'}]},
+        {lyric:'O dom celeste, o Pai mandar!',anchors:[{pos:8,chord:'C'},{pos:25,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'O bom caminho vou trilhar, / Se eu quiser obedecer',anchors:[{pos:9,chord:'F'},{pos:39,chord:'F'},{pos:48,chord:'C'}]},
+        {lyric:'Ao Evangelho, à luz sem par, / Aonde vida vou receber,',anchors:[{pos:7,chord:'C'},{pos:38,chord:'C'},{pos:51,chord:'F'}]},
+        {lyric:'De Jesus Cristo eu falarei, / Que é dos homens Salvador;',anchors:[{pos:10,chord:'F'},{pos:41,chord:'F'},{pos:53,chord:'Bb'}]},
+        {lyric:'Ó vinde hoje e recebei, / Divina graça do meu Senhor.',anchors:[{pos:8,chord:'Bb'},{pos:20,chord:'F'},{pos:34,chord:'C'},{pos:49,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   442 — BREVE VEREI O BOM JESUS
+========================= */
+
+{
+  id:'442-harpa2',
+  number:'442',
+  title:'BREVE VEREI O BOM JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Breve no céu, Jesus há de aparecer,',anchors:[{pos:10,chord:'C'}]},
+        {lyric:'Em gloriosa luz; todos O hão de ver.',anchors:[{pos:8,chord:'G'},{pos:26,chord:'C'}]},
+        {lyric:'Naquele dia, então, eu hei de receber,',anchors:[{pos:8,chord:'C'},{pos:30,chord:'F'}]},
+        {lyric:'De Cristo galardão; oh! que prazer!',anchors:[{pos:11,chord:'G'},{pos:32,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Breve verei o bom Jesus,',anchors:[{pos:9,chord:'G'},{pos:21,chord:'C'}]},
+        {lyric:'E viverei em plena luz;',anchors:[{pos:7,chord:'G'},{pos:20,chord:'C'}]},
+        {lyric:'No lindo céu eu gozarei...',anchors:[{pos:10,chord:'C'},{pos:21,chord:'F'}]},
+        {lyric:'De toda a dor, por Deus, livre serei.',anchors:[{pos:11,chord:'G'},{pos:33,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Na vinda do Senhor irei eu receber,',anchors:[{pos:10,chord:'C'}]},
+        {lyric:'Do Seu eterno amor, repouso e prazer,',anchors:[{pos:9,chord:'G'},{pos:28,chord:'C'}]},
+        {lyric:'E da celeste luz de Jeová!',anchors:[{pos:8,chord:'G'},{pos:24,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Na vinda do Senhor desfrutarei prazer,',anchors:[{pos:10,chord:'C'}]},
+        {lyric:'Quando meu Salvador em glória aparecer;',anchors:[{pos:12,chord:'G'},{pos:32,chord:'C'}]},
+        {lyric:'Eis que Ele breve vem, os santos levará',anchors:[{pos:13,chord:'C'},{pos:33,chord:'F'}]},
+        {lyric:'Para a mansão de além, donde virá!',anchors:[{pos:11,chord:'G'},{pos:31,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   447 — NASCER DE NOVO
+========================= */
+
+{
+  id:'447-harpa2',
+  number:'447',
+  title:'NASCER DE NOVO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:4,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Nascestes de novo? Andas já com Deus?',anchors:[{pos:1,chord:'E'},{pos:32,chord:'F#m'}]},
+        {lyric:'Pertences ao povo, que vai para os céus?',anchors:[{pos:1,chord:'B'},{pos:36,chord:'E'}]},
+        {lyric:'Tens a lei escrita no teu coração?',anchors:[{pos:1,chord:'E'},{pos:31,chord:'A'}]},
+        {lyric:'Em ti já habita plena salvação?',anchors:[{pos:0,chord:'A'},{pos:11,chord:'E'},{pos:17,chord:'B'},{pos:28,chord:'E'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Se o caminho é estreito, a porta é também,',anchors:[{pos:1,chord:'E'},{pos:39,chord:'B'}]},
+        {lyric:'Tudo está feito, não demores, vem!',anchors:[{pos:1,chord:'B'},{pos:31,chord:'E'}]},
+        {lyric:'No portal da vida Cristo acharás,',anchors:[{pos:1,chord:'E'},{pos:30,chord:'A'}]},
+        {lyric:'Ao findar a lida lá no céu tu estarás.',anchors:[{pos:1,chord:'A'},{pos:12,chord:'E'},{pos:24,chord:'B'},{pos:35,chord:'E'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Já desceste às águas, passaste o Jordão?',anchors:[{pos:0,chord:'E'},{pos:36,chord:'F#m'}]},
+        {lyric:'Tens ainda mágoas no teu coração?',anchors:[{pos:1,chord:'B'},{pos:30,chord:'E'}]},
+        {lyric:'Foste batizado como foi Jesus?',anchors:[{pos:1,chord:'E'},{pos:27,chord:'A'}]},
+        {lyric:'Segues a Seu lado para o céu de luz?',anchors:[{pos:1,chord:'A'},{pos:14,chord:'E'},{pos:19,chord:'B'},{pos:33,chord:'E'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'O poder vindouro recebeste já?',anchors:[{pos:0,chord:'E'},{pos:25,chord:'F#m'}]},
+        {lyric:'Tens o teu tesouro escondido lá?',anchors:[{pos:1,chord:'B'},{pos:30,chord:'E'}]},
+        {lyric:'Vida de vitória vives já com Deus?',anchors:[{pos:1,chord:'E'},{pos:30,chord:'A'}]},
+        {lyric:'Marchas para glória? Andas para os céus?',anchors:[{pos:1,chord:'A'},{pos:14,chord:'E'},{pos:22,chord:'B'},{pos:36,chord:'E'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Ao ouvir o brado: “Eis que Cristo vem”,',anchors:[{pos:0,chord:'E'},{pos:33,chord:'F#m'}]},
+        {lyric:'Tens te preparado p’ra dizer amém?',anchors:[{pos:1,chord:'B'},{pos:31,chord:'E'}]},
+        {lyric:'Alvo é teu vestido, clara é tua luz?',anchors:[{pos:0,chord:'E'},{pos:33,chord:'A'}]},
+        {lyric:'Canta co’os remidos - Vem, Senhor Jesus.',anchors:[{pos:1,chord:'A'},{pos:15,chord:'E'},{pos:23,chord:'B'},{pos:37,chord:'E'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   456 — A FONTE TRANSBORDANTE
+========================= */
+
+{
+  id:'456-harpa2',
+  number:'456',
+  title:'A FONTE TRANSBORDANTE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:9,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Oh! Que fonte transbordante! / Mais profunda que o mar.',anchors:[{pos:0,chord:'A'},{pos:9,chord:'E'},{pos:23,chord:'A'},{pos:32,chord:'D'},{pos:40,chord:'A'},{pos:52,chord:'E'}]},
+        {lyric:'É de Deus, o amor imenso, / Que Jesus me veio dar.',anchors:[{pos:0,chord:'A'},{pos:20,chord:'D'},{pos:35,chord:'E'},{pos:47,chord:'A'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Ele me abriu a porta, e me reconciliou,',anchors:[{pos:0,chord:'E'},{pos:16,chord:'A'},{pos:22,chord:'D'},{pos:28,chord:'A'},{pos:36,chord:'E'}]},
+        {lyric:'Por Seu sangue derramado;',anchors:[{pos:1,chord:'A'},{pos:21,chord:'D'}]},
+        {lyric:'para Deus me consagrou.',anchors:[{pos:6,chord:'E'},{pos:19,chord:'A'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Como a pomba perseguida / E cansada estava eu',anchors:[{pos:1,chord:'A'},{pos:8,chord:'E'},{pos:19,chord:'A'},{pos:26,chord:'D'},{pos:32,chord:'A'},{pos:43,chord:'E'}]},
+        {lyric:'Mas Jesus jamais rejeita, / Quem buscar abrigo Seu.',anchors:[{pos:1,chord:'A'},{pos:19,chord:'D'},{pos:37,chord:'E'},{pos:48,chord:'A'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Graça abundantemente / Sobre mim já derramou;',anchors:[{pos:1,chord:'A'},{pos:6,chord:'E'},{pos:16,chord:'A'},{pos:24,chord:'D'},{pos:30,chord:'A'},{pos:42,chord:'E'}]},
+        {lyric:'Onde abundou pecado, / Graça superabundou.',anchors:[{pos:1,chord:'A'},{pos:15,chord:'D'},{pos:30,chord:'E'},{pos:39,chord:'A'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quando alvorecer meu dia. / Com Jesus, irei p’ro céu;',anchors:[{pos:1,chord:'A'},{pos:10,chord:'E'},{pos:22,chord:'A'},{pos:29,chord:'D'},{pos:35,chord:'A'},{pos:50,chord:'E'}]},
+        {lyric:'Eu O exaltarei p’ra sempre, / Pois salvou um perdido réu.',anchors:[{pos:1,chord:'A'},{pos:21,chord:'D'},{pos:36,chord:'E'},{pos:54,chord:'A'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   459 — AS FIRMES PROMESSAS
+========================= */
+
+{
+  id:'459-harpa2',
+  number:'459',
+  title:'AS FIRMES PROMESSAS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'De Deus mui firmes são as promessas,',anchors:[{pos:12,chord:'Ab'}]},
+        {lyric:'Mais firmes que as montanhas são.',anchors:[{pos:12,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'Quando o socorro terrestre cessa,',anchors:[{pos:11,chord:'Ab'}]},
+        {lyric:'Os de Deus não falharão!',anchors:[{pos:11,chord:'Eb'},{pos:20,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'De Deus mui firmes são as promessas,',anchors:[{pos:12,chord:'Eb'},{pos:30,chord:'Ab'}]},
+        {lyric:'Falhando tudo, não falharão;',anchors:[{pos:9,chord:'Eb'},{pos:24,chord:'Ab'}]},
+        {lyric:'Se das estrelas o brilho cessa,',anchors:[{pos:9,chord:'Eb'},{pos:26,chord:'Ab'}]},
+        {lyric:'Mas as promessas brilharão!',anchors:[{pos:10,chord:'Eb'},{pos:23,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Se a fé te falta, nos teus apertos,',anchors:[{pos:10,chord:'Ab'}]},
+        {lyric:'Nas Suas promessas descansa em paz.',anchors:[{pos:12,chord:'Eb'},{pos:31,chord:'Ab'}]},
+        {lyric:'Quando és tentado, estou bem certo,',anchors:[{pos:13,chord:'Ab'}]},
+        {lyric:'Que Cristo auxílio te traz.',anchors:[{pos:13,chord:'Eb'},{pos:23,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Se a febre arde, se extingue a vida,',anchors:[{pos:11,chord:'Ab'}]},
+        {lyric:'E quer a morte te arrebatar,',anchors:[{pos:10,chord:'Eb'},{pos:24,chord:'Ab'}]},
+        {lyric:'Nas Suas promessas terás guarida,',anchors:[{pos:12,chord:'Ab'}]},
+        {lyric:'Bastante p’ra te abrigar.',anchors:[{pos:10,chord:'Eb'},{pos:21,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Promessas temos que ao céu de gozo,',anchors:[{pos:10,chord:'Ab'}]},
+        {lyric:'Virá levar-nos o Rei Jesus;',anchors:[{pos:7,chord:'Eb'},{pos:23,chord:'Ab'}]},
+        {lyric:'Então ao crente fiel, corajoso,',anchors:[{pos:10,chord:'Ab'}]},
+        {lyric:'Dará coroa de luz.',anchors:[{pos:6,chord:'Eb'},{pos:14,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   460 — DIZE-O A CRISTO
+========================= */
+
+{
+  id:'460-harpa2',
+  number:'460',
+  title:'DIZE-O A CRISTO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Se estás cansado e abatido, / Dize-o a Cristo; Dize-o a Cristo;',anchors:[{pos:0,chord:'Bb'},{pos:12,chord:'Eb'},{pos:22,chord:'Bb'},{pos:31,chord:'F'},{pos:47,chord:'Bb'}]},
+        {lyric:'Se te sentes débil, confundido, / Dize-o ao teu Salvador.',anchors:[{pos:0,chord:'Bb'},{pos:13,chord:'Eb'},{pos:26,chord:'Bb'},{pos:35,chord:'F'},{pos:53,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Dize-o a Cristo; dize-o a Cristo;',anchors:[{pos:1,chord:'F'},{pos:16,chord:'Bb'}]},
+        {lyric:'Que é o amigo mais fiel;',anchors:[{pos:1,chord:'Eb'},{pos:9,chord:'Bb'},{pos:21,chord:'F'}]},
+        {lyric:'Não há outro amigo como Cristo,',anchors:[{pos:1,chord:'Bb'},{pos:14,chord:'Eb'},{pos:25,chord:'Bb'}]},
+        {lyric:'Dize-o ao Emanuel.',anchors:[{pos:1,chord:'F'},{pos:15,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Quando estás de tentação cercado,',anchors:[{pos:1,chord:'Bb'},{pos:17,chord:'Eb'},{pos:27,chord:'Bb'}]},
+        {lyric:'Olha p’ra Cristo; olha p’ra Cristo;',anchors:[{pos:0,chord:'F'},{pos:17,chord:'Bb'}]},
+        {lyric:'Quando rugem hostes do pecado, / Olha p’ra teu Salvador.',anchors:[{pos:1,chord:'Bb'},{pos:13,chord:'Eb'},{pos:25,chord:'Bb'},{pos:33,chord:'F'},{pos:53,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Se saíram outros já da senda, / Segue a Cristo; segue a Cristo;',anchors:[{pos:0,chord:'Bb'},{pos:9,chord:'Eb'},{pos:23,chord:'Bb'},{pos:33,chord:'F'},{pos:47,chord:'Bb'}]},
+        {lyric:'Se aumenta em torno a contenda, / Segue a teu Salvador.',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'Eb'},{pos:25,chord:'Bb'},{pos:35,chord:'F'},{pos:52,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Ao chegares ao fim da jornada,',anchors:[{pos:0,chord:'Bb'},{pos:12,chord:'Eb'},{pos:25,chord:'Bb'}]},
+        {lyric:'Confia em Cristo; confia em Cristo;',anchors:[{pos:1,chord:'F'},{pos:19,chord:'Bb'}]},
+        {lyric:'Dar-te-á no céu feliz entrada, / Confia em teu Salvador.',anchors:[{pos:0,chord:'Bb'},{pos:12,chord:'Eb'},{pos:24,chord:'Bb'},{pos:34,chord:'F'},{pos:52,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   465 — ELE SOFREU POR MIM
+========================= */
+
+{
+  id:'465-harpa2',
+  number:'465',
+  title:'ELE SOFREU POR MIM',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  youtubeUrl:'https://www.youtube.com/watch?v=6woJzR9MOb4',
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Eu li que Jesus fora preso; / De dor a minh\'alma vibrou;',anchors:[{pos:3,chord:'F'},{pos:13,chord:'C'},{pos:22,chord:'F'},{pos:34,chord:'C'},{pos:53,chord:'F'}]},
+        {lyric:'Eu antes assim não sentia, / Agora isto a mim empolgou,',anchors:[{pos:3,chord:'F'},{pos:12,chord:'C'},{pos:22,chord:'F'},{pos:31,chord:'C'},{pos:52,chord:'F'}]},
+        {lyric:'Eu li que Ele foi conduzido / À corte de Jerusalém;',anchors:[{pos:2,chord:'Bb'},{pos:23,chord:'F'},{pos:33,chord:'F'},{pos:48,chord:'C'}]},
+        {lyric:'Ali padeceu grande afronta, / Foi c’roado de espinhos também.',anchors:[{pos:1,chord:'F'},{pos:8,chord:'Bb'},{pos:21,chord:'F'},{pos:37,chord:'C'},{pos:58,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Eu sei que eu era culpado,',anchors:[{pos:3,chord:'Bb'},{pos:21,chord:'F'}]},
+        {lyric:'Mas Ele sofreu já por mim;',anchors:[{pos:4,chord:'F'},{pos:23,chord:'C'}]},
+        {lyric:'Eu sei que Ele era inocente,',anchors:[{pos:4,chord:'F'},{pos:14,chord:'Bb'},{pos:23,chord:'F'}]},
+        {lyric:'Padecendo tudo assim.',anchors:[{pos:2,chord:'C'},{pos:18,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Eu li que Jesus foi julgado; / U’a cruz mui pesada levou,',anchors:[{pos:3,chord:'F'},{pos:13,chord:'C'},{pos:24,chord:'F'},{pos:36,chord:'C'},{pos:54,chord:'F'}]},
+        {lyric:'E nela, por mim expirando, / Os meus vis pecados tomou;',anchors:[{pos:3,chord:'F'},{pos:13,chord:'C'},{pos:21,chord:'F'},{pos:33,chord:'C'},{pos:52,chord:'F'}]},
+        {lyric:'Enquanto na cruz, pendurado, / U’a lança Seu lado furou;',anchors:[{pos:3,chord:'Bb'},{pos:24,chord:'F'},{pos:36,chord:'F'},{pos:53,chord:'C'}]},
+        {lyric:'Na esponja Lhe deram vinagre, / E Ele, por mim, o tragou.',anchors:[{pos:6,chord:'F'},{pos:15,chord:'Bb'},{pos:24,chord:'F'},{pos:34,chord:'C'},{pos:54,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Depois José de Arimatéia / E outros discípulos também',anchors:[{pos:3,chord:'F'},{pos:13,chord:'C'},{pos:20,chord:'F'},{pos:30,chord:'C'},{pos:51,chord:'F'}]},
+        {lyric:'Puseram-No, em um sepulcro, / E os guardas vigiavam bem;',anchors:[{pos:2,chord:'F'},{pos:12,chord:'C'},{pos:21,chord:'F'},{pos:36,chord:'C'},{pos:53,chord:'F'}]},
+        {lyric:'Enquanto no mundo, Ele disse, / Que havia de ressuscitar,',anchors:[{pos:3,chord:'Bb'},{pos:23,chord:'F'},{pos:38,chord:'F'},{pos:54,chord:'C'}]},
+        {lyric:'E Deus fez então um milagre, / Fazendo-O dos mortos tornar!',anchors:[{pos:3,chord:'F'},{pos:14,chord:'Bb'},{pos:22,chord:'F'},{pos:34,chord:'C'},{pos:56,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Os guardas ainda vigiavam, / Quando um anjo veio do céu,',anchors:[{pos:4,chord:'F'},{pos:12,chord:'C'},{pos:21,chord:'F'},{pos:34,chord:'C'},{pos:53,chord:'F'}]},
+        {lyric:'E a pedra que estava na porta, / Com grande poder removeu;',anchors:[{pos:5,chord:'F'},{pos:16,chord:'C'},{pos:25,chord:'F'},{pos:38,chord:'C'},{pos:55,chord:'F'}]},
+        {lyric:'Depressa os laços caíram; / O plano de Deus era assim;',anchors:[{pos:2,chord:'Bb'},{pos:20,chord:'F'},{pos:31,chord:'F'},{pos:50,chord:'C'}]},
+        {lyric:'E a luz e a vida resplendem, / E isto foi tudo por mim!',anchors:[{pos:2,chord:'F'},{pos:11,chord:'Bb'},{pos:21,chord:'F'},{pos:33,chord:'C'},{pos:52,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   467 — SOBRE AS ONDAS DO MAR
+========================= */
+
+{
+  id:'467-harpa2',
+  number:'467',
+  title:'SOBRE AS ONDAS DO MAR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:7,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Oh! Por que duvidar, / Sobre as ondas do mar,',anchors:[{pos:9,chord:'G'},{pos:32,chord:'C'}]},
+        {lyric:'Quando Cristo caminho abriu?',anchors:[{pos:8,chord:'G'},{pos:24,chord:'D'}]},
+        {lyric:'Quando forçado és, contra as ondas lutar, ',anchors:[{pos:8,chord:'G'},{pos:29,chord:'C'}]},
+        {lyric:'Seu amor a ti quer revelar.',anchors:[{pos:6,chord:'G'},{pos:15,chord:'D'},{pos:24,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Solta o cabo da nau',anchors:[{pos:9,chord:'G'}]},
+        {lyric:'Toma os remos na mão,',anchors:[{pos:9,chord:'C'}]},
+        {lyric:'E navega com fé em Jesus;',anchors:[{pos:4,chord:'G'},{pos:22,chord:'D'}]},
+        {lyric:'E então, tu verás que bonança se faz',anchors:[{pos:4,chord:'G'},{pos:25,chord:'C'}]},
+        {lyric:'Pois com Ele, seguro serás.',anchors:[{pos:9,chord:'G'},{pos:17,chord:'D'},{pos:24,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Trevas vêm te assustar, / Tempestades no mar?',anchors:[{pos:8,chord:'G'},{pos:32,chord:'C'}]},
+        {lyric:'Da montanha o Mestre te vê;',anchors:[{pos:7,chord:'G'},{pos:24,chord:'D'}]},
+        {lyric:'E na tribulação Ele vem socorrer, ',anchors:[{pos:6,chord:'G'},{pos:21,chord:'C'}]},
+        {lyric:'Sua mão bem te pode suster.',anchors:[{pos:5,chord:'G'},{pos:16,chord:'D'},{pos:24,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Podes tu recordar, / Maravilhas, sem par?',anchors:[{pos:6,chord:'G'},{pos:25,chord:'C'}]},
+        {lyric:'No deserto ao povo fartou;',anchors:[{pos:6,chord:'G'},{pos:23,chord:'D'}]},
+        {lyric:'E o mesmo poder Ele sempre terá, / Pois não muda e não falhará.',anchors:[{pos:5,chord:'G'},{pos:21,chord:'C'},{pos:45,chord:'G'},{pos:52,chord:'D'},{pos:60,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quando pedes mais fé, / Ele ouve, ó crê!',anchors:[{pos:8,chord:'G'},{pos:28,chord:'C'}]},
+        {lyric:'Mesmo sendo em tribulação;',anchors:[{pos:7,chord:'G'},{pos:23,chord:'D'}]},
+        {lyric:'Quando a mão de poder o teu “ego” tirar,',anchors:[{pos:10,chord:'G'},{pos:29,chord:'C'}]},
+        {lyric:'Sobre as ondas poderás andar.',anchors:[{pos:9,chord:'G'},{pos:18,chord:'D'},{pos:26,chord:'G'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   469 — AO ESTRUGIR A TROMBETA
+========================= */
+
+{
+  id:'469-harpa2',
+  number:'469',
+  title:'AO ESTRUGIR A TROMBETA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Quando a angelical trombeta neste mundo estrugir,',anchors:[{pos:11,chord:'Eb'}]},
+        {lyric:'O meu nome ouvirei Jesus chamar;',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
+        {lyric:'Pois eu creio na promessa, e que Deus a vai cumprir',anchors:[{pos:9,chord:'Eb'}]},
+        {lyric:'Quando ouvir Jesus meu nome proclamar!',anchors:[{pos:9,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Glória! Glória! Aleluia!',anchors:[{pos:0,chord:'Eb'}]},
+        {lyric:'O meu nome ouvirei Jesus chamar;',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
+        {lyric:'Glória! Glória! Aleluia!',anchors:[{pos:1,chord:'Eb'}]},
+        {lyric:'Eu espero ouvir Jesus a me chamar.',anchors:[{pos:5,chord:'Bb'},{pos:31,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Quando o céu for enrolado e o sol não der mais luz,',anchors:[{pos:9,chord:'Eb'}]},
+        {lyric:'O meu nome ouvirei Jesus chamar;',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
+        {lyric:'Passarão a terra, o mar, mas permanecerá Jesus,',anchors:[{pos:5,chord:'Eb'}]},
+        {lyric:'Que meu nome vai na glória pronunciar.',anchors:[{pos:8,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Oh! Que música suave há de ser p’ra mim ouvir',anchors:[{pos:9,chord:'Eb'}]},
+        {lyric:'O meu nome Jesus Cristo anunciar,',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Bb'}]},
+        {lyric:'Oh! Que gozo vai minha alma lá nos altos céus fruir',anchors:[{pos:8,chord:'Eb'}]},
+        {lyric:'Quando o Cristo o meu nome proclamar!',anchors:[{pos:10,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   485 — ANDANDO PARA O CÉU
+========================= */
+
+{
+  id:'485-harpa2',
+  number:'485',
+  title:'ANDANDO PARA O CÉU',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'’Stou andando para o céu, / Onde os santos já estão:',anchors:[{pos:8,chord:'Eb'},{pos:36,chord:'Bb'},{pos:48,chord:'Eb'}]},
+        {lyric:'’Stou alegre e satisfeito! / Minha pátria é Sião,',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'Eb'},{pos:35,chord:'Eb'}]},
+        {lyric:'Morte lá não entrará; / Que alegria ali será!',anchors:[{pos:5,chord:'Bb'},{pos:18,chord:'Eb'},{pos:31,chord:'Bb'},{pos:42,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Oh! Glória! Aleluia!',anchors:[{pos:4,chord:'Ab'}]},
+        {lyric:'Meu desejo é estar no céu;',anchors:[{pos:6,chord:'Eb'}]},
+        {lyric:'’Stou alegre e satisfeito;',anchors:[{pos:6,chord:'Bb'},{pos:20,chord:'Eb'}]},
+        {lyric:'Oh! Glória! Aleluia!',anchors:[{pos:4,chord:'Ab'}]},
+        {lyric:'Meu desejo é estar no céu;',anchors:[{pos:6,chord:'Eb'}]},
+        {lyric:'Que alegria ali será!',anchors:[{pos:8,chord:'Bb'},{pos:18,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'’Stou andando para o céu, / Onde as ruas de ouro são;',anchors:[{pos:8,chord:'Eb'},{pos:36,chord:'Bb'},{pos:49,chord:'Eb'}]},
+        {lyric:'’Stou alegre e satisfeito! / Tenho ali feliz mansão,',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'Eb'},{pos:35,chord:'Eb'}]},
+        {lyric:'Meu Jesus lá estará! / Que alegria ali será!',anchors:[{pos:6,chord:'Bb'},{pos:17,chord:'Eb'},{pos:30,chord:'Bb'},{pos:41,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'’Stou andando para o céu, / Onde reina gozo e paz,',anchors:[{pos:8,chord:'Eb'},{pos:34,chord:'Bb'},{pos:46,chord:'Eb'}]},
+        {lyric:'’Stou alegre e satisfeito! / Gozo santo e veraz',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'Eb'},{pos:35,chord:'Eb'}]},
+        {lyric:'Todo o crente ali terá, / Que alegria ali será!',anchors:[{pos:8,chord:'Bb'},{pos:19,chord:'Eb'},{pos:33,chord:'Bb'},{pos:44,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'’Stou andando para o céu, / Para ver meu Salvador;',anchors:[{pos:8,chord:'Eb'},{pos:33,chord:'Bb'},{pos:47,chord:'Eb'}]},
+        {lyric:'’Stou alegre e satisfeito! / Cantarei o Seu louvor,',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'Eb'},{pos:34,chord:'Eb'}]},
+        {lyric:'Pois minh’alma alegre está; / Que alegria ali será!',anchors:[{pos:8,chord:'Bb'},{pos:23,chord:'Eb'},{pos:37,chord:'Bb'},{pos:48,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   491 — HÁ PODER NO SANGUE DE JESUS
+========================= */
+
+{
+  id:'491-harpa2',
+  number:'491',
+  title:'HÁ PODER NO SANGUE DE JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'O teu pecado tu queres deixar?',anchors:[{pos:0,chord:'Bb'},{pos:17,chord:'Eb'},{pos:26,chord:'Bb'}]},
+        {lyric:'No sangue há poder, sim, há poder;',anchors:[{pos:4,chord:'F'},{pos:20,chord:'Bb'}]},
+        {lyric:'Queres do mal a vitória ganhar?',anchors:[{pos:1,chord:'Bb'},{pos:18,chord:'Eb'},{pos:27,chord:'Bb'}]},
+        {lyric:'Seu sangue tem este poder!',anchors:[{pos:5,chord:'F'},{pos:22,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Há poder, sim, força e vigor',anchors:[{pos:5,chord:'Bb'},{pos:15,chord:'Eb'},{pos:25,chord:'Bb'}]},
+        {lyric:'Neste sangue de Jesus;',anchors:[{pos:7,chord:'F'},{pos:18,chord:'Bb'}]},
+        {lyric:'Há poder, sim, no bom Salvador;',anchors:[{pos:5,chord:'Bb'},{pos:14,chord:'Eb'},{pos:28,chord:'Bb'}]},
+        {lyric:'Oh! Confia no Cristo da cruz.',anchors:[{pos:7,chord:'F'},{pos:25,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Queres os vícios abandonar?',anchors:[{pos:1,chord:'Bb'},{pos:16,chord:'Eb'},{pos:24,chord:'Bb'}]},
+        {lyric:'No sangue há poder, sim, há poder;',anchors:[{pos:3,chord:'F'},{pos:20,chord:'Bb'}]},
+        {lyric:'Confia em Cristo para te curar;',anchors:[{pos:1,chord:'Bb'},{pos:19,chord:'Eb'},{pos:27,chord:'Bb'}]},
+        {lyric:'Seu sangue tem este poder!',anchors:[{pos:5,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Oh! Paralítico, queres andar?',anchors:[{pos:0,chord:'Bb'},{pos:17,chord:'Eb'},{pos:25,chord:'Bb'}]},
+        {lyric:'No sangue há poder, sim, há poder;',anchors:[{pos:4,chord:'F'},{pos:30,chord:'Bb'}]},
+        {lyric:'Para fazer-te também caminhar,',anchors:[{pos:0,chord:'Bb'},{pos:18,chord:'Eb'},{pos:26,chord:'Bb'}]},
+        {lyric:'Seu sangue tem esse poder!',anchors:[{pos:5,chord:'F'},{pos:22,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Queres pureza p’ra teu coração?',anchors:[{pos:1,chord:'Bb'},{pos:19,chord:'Eb'},{pos:27,chord:'Bb'}]},
+        {lyric:'No sangue há poder, sim, há poder;',anchors:[{pos:4,chord:'F'},{pos:20,chord:'Bb'}]},
+        {lyric:'Mais lealdade, mais consagração,',anchors:[{pos:1,chord:'Bb'},{pos:20,chord:'Eb'},{pos:28,chord:'Bb'}]},
+        {lyric:'Seu sangue tem este poder!',anchors:[{pos:5,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'Queres de Cristo a mensagem levar?',anchors:[{pos:1,chord:'Bb'},{pos:22,chord:'Eb'},{pos:30,chord:'Bb'}]},
+        {lyric:'No sangue há poder, sim, há poder;',anchors:[{pos:4,chord:'F'},{pos:20,chord:'Bb'}]},
+        {lyric:'Queres co’os anjos, na glória cantar?',anchors:[{pos:1,chord:'Bb'},{pos:23,chord:'Eb'},{pos:33,chord:'Bb'}]},
+        {lyric:'Seu sangue tem este poder!',anchors:[{pos:5,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   509 — AO PASSAR O JORDÃO
+========================= */
+
+{
+  id:'509-harpa2',
+  number:'509',
+  title:'AO PASSAR O JORDÃO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Quando o Jordão passarmos unidos,',anchors:[{pos:9,chord:'Ab'}]},
+      {lyric:'E entrarmos no céu, veremos lá,',anchors:[{pos:6,chord:'Db'},{pos:27,chord:'Eb'}]},
+      {lyric:'Como areia da praia os remidos,',anchors:[{pos:6,chord:'Ab'},{pos:25,chord:'Db'}]},
+      {lyric:'Oh! Que gloriosa vista será!',anchors:[{pos:8,chord:'Eb'},{pos:25,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Tantos como a areia da praia!',anchors:[{pos:0,chord:'Ab'}]},
+      {lyric:'Tantos como a areia do mar!',anchors:[{pos:0,chord:'Ab'},{pos:23,chord:'Eb'}]},
+      {lyric:'Que gozo sentirá',anchors:[{pos:4,chord:'Ab'}]},
+      {lyric:'Todo o salvo pois verá,',anchors:[{pos:7,chord:'Db'},{pos:20,chord:'Ab'}]},
+      {lyric:'Sim, tantos como a areia da praia!',anchors:[{pos:5,chord:'Ab'},{pos:28,chord:'Eb'},{pos:31,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Quando virmos os salvos do mundo,',anchors:[{pos:7,chord:'Ab'}]},
+      {lyric:'Que a morte jamais alcançará,',anchors:[{pos:6,chord:'Db'},{pos:26,chord:'Eb'}]},
+      {lyric:'Se saudarem com gozo profundo,',anchors:[{pos:6,chord:'Ab'},{pos:24,chord:'Db'}]},
+      {lyric:'Oh! Que gloriosa vista será!',anchors:[{pos:8,chord:'Eb'},{pos:25,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Lá na margem do rio da vida,',anchors:[{pos:6,chord:'Ab'}]},
+      {lyric:'Onde paz e justiça haverá,',anchors:[{pos:5,chord:'Db'},{pos:23,chord:'Eb'}]},
+      {lyric:'Nós veremos a terra prometida;',anchors:[{pos:6,chord:'Ab'},{pos:25,chord:'Db'}]},
+      {lyric:'Oh! Que gloriosa vista será!',anchors:[{pos:8,chord:'Eb'},{pos:25,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Quando Cristo Jesus contemplarmos,',anchors:[{pos:7,chord:'Ab'}]},
+      {lyric:'Coroado no céu como está,',anchors:[{pos:3,chord:'Db'},{pos:22,chord:'Eb'}]},
+      {lyric:'E prostrado aos Seus pés adorarmos,',anchors:[{pos:6,chord:'Ab'},{pos:28,chord:'Db'}]},
+      {lyric:'Oh! Que gloriosa vista será!',anchors:[{pos:8,chord:'Eb'},{pos:25,chord:'Ab'}]}
+    ]
+    }
+  ]
+},
+/* =========================
+   511 — GLORIOSO DEUS
+========================= */
+
+{
+  id:'511-harpa2',
+  number:'511',
+  title:'GLORIOSO DEUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:2,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Glorioso Deus, que está no céu,',anchors:[{pos:1,chord:'D'},{pos:10,chord:'A'},{pos:28,chord:'D'}]},
+        {lyric:'Conselheiro é contra o revés,',anchors:[{pos:1,chord:'G'},{pos:12,chord:'D'},{pos:15,chord:'E'},{pos:26,chord:'A'}]},
+        {lyric:'Se aqui trevas há, m’iluminará;',anchors:[{pos:2,chord:'D'},{pos:16,chord:'A'},{pos:28,chord:'D'}]},
+        {lyric:'Na tribulação, nEle os crentes firmados estão.',anchors:[{pos:0,chord:'G'},{pos:11,chord:'D'},{pos:35,chord:'A'},{pos:43,chord:'D'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Oh! Quão bom é nosso Deus!',anchors:[{pos:10,chord:'D'},{pos:22,chord:'G'}]},
+        {lyric:'Tudo preparou p’ra os Seus,',anchors:[{pos:6,chord:'A'},{pos:23,chord:'D'}]},
+        {lyric:'Que por Ele, chegarão,',anchors:[{pos:8,chord:'D'},{pos:19,chord:'G'}]},
+        {lyric:'Satisfeitos à Sua mansão.',anchors:[{pos:5,chord:'A'},{pos:22,chord:'D'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Vindo a morte dar golpe em meu lar,',anchors:[{pos:1,chord:'D'},{pos:15,chord:'A'},{pos:32,chord:'D'}]},
+        {lyric:'Então, eu bem sei, onde acharei,',anchors:[{pos:0,chord:'G'},{pos:14,chord:'D'},{pos:20,chord:'E'},{pos:29,chord:'A'}]},
+        {lyric:'Paz que satisfaz, pois Jesus me traz',anchors:[{pos:1,chord:'D'},{pos:14,chord:'A'},{pos:34,chord:'D'}]},
+        {lyric:'O que me é mister e o que me possa aqui conter.',anchors:[{pos:0,chord:'G'},{pos:15,chord:'D'},{pos:37,chord:'A'},{pos:44,chord:'D'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Longe do meu lar, sinto eu pesar,',anchors:[{pos:1,chord:'D'},{pos:14,chord:'A'},{pos:30,chord:'D'}]},
+        {lyric:'Mas o bom Jesus dá-me Sua luz.',anchors:[{pos:1,chord:'G'},{pos:13,chord:'D'},{pos:17,chord:'E'},{pos:27,chord:'A'}]},
+        {lyric:'E minh\'alma diz: "’Stás em mim feliz,',anchors:[{pos:0,chord:'D'},{pos:13,chord:'A'},{pos:33,chord:'D'}]},
+        {lyric:'’Stou contigo aqui", estarás, sim, comigo ali.',anchors:[{pos:3,chord:'G'},{pos:16,chord:'D'},{pos:37,chord:'A'},{pos:43,chord:'D'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Peregrino sou, mas em breve estarei',anchors:[{pos:1,chord:'D'},{pos:11,chord:'A'},{pos:33,chord:'D'}]},
+        {lyric:'Onde ficarei sempre com Sua grei;',anchors:[{pos:1,chord:'G'},{pos:10,chord:'D'},{pos:14,chord:'E'},{pos:29,chord:'A'}]},
+        {lyric:'Lá hei de gozar Seu amor sem par;',anchors:[{pos:1,chord:'D'},{pos:12,chord:'A'},{pos:30,chord:'D'}]},
+        {lyric:'Grato cantarei aleluias ao grande Rei.',anchors:[{pos:1,chord:'G'},{pos:12,chord:'D'},{pos:28,chord:'A'},{pos:35,chord:'D'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   515 — SE CRISTO COMIGO VAI
+========================= */
+
+{
+  id:'515-harpa2',
+  number:'515',
+  title:'SE CRISTO COMIGO VAI',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Se, pelos vales, eu peregrino ou andar,',anchors:[{pos:5,chord:'C'},{pos:25,chord:'F'},{pos:36,chord:'C'}]},
+        {lyric:'Ou na luz gloriosa de Cristo habitar,',anchors:[{pos:4,chord:'C'},{pos:23,chord:'D'},{pos:34,chord:'G'}]},
+        {lyric:'Irei com meu Senhor p’ra onde Ele for.',anchors:[{pos:1,chord:'G'},{pos:25,chord:'C'}]},
+        {lyric:'Confiando na graça de meu Salvador.',anchors:[{pos:5,chord:'F'},{pos:14,chord:'C'},{pos:23,chord:'G'},{pos:32,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Se Cristo comigo vai, eu irei',anchors:[{pos:4,chord:'C'},{pos:26,chord:'G'}]},
+        {lyric:'E não temerei, com gozo irei; comigo vai;',anchors:[{pos:3,chord:'G'},{pos:38,chord:'C'}]},
+        {lyric:'É grato servir a Jesus, levar a cruz;',anchors:[{pos:3,chord:'C'},{pos:33,chord:'F'}]},
+        {lyric:'Se Cristo comigo vai, eu irei.',anchors:[{pos:4,chord:'F'},{pos:18,chord:'C'},{pos:22,chord:'G'},{pos:27,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Se lá para o deserto Jesus me quer mandar;',anchors:[{pos:3,chord:'C'},{pos:24,chord:'F'},{pos:39,chord:'C'}]},
+        {lyric:'Levando boas novas de salvação sem par;',anchors:[{pos:3,chord:'C'},{pos:23,chord:'D'},{pos:36,chord:'G'}]},
+        {lyric:'Eu lidarei, então, com paz no coração.',anchors:[{pos:3,chord:'G'},{pos:24,chord:'C'}]},
+        {lyric:'A Cristo seguindo, sem mais dilação.',anchors:[{pos:3,chord:'F'},{pos:13,chord:'C'},{pos:24,chord:'G'},{pos:33,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Será a minha sorte a dura cruz levar,',anchors:[{pos:3,chord:'C'},{pos:22,chord:'F'},{pos:34,chord:'C'}]},
+        {lyric:'Sua graça e Seu poder, quero sempre aqui contar.',anchors:[{pos:5,chord:'C'},{pos:30,chord:'D'},{pos:45,chord:'G'}]},
+        {lyric:'Contente com Jesus, levando a minha cruz.',anchors:[{pos:3,chord:'G'},{pos:23,chord:'C'}]},
+        {lyric:'Eu falo de Cristo que é minha luz.',anchors:[{pos:4,chord:'F'},{pos:12,chord:'C'},{pos:22,chord:'G'},{pos:31,chord:'C'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Ao Salvador Jesus eu desejo obedecer,',anchors:[{pos:4,chord:'C'},{pos:24,chord:'F'},{pos:34,chord:'C'}]},
+        {lyric:'Pois na Sua Palavra encontro o meu saber;',anchors:[{pos:5,chord:'C'},{pos:23,chord:'D'},{pos:38,chord:'G'}]},
+        {lyric:'Fiel a Deus serei, o mundo vencerei,',anchors:[{pos:2,chord:'G'},{pos:22,chord:'C'}]},
+        {lyric:'Jesus vai comigo, não mais temerei.',anchors:[{pos:3,chord:'F'},{pos:13,chord:'C'},{pos:23,chord:'G'},{pos:32,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   525 — VENCENDO VEM JESUS
+========================= */
+
+{
+  id:'525-harpa2',
+  number:'525',
+  title:'VENCENDO VEM JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Já refulge a glória eterna / De Jesus, o Rei dos reis!',anchors:[{pos:5,chord:'Bb'}]},
+        {lyric:'Breve os reinos deste mundo / Seguirão as suas leis!',anchors:[{pos:9,chord:'Eb'},{pos:35,chord:'Bb'}]},
+        {lyric:'Os sinais da sua vinda / Mais se mostram cada vez:',anchors:[{pos:5,chord:'Bb'},{pos:33,chord:'Bb'},{pos:41,chord:'D'},{pos:46,chord:'Gm'}]},
+        {lyric:'Vencendo vem Jesus!',anchors:[{pos:3,chord:'Eb'},{pos:9,chord:'Bb/F'},{pos:14,chord:'F'},{pos:16,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Glória! glória! Aleluia!',anchors:[{pos:1,chord:'Bb'}]},
+        {lyric:'Glória! glória! Aleluia!',anchors:[{pos:1,chord:'Eb'},{pos:18,chord:'Bb'}]},
+        {lyric:'Glória! glória! Aleluia!',anchors:[{pos:1,chord:'Bb'},{pos:19,chord:'Bb'},{pos:22,chord:'Gm'}]},
+        {lyric:'Vencendo vem Jesus!',anchors:[{pos:0,chord:'Gm'},{pos:3,chord:'Eb'},{pos:9,chord:'Bb/F'},{pos:14,chord:'F'},{pos:16,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'O clarim que chama os crentes / A batalha já soou:',anchors:[{pos:5,chord:'Bb'}]},
+        {lyric:'Cristo, à frente do seu povo, / Multidões já conquistou.',anchors:[{pos:10,chord:'Eb'},{pos:37,chord:'Bb'}]},
+        {lyric:'O inimigo, em retirada, / Seu furor já demonstrou:',anchors:[{pos:5,chord:'Bb'},{pos:32,chord:'Bb'},{pos:40,chord:'D'},{pos:46,chord:'Gm'}]},
+        {lyric:'Vencendo vem Jesus!',anchors:[{pos:3,chord:'Eb'},{pos:9,chord:'Bb/F'},{pos:14,chord:'F'},{pos:16,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Eis que em glória refulgente / Sobre as nuvens descerá,',anchors:[{pos:11,chord:'Bb'}]},
+        {lyric:'E as nações e os reis da terra / Com poder governará.',anchors:[{pos:7,chord:'Eb'},{pos:39,chord:'Bb'}]},
+        {lyric:'Sim, em paz e santidade / Toda a terra regerá:',anchors:[{pos:8,chord:'Bb'},{pos:32,chord:'Bb'},{pos:39,chord:'D'},{pos:42,chord:'Gm'}]},
+        {lyric:'Vencendo vem Jesus!',anchors:[{pos:3,chord:'Eb'},{pos:9,chord:'Bb/F'},{pos:14,chord:'F'},{pos:16,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'E por fim entronizado / As nações irá julgar:',anchors:[{pos:6,chord:'Bb'}]},
+        {lyric:'Todos, grandes e pequenos, / O Juiz hão de encarar.',anchors:[{pos:8,chord:'Eb'},{pos:32,chord:'Bb'}]},
+        {lyric:'E os remidos triunfantes, / Lá no Céu irão cantar:',anchors:[{pos:7,chord:'Bb'},{pos:35,chord:'Bb'},{pos:40,chord:'D'},{pos:46,chord:'Gm'}]},
+        {lyric:'"Venceu o Rei Jesus!"',anchors:[{pos:5,chord:'Eb'},{pos:9,chord:'Bb/F'},{pos:15,chord:'F'},{pos:17,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Glória! glória! Aleluia!',anchors:[{pos:1,chord:'Bb'}]},
+        {lyric:'Glória! glória! Aleluia!',anchors:[{pos:1,chord:'Eb'},{pos:18,chord:'Bb'}]},
+        {lyric:'Glória! glória! Aleluia!',anchors:[{pos:1,chord:'Bb'},{pos:18,chord:'Bb'},{pos:21,chord:'Gm'}]},
+        {lyric:'Venceu o Rei Jesus!',anchors:[{pos:0,chord:'Gm'},{pos:3,chord:'Eb'},{pos:8,chord:'Bb/F'},{pos:14,chord:'F'},{pos:16,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   526 — GRANDIOSO ÉS TU
+========================= */
+
+{
+  id:'526-harpa2',
+  number:'526',
+  title:'GRANDIOSO ÉS TU',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Senhor, meu Deus, quando eu, maravilhado,',anchors:[{pos:13,chord:'Bb'},{pos:36,chord:'Eb'}]},
+        {lyric:'Contemplo a tua imensa criação,',anchors:[{pos:13,chord:'F'},{pos:27,chord:'Bb'}]},
+        {lyric:'A terra e o mar e o céu todo estrelado,',anchors:[{pos:13,chord:'Bb'},{pos:34,chord:'Eb'}]},
+        {lyric:'Me vêm falar da tua perfeição.',anchors:[{pos:10,chord:'F'},{pos:26,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Então minh’alma canta a ti, Senhor:',anchors:[{pos:10,chord:'Bb'},{pos:16,chord:'Eb'},{pos:31,chord:'Bb'}]},
+        {lyric:'“Grandioso és Tu! - grandioso és Tu!”',anchors:[{pos:14,chord:'F'},{pos:33,chord:'Bb'}]},
+        {lyric:'Então minh’alma canta a ti, Senhor:',anchors:[{pos:10,chord:'Bb'},{pos:16,chord:'Eb'},{pos:31,chord:'Bb'}]},
+        {lyric:'“Grandioso és Tu! - grandioso és Tu!”',anchors:[{pos:13,chord:'Cm'},{pos:26,chord:'F'},{pos:33,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Quando as estrelas, tão de mim distantes,',anchors:[{pos:12,chord:'Bb'},{pos:34,chord:'Eb'}]},
+        {lyric:'Vejo a brilhar com vívido esplendor,',anchors:[{pos:11,chord:'F'},{pos:33,chord:'Bb'}]},
+        {lyric:'Relembro, oh! Deus, as glórias cintilantes,',anchors:[{pos:15,chord:'Bb'},{pos:36,chord:'Eb'}]},
+        {lyric:'Que meu Jesus deixou, por meu amor!',anchors:[{pos:10,chord:'F'},{pos:32,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Olho as florestas murmurando ao vento,',anchors:[{pos:11,chord:'Bb'},{pos:32,chord:'Eb'}]},
+        {lyric:'E, ao ver que Tu plantaste cada pé,',anchors:[{pos:14,chord:'F'},{pos:32,chord:'Bb'}]},
+        {lyric:'Recordo a cruz, o lenho tão cruento,',anchors:[{pos:11,chord:'Bb'},{pos:31,chord:'Eb'}]},
+        {lyric:'E no teu Filho afirmo a minha fé.',anchors:[{pos:10,chord:'F'},{pos:29,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'E quando penso que Tu não poupaste,',anchors:[{pos:9,chord:'Bb'},{pos:29,chord:'Eb'}]},
+        {lyric:'Teu Filho amado por amor de mim,',anchors:[{pos:12,chord:'F'},{pos:29,chord:'Bb'}]},
+        {lyric:'Meu coração, que nele Tu ganhaste,',anchors:[{pos:8,chord:'Bb'},{pos:28,chord:'Eb'}]},
+        {lyric:'Transborda, oh! Pai, de amor que não tem fim!',anchors:[{pos:17,chord:'F'},{pos:41,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'5ª estrofe',
+      lines:[
+        {lyric:'E quando Cristo, o amado meu, voltando,',anchors:[{pos:10,chord:'Bb'},{pos:33,chord:'Eb'}]},
+        {lyric:'Vier dos céus o povo seu buscar,',anchors:[{pos:10,chord:'F'},{pos:28,chord:'Bb'}]},
+        {lyric:'No lar eterno quero, jubilando,',anchors:[{pos:8,chord:'Bb'},{pos:25,chord:'Eb'}]},
+        {lyric:'A tua santa face contemplar.',anchors:[{pos:6,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   541 — CALVÁRIO, REVELAÇÃO DE AMOR
+========================= */
+
+{
+  id:'541-harpa2',
+  number:'541',
+  title:'CALVÁRIO, REVELAÇÃO DE AMOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'No Calvário contemplamos / Nosso meigo Salvador!',anchors:[{pos:6,chord:'F'},{pos:34,chord:'F'},{pos:45,chord:'D'}]},
+        {lyric:'- Oh! revelação de amor! / - O mistério há tanto oculto,',anchors:[{pos:2,chord:'Gm'},{pos:9,chord:'C'},{pos:21,chord:'F'},{pos:35,chord:'F'}]},
+        {lyric:'Deus em Cristo revelou! / - Oh! revelação de amor!',anchors:[{pos:9,chord:'F'},{pos:20,chord:'D'},{pos:28,chord:'Gm'},{pos:35,chord:'C'},{pos:47,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Calvário! - Calvário!',anchors:[{pos:4,chord:'F'}]},
+        {lyric:'- Oh! grande dor!',anchors:[{pos:2,chord:'C'},{pos:14,chord:'F'}]},
+        {lyric:'Calvário! - Calvário!',anchors:[{pos:4,chord:'F'}]},
+        {lyric:'- Oh! revelação de amor!',anchors:[{pos:2,chord:'Gm'},{pos:9,chord:'C'},{pos:21,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Deus amou a este mundo / E seu Filho ofereceu.',anchors:[{pos:7,chord:'F'},{pos:32,chord:'F'},{pos:43,chord:'D'}]},
+        {lyric:'- Oh! revelação de amor! / - O Senhor, na cruz morrendo,',anchors:[{pos:2,chord:'Gm'},{pos:9,chord:'C'},{pos:21,chord:'F'},{pos:35,chord:'F'}]},
+        {lyric:'De nós se compadeceu! / - Oh! revelação de amor!',anchors:[{pos:7,chord:'F'},{pos:18,chord:'D'},{pos:26,chord:'Gm'},{pos:33,chord:'C'},{pos:45,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Deus, o Pai, olhou o Calvário / E seu Filho abandonou!',anchors:[{pos:9,chord:'F'},{pos:38,chord:'F'},{pos:51,chord:'D'}]},
+        {lyric:'- Oh! revelação de amor! / - Mas sofrendo este abandono,',anchors:[{pos:2,chord:'Gm'},{pos:9,chord:'C'},{pos:21,chord:'F'},{pos:37,chord:'F'}]},
+        {lyric:'Cristo deu-nos seu perdão! / - Oh! revelação de amor!',anchors:[{pos:8,chord:'F'},{pos:23,chord:'D'},{pos:31,chord:'Gm'},{pos:38,chord:'C'},{pos:50,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   545 — PORQUE ELE VIVE
+========================= */
+
+{
+  id:'545-harpa2',
+  number:'545',
+  title:'PORQUE ELE VIVE',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Deus enviou seu Filho amado / Pra perdoar, pra me salvar.',anchors:[{pos:9,chord:'Ab'},{pos:23,chord:'Db'},{pos:39,chord:'Ab'},{pos:52,chord:'Bbm'}]},
+        {lyric:'Na cruz morreu por meu pecado, / Mas ressurgiu e vivo com o Pai está.',anchors:[{pos:0,chord:'Eb'},{pos:12,chord:'Ab'},{pos:25,chord:'Db'},{pos:43,chord:'Ab'},{pos:54,chord:'Eb'},{pos:66,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Porque Ele vive, posso crer no amanhã.',anchors:[{pos:11,chord:'Ab'},{pos:30,chord:'Db'}]},
+        {lyric:'Porque Ele vive, temor não há.',anchors:[{pos:11,chord:'Ab'},{pos:26,chord:'Bbm'}]},
+        {lyric:'    Mas eu bem sei, eu sei, que a minha vida',anchors:[{pos:0,chord:'Eb'},{pos:23,chord:'Ab'},{pos:40,chord:'Db'}]},
+        {lyric:'Está nas mãos de meu Jesus, que vivo está.',anchors:[{pos:10,chord:'Ab'},{pos:24,chord:'Eb'},{pos:39,chord:'Ab'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'E quando, enfim, chegar a hora / Em que a morte enfrentarei,',anchors:[{pos:12,chord:'Ab'},{pos:26,chord:'Db'},{pos:42,chord:'Ab'},{pos:55,chord:'Bbm'}]},
+        {lyric:'Sem medo, então, terei vitória: / Irei à Glória, ao meu Jesus que vivo está.',anchors:[{pos:0,chord:'Eb'},{pos:13,chord:'Ab'},{pos:24,chord:'Db'},{pos:41,chord:'Ab'},{pos:59,chord:'Eb'},{pos:73,chord:'Ab'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   559 — BÍBLIA SAGRADA
+========================= */
+
+{
+  id:'559-harpa2',
+  number:'559',
+  title:'BÍBLIA SAGRADA',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'      Bíblia Sagrada, / És a Palavra de Deus:',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'F'},{pos:41,chord:'Bb'}]},
+        {lyric:'      És o mapa da jornada / Dos que seguem para o Céu.',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'F'},{pos:28,chord:'F'},{pos:52,chord:'Bb'}]},
+        {lyric:'      És a carta enviada, / Que o Atalaia tem na mão:',anchors:[{pos:0,chord:'Eb'},{pos:27,chord:'Eb'},{pos:50,chord:'Bb'}]},
+        {lyric:'      És as velas da jangada / Dos que levam a salvação.',anchors:[{pos:0,chord:'Bb'},{pos:24,chord:'Eb'},{pos:30,chord:'F'},{pos:52,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Refrão',
+      lines:[
+        {lyric:'      Livro de amor,',anchors:[{pos:16,chord:'Bb'}]},
+        {lyric:'      Livro que nos dá prazer',anchors:[{pos:0,chord:'Bb'},{pos:26,chord:'F'}]},
+        {lyric:'      No Salvador,',anchors:[{pos:15,chord:'F'}]},
+        {lyric:'      No Espírito e no saber.',anchors:[{pos:0,chord:'F'},{pos:25,chord:'Bb'}]},
+        {lyric:'      Livro bendito!',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'      Só em ti pode habitar',anchors:[{pos:0,chord:'Bb'},{pos:24,chord:'Eb'}]},
+        {lyric:'      A Palavra de amor,',anchors:[{pos:0,chord:'Eb'},{pos:21,chord:'Bb'}]},
+        {lyric:'      Que dos lábios do Senhor',anchors:[{pos:0,chord:'Bb'},{pos:28,chord:'F'}]},
+        {lyric:'      Saiu para em ti falar.',anchors:[{pos:0,chord:'F'},{pos:24,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'      Bíblia Sagrada, / És o livro de fulgor,',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'F'},{pos:42,chord:'Bb'}]},
+        {lyric:'      És a jóia rejeitada / Pelo vituperador.',anchors:[{pos:0,chord:'Bb'},{pos:22,chord:'F'},{pos:27,chord:'F'},{pos:42,chord:'Bb'}]},
+        {lyric:'      És o livro para a senda, / Contra o horror da corrupção.',anchors:[{pos:0,chord:'Eb'},{pos:32,chord:'Eb'},{pos:58,chord:'Bb'}]},
+        {lyric:'      És o livro que nos manda / Falar desta salvação.',anchors:[{pos:0,chord:'Bb'},{pos:26,chord:'Eb'},{pos:32,chord:'F'},{pos:50,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Refrão',
+      lines:[
+        {lyric:'      Além do véu,',anchors:[{pos:15,chord:'Bb'}]},
+        {lyric:'      Estás, livro do Senhor,',anchors:[{pos:0,chord:'Bb'},{pos:25,chord:'F'}]},
+        {lyric:'      Livro do Céu,',anchors:[{pos:16,chord:'F'}]},
+        {lyric:'      Que transforma o pecador.',anchors:[{pos:0,chord:'F'},{pos:27,chord:'Bb'}]},
+        {lyric:'      Livro Sagrado!',anchors:[{pos:14,chord:'Bb'}]},
+        {lyric:'      Bem-aventurados são',anchors:[{pos:0,chord:'Bb'},{pos:22,chord:'Eb'}]},
+        {lyric:'      Os que cantam o louvor,',anchors:[{pos:0,chord:'Eb'},{pos:25,chord:'Bb'}]},
+        {lyric:'      Que registras com amor,',anchors:[{pos:0,chord:'Bb'},{pos:26,chord:'F'}]},
+        {lyric:'      Pela nossa salvação.',anchors:[{pos:0,chord:'F'},{pos:22,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'      Bíblia Sagrada, / És a luz do meu Brasil,',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'F'},{pos:43,chord:'Bb'}]},
+        {lyric:'      És a lança e a espada / Deste povo varonil.',anchors:[{pos:0,chord:'Bb'},{pos:24,chord:'F'},{pos:29,chord:'F'},{pos:45,chord:'Bb'}]},
+        {lyric:'      És dos dedos, o brilhante, / És do jardim, a linda flor,',anchors:[{pos:0,chord:'Eb'},{pos:34,chord:'Eb'},{pos:58,chord:'Bb'}]},
+        {lyric:'      És a luz mais radiante / Que nos mostra o Salvador.',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'Eb'},{pos:30,chord:'F'},{pos:53,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'Refrão',
+      lines:[
+        {lyric:'      Tu vens de Deus,',anchors:[{pos:18,chord:'Bb'}]},
+        {lyric:'      Livro santo de Jesus.',anchors:[{pos:0,chord:'Bb'},{pos:24,chord:'F'}]},
+        {lyric:'      Dos altos céus,',anchors:[{pos:0,chord:'F'}]},
+        {lyric:'      Revelaste a nós a Cruz.',anchors:[{pos:0,chord:'F'},{pos:25,chord:'Bb'}]},
+        {lyric:'      Livro que fala',anchors:[{pos:0,chord:'Bb'}]},
+        {lyric:'      Do poder do Salvador,',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'Eb'}]},
+        {lyric:'      Livro que nos revelou',anchors:[{pos:0,chord:'Eb'},{pos:24,chord:'Bb'}]},
+        {lyric:'      Como Deus a nós amou,',anchors:[{pos:0,chord:'Bb'},{pos:24,chord:'F'}]},
+        {lyric:'      És a voz do Redentor.',anchors:[{pos:0,chord:'F'},{pos:23,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   564 — CONTA AS BÊNÇÃOS
+========================= */
+
+{
+  id:'564-harpa2',
+  number:'564',
+  title:'CONTA AS BÊNÇÃOS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Se da vida as vagas procelosas são,',anchors:[{pos:0,chord:'Eb'},{pos:25,chord:'Bb'}]},
+        {lyric:'Se, com desalento, julgas tudo vão,',anchors:[{pos:0,chord:'Bb'},{pos:26,chord:'Eb'}]},
+        {lyric:'Conta as muitas bênçãos, dize-as duma vez,',anchors:[{pos:1,chord:'Eb'},{pos:33,chord:'Bb'}]},
+        {lyric:'E verás, surpreso, quanto Deus já fez!',anchors:[{pos:0,chord:'Bb'},{pos:35,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Conta as bênçãos! Dize quantas são,',anchors:[{pos:1,chord:'Eb'},{pos:24,chord:'Bb'}]},
+        {lyric:'Recebidas da divina mão!',anchors:[{pos:0,chord:'Bb'},{pos:15,chord:'Eb'}]},
+        {lyric:'Vem dizê-las, todas duma vez.',anchors:[{pos:1,chord:'Eb'},{pos:5,chord:'Ab'},{pos:14,chord:'Bb'},{pos:24,chord:'Eb'}]},
+        {lyric:'E verás, surpreso, quanto Deus já fez!',anchors:[{pos:0,chord:'Eb'},{pos:12,chord:'Ab'},{pos:26,chord:'Bb'},{pos:34,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Tens acaso mágoas? Triste é teu lidar?',anchors:[{pos:1,chord:'Eb'},{pos:28,chord:'Bb'}]},
+        {lyric:'E a cruz pesada, que tens de levar?',anchors:[{pos:0,chord:'Bb'},{pos:26,chord:'Eb'}]},
+        {lyric:'Conta as muitas bênçãos, não duvidarás,',anchors:[{pos:0,chord:'Eb'},{pos:31,chord:'Bb'}]},
+        {lyric:'E em canto alegre os dias passarás.',anchors:[{pos:0,chord:'Bb'},{pos:31,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Quando vires outros com seu ouro e bens,',anchors:[{pos:1,chord:'Eb'},{pos:28,chord:'Bb'}]},
+        {lyric:'Lembra que tesouros prometidos tens!',anchors:[{pos:1,chord:'Bb'},{pos:24,chord:'Eb'}]},
+        {lyric:'Nunca os bens da terra poderão comprar',anchors:[{pos:1,chord:'Eb'},{pos:27,chord:'Bb'}]},
+        {lyric:'A mansão celeste que vais habitar.',anchors:[{pos:0,chord:'Bb'},{pos:30,chord:'Eb'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Seja o conflito fraco ou forte aqui,',anchors:[{pos:0,chord:'Eb'},{pos:25,chord:'Bb'}]},
+        {lyric:'Não te desanimes: Deus será por ti,',anchors:[{pos:0,chord:'Bb'},{pos:25,chord:'Eb'}]},
+        {lyric:'Seu divino auxílio, minorando o mal,',anchors:[{pos:1,chord:'Eb'},{pos:24,chord:'Bb'}]},
+        {lyric:'Te dará consolo, e galardão final.',anchors:[{pos:0,chord:'Bb'},{pos:30,chord:'Eb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   577 — EM FERVENTE ORAÇÃO
+========================= */
+
+{
+  id:'577-harpa2',
+  number:'577',
+  title:'EM FERVENTE ORAÇÃO',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Em fervente oração, vem o teu coração,',anchors:[{pos:7,chord:'F'}]},
+        {lyric:'Na presença de Deus derramar!',anchors:[{pos:6,chord:'C'},{pos:26,chord:'F'}]},
+        {lyric:'Mas só podes fruir o que estás a pedir,',anchors:[{pos:8,chord:'F'}]},
+        {lyric:'Quando tudo deixares no Altar.',anchors:[{pos:8,chord:'C'},{pos:27,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Quando tudo perante o Senhor estiver,',anchors:[{pos:7,chord:'Bb'},{pos:26,chord:'F'}]},
+        {lyric:'E todo o teu ser Ele controlar,',anchors:[{pos:2,chord:'Bb'},{pos:14,chord:'G'},{pos:22,chord:'C'}]},
+        {lyric:'Só, então, hás de ver que o Senhor tem poder,',anchors:[{pos:7,chord:'F'}]},
+        {lyric:'Quando tudo deixares no Altar.',anchors:[{pos:7,chord:'C'},{pos:27,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Maravilhas de amor te fará o Senhor,',anchors:[{pos:4,chord:'F'}]},
+        {lyric:'Atendendo à oração que aceitar.',anchors:[{pos:5,chord:'C'},{pos:27,chord:'F'}]},
+        {lyric:'Seu imenso poder, te virá socorrer,',anchors:[{pos:6,chord:'F'}]},
+        {lyric:'Quando tudo deixares no Altar.',anchors:[{pos:7,chord:'C'},{pos:26,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Se orares, porém, sem o teu coração,',anchors:[{pos:5,chord:'F'}]},
+        {lyric:'Ter a paz que o Senhor pode dar,',anchors:[{pos:7,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Foi por Deus não sentir que tua alma se abriu,',anchors:[{pos:9,chord:'F'}]},
+        {lyric:'Tudo, tudo, deixando no Altar.',anchors:[{pos:7,chord:'C'},{pos:27,chord:'F'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   578 — SOSSEGAI!
+========================= */
+
+{
+  id:'578-harpa2',
+  number:'578',
+  title:'SOSSEGAI!',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:0,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'— Ó Mestre! O mar se revolta:',anchors:[{pos:2,chord:'C'},{pos:23,chord:'F'}]},
+        {lyric:'As ondas nos dão pavor:',anchors:[{pos:3,chord:'G'},{pos:20,chord:'C'}]},
+        {lyric:'O céu se reveste de trevas:',anchors:[{pos:3,chord:'C'},{pos:21,chord:'F'}]},
+        {lyric:'Não temos um Salvador!',anchors:[{pos:5,chord:'G'},{pos:19,chord:'C'}]},
+        {lyric:'Não se te dá que morramos?',anchors:[{pos:1,chord:'C'},{pos:9,chord:'E/B'},{pos:19,chord:'Am'},{pos:23,chord:'G'}]},
+        {lyric:'Podes assim dormir,',anchors:[{pos:0,chord:'Am'},{pos:8,chord:'D'},{pos:16,chord:'G'}]},
+        {lyric:'Se a cada momento nos vemos,',anchors:[{pos:6,chord:'C'},{pos:23,chord:'F'}]},
+        {lyric:'Sim, prestes a submergir?',anchors:[{pos:6,chord:'G'},{pos:22,chord:'C'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'— “As ondas atendem ao meu mandar:',anchors:[{pos:6,chord:'C'},{pos:24,chord:'G'}]},
+        {lyric:'Sossegai!',anchors:[{pos:1,chord:'G'},{pos:6,chord:'C'}]},
+        {lyric:'Seja o encapelado mar',anchors:[{pos:1,chord:'C'},{pos:13,chord:'G'}]},
+        {lyric:'A ira dos homens, o gênio do mal:',anchors:[{pos:1,chord:'C7'},{pos:21,chord:'F'}]},
+        {lyric:'Tais águas não podem a nau tragar,',anchors:[{pos:4,chord:'G'},{pos:16,chord:'E'},{pos:23,chord:'Am'}]},
+        {lyric:'Que leva o Senhor, Rei do Céu e mar,',anchors:[{pos:4,chord:'G'},{pos:27,chord:'C'}]},
+        {lyric:'Pois todos ouvem o meu mandar:',anchors:[{pos:6,chord:'C'}]},
+        {lyric:'Sossegai! — sossegai!',anchors:[{pos:1,chord:'G'},{pos:13,chord:'C'}]},
+        {lyric:'Convosco estou para vos salvar:',anchors:[{pos:3,chord:'C'}]},
+        {lyric:'Sim, sossegai!”',anchors:[{pos:1,chord:'G'},{pos:11,chord:'C'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'— Mestre, na minha tristeza',anchors:[{pos:3,chord:'C'},{pos:23,chord:'F'}]},
+        {lyric:'Estou quase a sucumbir:',anchors:[{pos:2,chord:'G'},{pos:20,chord:'C'}]},
+        {lyric:'A dor que perturba minha alma,',anchors:[{pos:3,chord:'C'},{pos:25,chord:'F'}]},
+        {lyric:'Oh! Peço-te, vem banir!',anchors:[{pos:5,chord:'G'},{pos:19,chord:'C'}]},
+        {lyric:'De ondas do mal que me encobrem,',anchors:[{pos:2,chord:'C'},{pos:12,chord:'E/B'},{pos:25,chord:'Am'},{pos:29,chord:'G'}]},
+        {lyric:'Quem me fará sair?',anchors:[{pos:1,chord:'Am'},{pos:8,chord:'D'},{pos:15,chord:'G'}]},
+        {lyric:'Pereço, sem ti, oh! meu Mestre!',anchors:[{pos:3,chord:'C'},{pos:25,chord:'F'}]},
+        {lyric:'Vem logo, vem me acudir!',anchors:[{pos:4,chord:'G'},{pos:21,chord:'C'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'— Mestre, chegou a bonança,',anchors:[{pos:3,chord:'C'},{pos:22,chord:'F'}]},
+        {lyric:'Em paz eis o céu e o mar!',anchors:[{pos:4,chord:'G'},{pos:22,chord:'C'}]},
+        {lyric:'O meu coração goza calma',anchors:[{pos:1,chord:'C'},{pos:20,chord:'F'}]},
+        {lyric:'Que não poderá findar.',anchors:[{pos:5,chord:'G'},{pos:19,chord:'C'}]},
+        {lyric:'Fica comigo, oh! meu Mestre,',anchors:[{pos:1,chord:'C'},{pos:7,chord:'E/B'},{pos:21,chord:'Am'},{pos:25,chord:'G'}]},
+        {lyric:'Dono da Terra e Céu,',anchors:[{pos:0,chord:'Am'},{pos:9,chord:'D'},{pos:17,chord:'G'}]},
+        {lyric:'E assim chegarei bem seguro',anchors:[{pos:4,chord:'C'},{pos:24,chord:'F'}]},
+        {lyric:'Ao porto, destino meu.',anchors:[{pos:4,chord:'G'},{pos:19,chord:'C'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   597 — GRAÇAS DOU
+========================= */
+
+{
+  id:'597-harpa2',
+  number:'597',
+  title:'GRAÇAS DOU',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Graças dou por esta vida: / pelo bem que revelou.',anchors:[{pos:7,chord:'Bb'},{pos:21,chord:'F'},{pos:45,chord:'Bb'}]},
+        {lyric:'Graças dou pelo futuro, / e por tudo que passou.',anchors:[{pos:8,chord:'Bb'},{pos:18,chord:'Eb'},{pos:33,chord:'F'},{pos:44,chord:'Bb'}]},
+        {lyric:'Pelas bênçãos derramadas, / pela dor, pela aflição,',anchors:[{pos:7,chord:'Eb'},{pos:19,chord:'Bb'},{pos:48,chord:'F'}]},
+        {lyric:'Pela graça revelada! / graças dou pelo perdão.',anchors:[{pos:5,chord:'Bb'},{pos:14,chord:'Eb'},{pos:31,chord:'F'},{pos:43,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Graças pelo azul celeste e',anchors:[{pos:7,chord:'Bb'},{pos:20,chord:'F'}]},
+        {lyric:'por nuvens que há também,',anchors:[{pos:21,chord:'Bb'}]},
+        {lyric:'Pelas rosas do caminho,',anchors:[{pos:6,chord:'Bb'},{pos:17,chord:'Eb'}]},
+        {lyric:'por espinhos que elas têm,',anchors:[{pos:7,chord:'F'},{pos:22,chord:'Bb'}]},
+        {lyric:'Pela escuridão da noite, / pela estrela que brilhou,',anchors:[{pos:7,chord:'Eb'},{pos:18,chord:'Bb'},{pos:49,chord:'F'}]},
+        {lyric:'Pela prece respondida, / pelo sonho que falhou.',anchors:[{pos:5,chord:'Bb'},{pos:17,chord:'Eb'},{pos:31,chord:'F'},{pos:44,chord:'Bb'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Pela cruz e o sofrimento / e por toda provação,',anchors:[{pos:6,chord:'Bb'},{pos:20,chord:'F'},{pos:44,chord:'Bb'}]},
+        {lyric:'Pelo amor que é sem medida, / pela paz no coração,',anchors:[{pos:7,chord:'Bb'},{pos:22,chord:'Eb'},{pos:36,chord:'F'},{pos:46,chord:'Bb'}]},
+        {lyric:'Pela lágrima vertida, / pelo alívio que é sem par.',anchors:[{pos:5,chord:'Eb'},{pos:16,chord:'Bb'},{pos:47,chord:'F'}]},
+        {lyric:'Pelo dom da eterna vida,',anchors:[{pos:5,chord:'Bb'},{pos:19,chord:'Eb'}]},
+        {lyric:'sempre graças hei de dar!',anchors:[{pos:8,chord:'F'},{pos:21,chord:'Bb'}]}
+      ]
+    }
+  ]
+}
+,
+/* =========================
+   609 — VITÓRIA DEUS DARÁ A MIM
+========================= */
+
+{
+  id:'609-harpa2',
+  number:'609',
+  title:'VITÓRIA DEUS DARÁ A MIM',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Vitória Deus dará a mim, eu sei, ',anchors:[{pos:9,chord:'F'},{pos:21,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Vitória Deus dará a mim, eu sei.',anchors:[{pos:9,chord:'F'},{pos:21,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Se eu andar em plena luz, / Confiar só em Jesus,',anchors:[{pos:8,chord:'Bb'},{pos:33,chord:'F'}]},
+        {lyric:'Vitória Deus dará a mim, eu sei.',anchors:[{pos:8,chord:'F/C'},{pos:21,chord:'C'},{pos:29,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Vitória Deus dará a mim, eu sei, ',anchors:[{pos:9,chord:'F'},{pos:21,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Vitória Deus dará a mim, eu sei.',anchors:[{pos:9,chord:'F'},{pos:21,chord:'C'},{pos:29,chord:'F'}]},
+        {lyric:'Se eu andar em plena luz, / Confiar só em Jesus,',anchors:[{pos:8,chord:'Bb'},{pos:33,chord:'F'}]},
+        {lyric:'Vitória Deus dará a mim, eu sei.',anchors:[{pos:8,chord:'F/C'},{pos:21,chord:'C'},{pos:29,chord:'F'}]}
+      ]
+    }
+  ]
+}
+
+];
+

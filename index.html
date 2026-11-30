@@ -1165,6 +1165,11 @@ body.rolagem-ativa #currentSongLabel .tone-memory-check {
   display: none;
 }
 
+                                                      /* Esconde modo-harpa durante a rolagem */
+body.rolagem-ativa #currentSongLabel .arrangement-switch {
+  display: none !important;
+}
+
 /* Barra superior durante a rolagem */
 header.topbar {
   transition: opacity .4s ease;
@@ -1989,11 +1994,6 @@ body.sequence-active .tone-pill{
   transform:none;
 }
 
-#down,
-#up{
-  display:none !important;
-}
-
 /* Destaque do tom original na lista de tons */
 .sequence-tone option.original-tone-option{
   color: #c62828 !important;
@@ -2121,7 +2121,7 @@ body.sequence-active .tone-pill{
   box-shadow:0 0 0 2px rgba(184,135,81,.15);
 }
 
-/* BOTÕES PRO E SIMP — GHOST COM PALETA DO TOM */
+/* BOTÕES H1 / H2 / PRO — GHOST COM PALETA DO TOM */
 .arrangement-switch{
   display:flex;
   align-items:center;
@@ -2330,7 +2330,7 @@ body.sequence-active .tone-pill{
   <button class="action" id="reset" title="Tom original">↺</button>
   
   <div class="tone-pill">
-    Tom atual
+    
     <strong id="currentTone">Bb</strong>
   </div>
 
@@ -2458,11 +2458,38 @@ body.sequence-active .tone-pill{
 </div>
 </aside>
 <main id="score" class="score"><div id="song"></div></main>
-<script src="js/musicas.js"></script>
+<script src="js/harpas/harpa-1.js"></script>
+<script src="js/harpas/harpa-2.js"></script>
+<script src="js/harpas/harpa-pro.js"></script>
+
 <script src="js/acordes-piano.js"></script>
 <script src="js/acordes-violao.js"></script>
 
 <script>
+const songs = window.HARPA_SONGS_H1;
+const songsH2 = window.HARPA_SONGS_H2;
+const songsPro = window.HARPA_SONGS_PRO;
+
+// Dá chaves internas únicas aos registros que têm IDs repetidos.
+function prepareSongCollection(collection){
+  const idCounts=new Map();
+  const occurrenceCounts=new Map();
+  collection.forEach(song=>{
+    const sourceId=String(song.id);
+    const variantKey=`${String(song.number)}::${String(song.title).trim().toLocaleLowerCase('pt-BR')}`;
+    const occurrence=occurrenceCounts.get(variantKey)||0;
+    occurrenceCounts.set(variantKey,occurrence+1);
+    song._sourceId=sourceId;
+    song._arrangementOccurrence=occurrence;
+    const duplicateCount=idCounts.get(sourceId)||0;
+    idCounts.set(sourceId,duplicateCount+1);
+    if(duplicateCount>0) song.id=`${sourceId}--dup${duplicateCount+1}`;
+  });
+}
+prepareSongCollection(songs);
+prepareSongCollection(songsH2);
+prepareSongCollection(songsPro);
+
 const chromatic=[{name:'C'},{name:'Db'},{name:'D'},{name:'Eb'},{name:'E'},{name:'F'},{name:'Gb'},{name:'G'},{name:'Ab'},{name:'A'},{name:'Bb'},{name:'B'}];
 
 /*
@@ -2504,8 +2531,84 @@ function getHalfDownIndex(song){
   return semitones.includes(i)?(i+11)%12:i;
 }
 
+// Localiza uma música em qualquer uma das três coleções.
+// Versões provisórias (-prov) não são consideradas disponíveis.
+function findSongById(songId){
+  const id=String(songId);
+
+  const songH1=songs.find(s=>String(s.id)===id);
+  if(songH1)return songH1;
+
+  const songH2=songsH2.find(s=>String(s.id)===id);
+  if(songH2 && String(songH2.category||'').trim()==='Harpa Cristã 2')return songH2;
+
+  return songsPro.find(s=>
+    String(s.id)===id &&
+    String(s._sourceId||s.id).endsWith('-pro') &&
+    String(s.category||'').trim()==='Harpa Cristã Pro'
+  ) || null;
+}
+
+// Encontra a edição correspondente pelo número e título, não apenas pelo ID.
+function findArrangementSong(song, arrangement){
+  if(!song)return null;
+
+  const number=String(song.number ?? '');
+  const title=String(song.title ?? '').trim().toLocaleLowerCase('pt-BR');
+  const occurrence=Number(song._arrangementOccurrence)||0;
+  let source=[];
+  let expectedId='';
+  let expectedCategory='';
+
+  if(arrangement==='H1'){
+    source=songs;
+    expectedId=number;
+    expectedCategory='Harpa Cristã';
+  }else if(arrangement==='H2'){
+    source=songsH2;
+    expectedId=`${number}-harpa2`;
+    expectedCategory='Harpa Cristã 2';
+  }else if(arrangement==='PRO'){
+    source=songsPro;
+    expectedId=`${number}-pro`;
+    expectedCategory='Harpa Cristã Pro';
+  }else{
+    return null;
+  }
+
+  return source.find(candidate=>
+    String(candidate._sourceId||candidate.id)===expectedId &&
+    String(candidate.number ?? '')===number &&
+    String(candidate.title ?? '').trim().toLocaleLowerCase('pt-BR')===title &&
+    (Number(candidate._arrangementOccurrence)||0)===occurrence &&
+    String(candidate.category ?? '').trim()===expectedCategory
+  ) || null;
+}
+
+function getArrangementButtonsHtml(song){
+  const category=String(song?.category || '').trim();
+  if(!['Harpa Cristã','Harpa Cristã 2','Harpa Cristã Pro'].includes(category))return '';
+
+  const options=[
+    {key:'H1',label:'H1',title:'Harpa 1'},
+    {key:'H2',label:'H2',title:'Harpa 2'},
+    {key:'PRO',label:'PRO',title:'Versão profissional'}
+  ];
+
+  const buttons=options.map(option=>{
+    const target=findArrangementSong(song,option.key);
+    const active=!!target && String(target.id)===String(song.id);
+    const disabled=!target;
+    return `<button type="button" data-arrangement="${target ? target.id : ''}"
+      class="${active ? 'active' : ''}" title="${option.title}"
+      aria-pressed="${active ? 'true' : 'false'}" ${disabled ? 'disabled' : ''}>${option.label}</button>`;
+  }).join('');
+
+  return `<div class="arrangement-switch">${buttons}</div>`;
+}
+
 function getSongStartIndex(songId){
-  const song=songs.find(s=>s.id===songId)||songs[0];
+  const song=findSongById(songId)||songs[0];
   const saved=loadToneMemory(songId);
 
   if(saved!==null)return saved;
@@ -2516,6 +2619,10 @@ function getSongStartIndex(songId){
 }
 
 let currentSongId=localStorage.getItem('harpa_current_song')||'001'; // MEMORIZA HINO ABERTO //
+if(!findSongById(currentSongId)){
+  currentSongId='001';
+  localStorage.setItem('harpa_current_song',currentSongId);
+}
 let currentIndex=getSongStartIndex(currentSongId);
 let sectionsHidden = true;
  // getSongCategory(songs.find(s => s.id === currentSongId) || songs[0]) !== 'Louvor';  (FUNÇÃO INVERTER HIDEM DESATIVADA)
@@ -3524,7 +3631,7 @@ document.getElementById('autoScrollPanel').addEventListener('pointerdown',()=>{
 
 });
 
-function getCurrentSong(){return songs.find(s=>s.id===currentSongId)||songs[0]}
+function getCurrentSong(){return findSongById(currentSongId)||songs[0]}
 
 /* ACORDES PIANO EM JS SEPARADO  */
 
@@ -3897,9 +4004,7 @@ function renderSequence(){
 
   musicSequence.forEach((entry,index)=>{
 
-    const song = songs.find(
-      s => String(s.id) === String(entry.id)
-    );
+    const song = findSongById(entry.id);
 
     if(!song) return;
 
@@ -4538,7 +4643,7 @@ function openLouvorArrangementEditor(song,sequenceEntry=null){
 }
 
 function saveLouvorRepeatedChord(songId,repeatId,lineIndex,anchorIndex,chord){
-  const song=songs.find(item=>String(item.id)===String(songId));
+  const song=findSongById(songId);
   if(!song || getSongCategory(song)!=='Louvor') return false;
 
   const arrangement=readSavedLouvorArrangement(song);
@@ -4688,16 +4793,7 @@ function render(){
   const delta=currentIndex-s.sourceToneIndex;
   const current=formatSongTone(s,currentIndex);
   document.getElementById('currentTone').textContent=current;
-  const arrangementButtons = ['001','001-pro'].includes(String(s.id))
-    ? '<div class="arrangement-switch">' +
-        '<button type="button" data-arrangement="001" class="' +
-        (String(s.id)==='001' ? 'active' : '') +
-        '">simp</button>' +
-        '<button type="button" data-arrangement="001-pro" class="' +
-        (String(s.id)==='001-pro' ? 'active' : '') +
-        '">pro</button>' +
-      '</div>'
-    : '';
+  const arrangementButtons=getArrangementButtonsHtml(s);
 
 document.getElementById('currentSongLabel').innerHTML =
   '<strong>' + s.number + ' — ' + s.title + '</strong>' +
@@ -5071,9 +5167,7 @@ function renderSequenceBuilder(){
   list.innerHTML = '';
 
   musicSequence.forEach((entry,index)=>{
-    const song = songs.find(
-      s => String(s.id) === String(entry.id)
-    );
+    const song = findSongById(entry.id);
 
     if(!song) return;
 
@@ -5275,10 +5369,6 @@ if(Array.isArray(songs)){
   });
 }
 
-console.log(
-  songs.filter(s => s.id === '001-pro')
-);
-
 function saveFav(){
   safeSet(
     'harpa_favoritos',
@@ -5382,7 +5472,7 @@ function renderLibrary(){
 // Histórico dos últimos 7 louvores, exibido em Favoritos.
 const historySongs=favoritesOnly
   ? louvorHistory
-      .map(id=>songs.find(s=>String(s.id)===String(id)))
+      .map(id=>findSongById(id))
       .filter(s=>s && isHistorySong(s))
   : [];
 
@@ -5724,9 +5814,8 @@ mostPlayedFilter=document.getElementById('mostPlayedFilter'),
 allSongsFilter=document.getElementById('allSongsFilter');
 
 const ocultarComNotas=[
-  'down',
-  'up',
   'reset',
+  'openRooms',
   'openSequence',
   'toggleKeyboard',
   'toggleViolao',
@@ -5787,7 +5876,7 @@ toggleInline.onclick=()=>{
 
 document.getElementById('toggleSplit').onclick=()=>{
   splitMode=!splitMode;
-  fontScale=splitMode?1.00:.80;
+  fontScale=splitMode?1.10:.80;
   applyFontScale();
   render();
 };
@@ -5866,7 +5955,7 @@ document.getElementById('currentSongLabel').addEventListener('click',e=>{
 
   if(targetId===currentSongId)return;
 
-  const targetSong=songs.find(s=>String(s.id)===String(targetId));
+  const targetSong=findSongById(targetId);
   if(!targetSong)return;
 
   resetAutoScrollForNewSong();
@@ -5938,9 +6027,7 @@ document.getElementById('openSequence').onclick=()=>{
 // Mostra todas as músicas empilhadas na tela.
 document.getElementById('showSequenceBtn').onclick=()=>{
 
-  const validSongs = musicSequence.filter(entry=>
-    songs.some(s=>String(s.id)===String(entry.id))
-  );
+  const validSongs = musicSequence.filter(entry=>findSongById(entry.id));
 
   if(!validSongs.length){
     alert('Adicione pelo menos uma música à sequência.');
