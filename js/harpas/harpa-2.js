@@ -116,7 +116,7 @@ window.HARPA_SONGS_H2 = [
   number:'003',
   title:'PLENA PAZ',
   category:'Harpa Cristã 2',
-  sourceToneIndex:2,
+  sourceToneIndex:7,
   maisTocada:true,
   sections:[
     {
@@ -4375,7 +4375,7 @@ window.HARPA_SONGS_H2 = [
   number:'227',
   title:'DEUS AMOU ESTE MUNDO',
   category:'Harpa Cristã 2',
-  sourceToneIndex:8,
+  sourceToneIndex:3,
   maisTocada:true,
   sections:[
     {
@@ -7055,7 +7055,7 @@ window.HARPA_SONGS_H2 = [
   number:'469',
   title:'AO ESTRUGIR A TROMBETA',
   category:'Harpa Cristã 2',
-  sourceToneIndex:10,
+  sourceToneIndex:3,
   maisTocada:true,
   sections:[
     {
@@ -7164,7 +7164,7 @@ window.HARPA_SONGS_H2 = [
   number:'491',
   title:'HÁ PODER NO SANGUE DE JESUS',
   category:'Harpa Cristã 2',
-  sourceToneIndex:8,
+  sourceToneIndex:10,
   maisTocada:true,
   sections:[
     {
