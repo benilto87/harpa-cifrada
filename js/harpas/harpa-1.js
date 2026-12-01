@@ -1115,42 +1115,42 @@ window.HARPA_SONGS_H1 = [
     {
       label:'1ª estrofe',
       lines:[
-        {lyric:'Saudai o nome de Jesus!',anchors:[{pos:3,chord:'G'},{pos:12,chord:'C'},{pos:15,chord:'D'},{pos:20,chord:'G'}]},
-        {lyric:'Arcanjos, vos prostrai; / Arcanjos, vos prostrai;',anchors:[{pos:2,chord:'D'},{pos:19,chord:'G'},{pos:28,chord:'C'},{pos:36,chord:'D'},{pos:45,chord:'G'}]},
-        {lyric:'Ao Filho do eterno Deus,',anchors:[{pos:3,chord:'G'},{pos:11,chord:'C'},{pos:14,chord:'D'},{pos:20,chord:'G'}]}
-      ]
+      {lyric:'Saudai o nome de Jesus!',anchors:[{pos:4,chord:'G'},{pos:15,chord:'D'},{pos:20,chord:'G'}]},
+      {lyric:'Arcanjos, vos prostrai; / Arcanjos, vos prostrai;',anchors:[{pos:2,chord:'D'},{pos:19,chord:'G'},{pos:28,chord:'C'},{pos:36,chord:'D'},{pos:45,chord:'G'}]},
+      {lyric:'Ao Filho do eterno Deus,',anchors:[{pos:3,chord:'G'},{pos:9,chord:'C'},{pos:14,chord:'D'},{pos:20,chord:'G'}]}
+    ]
     },
     {
       label:'Coro',
       lines:[
-        {lyric:'Com gló-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ória,',anchors:[{pos:4,chord:'C'},{pos:13,chord:'G'},{pos:21,chord:'D'}]},
-        {lyric:'Glória, glória glória, ',anchors:[{pos:1,chord:'C'},{pos:9,chord:'D'},{pos:15,chord:'G'}]},
-        {lyric:'Com gló-ó-ória, coroai!',anchors:[{pos:11,chord:'C'},{pos:16,chord:'D'},{pos:20,chord:'G'}]}
-      ]
+      {lyric:'Com gló-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ória,',anchors:[{pos:4,chord:'C'},{pos:13,chord:'G'},{pos:21,chord:'D'}]},
+      {lyric:'Glória, glória glória, ',anchors:[{pos:1,chord:'C'},{pos:9,chord:'D'},{pos:15,chord:'G'}]},
+      {lyric:'Com gló-ó-ória, coroai!',anchors:[{pos:11,chord:'C'},{pos:16,chord:'D'},{pos:20,chord:'G'}]}
+    ]
     },
     {
       label:'2ª estrofe',
       lines:[
-        {lyric:'Ó escolhida geração',anchors:[{pos:1,chord:'G'},{pos:10,chord:'C'},{pos:13,chord:'D'},{pos:17,chord:'G'}]},
-        {lyric:'Do bom eterno Pai, / Do bom eterno Pai;',anchors:[{pos:3,chord:'D'},{pos:14,chord:'G'},{pos:24,chord:'C'},{pos:29,chord:'D'},{pos:35,chord:'G'}]},
-        {lyric:'Ao grande autor da salvação,',anchors:[{pos:3,chord:'G'},{pos:17,chord:'C'},{pos:20,chord:'D'},{pos:24,chord:'G'}]}
-      ]
+      {lyric:'Ó escolhida geração',anchors:[{pos:1,chord:'G'},{pos:13,chord:'D'},{pos:17,chord:'G'}]},
+      {lyric:'Do bom eterno Pai, / Do bom eterno Pai;',anchors:[{pos:4,chord:'D'},{pos:14,chord:'G'},{pos:25,chord:'C'},{pos:30,chord:'D'},{pos:36,chord:'G'}]},
+      {lyric:'Ao grande autor da salvação,',anchors:[{pos:3,chord:'G'},{pos:13,chord:'C'},{pos:20,chord:'D'},{pos:25,chord:'G'}]}
+    ]
     },
     {
       label:'3ª estrofe',
       lines:[
-        {lyric:'Ó perdoados, cujo amor',anchors:[{pos:2,chord:'G'},{pos:10,chord:'C'},{pos:14,chord:'D'},{pos:20,chord:'G'}]},
-        {lyric:'Bem triunfante vai, / Bem triunfante vai,',anchors:[{pos:4,chord:'D'},{pos:15,chord:'G'},{pos:26,chord:'C'},{pos:31,chord:'D'},{pos:37,chord:'G'}]},
-        {lyric:'Ao Deus Varão, Conquistador,',anchors:[{pos:3,chord:'G'},{pos:17,chord:'C'},{pos:19,chord:'D'},{pos:24,chord:'G'}]}
-      ]
+      {lyric:'Ó perdoados, cujo amor',anchors:[{pos:3,chord:'G'},{pos:14,chord:'D'},{pos:20,chord:'G'}]},
+      {lyric:'Bem triunfante vai, / Bem triunfante vai,',anchors:[{pos:15,chord:'G'},{pos:26,chord:'C'},{pos:31,chord:'D'},{pos:37,chord:'G'}]},
+      {lyric:'Ao Deus Varão, Conquistador, ',anchors:[{pos:3,chord:'G'},{pos:11,chord:'C'},{pos:19,chord:'D'},{pos:25,chord:'G'}]}
+    ]
     },
     {
       label:'4ª estrofe',
       lines:[
-        {lyric:'Ó raças, tribos e nações,',anchors:[{pos:1,chord:'G'},{pos:13,chord:'C'},{pos:16,chord:'D'},{pos:20,chord:'G'}]},
-        {lyric:'Ao Rei dos reis honrai! / Ao Rei dos reis honrai!',anchors:[{pos:3,chord:'D'},{pos:19,chord:'G'},{pos:29,chord:'C'},{pos:37,chord:'D'},{pos:45,chord:'G'}]},
-        {lyric:'A quem quebrou vossos grilhões,',anchors:[{pos:3,chord:'G'},{pos:17,chord:'C'},{pos:20,chord:'D'},{pos:27,chord:'G'}]}
-      ]
+      {lyric:'Ó raças, tribos e nações,',anchors:[{pos:2,chord:'G'},{pos:16,chord:'D'},{pos:22,chord:'G'}]},
+      {lyric:'Ao Rei dos reis honrai! / Ao Rei dos reis honrai!',anchors:[{pos:3,chord:'D'},{pos:19,chord:'G'},{pos:29,chord:'C'},{pos:37,chord:'D'},{pos:45,chord:'G'}]},
+      {lyric:'A quem quebrou vossos grilhões,',anchors:[{pos:3,chord:'G'},{pos:11,chord:'C'},{pos:19,chord:'D'},{pos:27,chord:'G'}]}
+    ]
     }
   ]
 },
@@ -4324,47 +4324,46 @@ window.HARPA_SONGS_H1 = [
   title:'DEUS AMOU ESTE MUNDO',
   category:'Harpa Cristã',
   sourceToneIndex:2,
-  maisTocada:true,
   sections:[
     {
       label:'1ª estrofe',
       lines:[
-        {lyric:'Deus amou de tal maneira',anchors:[{pos:7,chord:'D'},{pos:19,chord:'G'}]},
-        {lyric:'Este mundo sofredor,',anchors:[{pos:6,chord:'A'},{pos:17,chord:'D'}]},
-        {lyric:'Que à humanidade inteira,',anchors:[{pos:8,chord:'D'},{pos:19,chord:'G'}]},
-        {lyric:'Deus Seu Filho para Salvador.',anchors:[{pos:9,chord:'A'},{pos:25,chord:'D'}]}
-      ]
+      {lyric:'Deus amou de tal maneira',anchors:[{pos:7,chord:'D'},{pos:23,chord:'A'}]},
+      {lyric:'Este mundo sofredor,',anchors:[{pos:6,chord:'A'},{pos:17,chord:'D'}]},
+      {lyric:'Que à humanidade inteira,',anchors:[{pos:10,chord:'D'},{pos:24,chord:'A'}]},
+      {lyric:'Deus Seu Filho para Salvador.',anchors:[{pos:9,chord:'A'},{pos:25,chord:'D'}]}
+    ]
     },
     {
       label:'Coro',
       lines:[
-        {lyric:'E agora nunca mais perece',anchors:[{pos:3,chord:'D'}]},
-        {lyric:'O que crê, mais vida eterna tem;',anchors:[{pos:7,chord:'D'}]},
-        {lyric:'Quem em Cristo permanece,',anchors:[{pos:8,chord:'A'},{pos:20,chord:'D'}]},
-        {lyric:'Vai ser coroado além.',anchors:[{pos:9,chord:'E'},{pos:17,chord:'A'}]},
-        {lyric:'O pecado na cruz foi vencido,',anchors:[{pos:4,chord:'D'}]},
-        {lyric:'Podes, pela fé, vencer também;',anchors:[{pos:7,chord:'D'}]},
-        {lyric:'De justiça, ó sê vestido,',anchors:[{pos:5,chord:'A'},{pos:19,chord:'D'}]},
-        {lyric:'E receberás coroa além.',anchors:[{pos:0,chord:'G'},{pos:4,chord:'A'},{pos:20,chord:'D'}]}
-      ]
+      {lyric:'E agora nunca mais perece',anchors:[{pos:3,chord:'D'}]},
+      {lyric:'O que crê, mais vida eterna tem;',anchors:[{pos:7,chord:'Bm'},{pos:31,chord:'D'}]},
+      {lyric:'Quem em Cristo permanece,',anchors:[{pos:8,chord:'A'},{pos:20,chord:'D'}]},
+      {lyric:'Vai ser coroado além.',anchors:[{pos:9,chord:'E'},{pos:17,chord:'A'}]},
+      {lyric:'O pecado na cruz foi vencido,',anchors:[{pos:4,chord:'D'}]},
+      {lyric:'Podes, pela fé, vencer também;',anchors:[{pos:7,chord:'D'}]},
+      {lyric:'De justiça, ó sê vestido,',anchors:[{pos:5,chord:'A'},{pos:19,chord:'D'}]},
+      {lyric:'E receberás coroa além.',anchors:[{pos:0,chord:'G'},{pos:4,chord:'A'},{pos:20,chord:'D'}]}
+    ]
     },
     {
       label:'2ª estrofe',
       lines:[
-        {lyric:'Prisioneiro do pecado,',anchors:[{pos:7,chord:'D'},{pos:17,chord:'G'}]},
-        {lyric:'Vagas sem esperança ter;',anchors:[{pos:6,chord:'A'},{pos:20,chord:'D'}]},
-        {lyric:'Mas Jesus foi enviado,',anchors:[{pos:6,chord:'D'},{pos:17,chord:'G'}]},
-        {lyric:'Para liberdade te trazer.',anchors:[{pos:4,chord:'A'},{pos:21,chord:'D'}]}
-      ]
+      {lyric:'Prisioneiro do pecado,',anchors:[{pos:9,chord:'D'},{pos:21,chord:'A'}]},
+      {lyric:'Vagas sem esperança ter;',anchors:[{pos:6,chord:'A'},{pos:20,chord:'D'}]},
+      {lyric:'Mas Jesus foi enviado,',anchors:[{pos:7,chord:'D'},{pos:21,chord:'A'}]},
+      {lyric:'Para liberdade te trazer.',anchors:[{pos:4,chord:'A'},{pos:21,chord:'D'}]}
+    ]
     },
     {
       label:'3ª estrofe',
       lines:[
-        {lyric:'Tu que vives desviado,',anchors:[{pos:7,chord:'D'},{pos:17,chord:'G'}]},
-        {lyric:'Sem a paz de Deus gozar,',anchors:[{pos:6,chord:'A'},{pos:20,chord:'D'}]},
-        {lyric:'Ouve a voz do Pai amado,',anchors:[{pos:7,chord:'D'},{pos:19,chord:'G'}]},
-        {lyric:'Que te espera para te abraçar.',anchors:[{pos:9,chord:'A'},{pos:26,chord:'D'}]}
-      ]
+      {lyric:'Tu que vives desviado,',anchors:[{pos:9,chord:'D'},{pos:21,chord:'A'}]},
+      {lyric:'Sem a paz de Deus gozar,',anchors:[{pos:6,chord:'A'},{pos:20,chord:'D'}]},
+      {lyric:'Ouve a voz do Pai amado,',anchors:[{pos:8,chord:'D'},{pos:23,chord:'A'}]},
+      {lyric:'Que te espera para te abraçar.',anchors:[{pos:9,chord:'A'},{pos:26,chord:'D'}]}
+    ]
     }
   ]
 },

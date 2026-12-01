@@ -1131,46 +1131,45 @@ window.HARPA_SONGS_H2 = [
     {
       label:'1ª estrofe',
       lines:[
-        {lyric:'Saudai o nome de Jesus!',anchors:[{pos:3,chord:'Ab'},{pos:12,chord:'Db'},{pos:15,chord:'Eb'},{pos:20,chord:'Ab'}]},
-        {lyric:'Arcanjos, vos prostrai; / Arcanjos, vos prostrai;',anchors:[{pos:2,chord:'Eb'},{pos:19,chord:'Ab'},{pos:28,chord:'Db'},{pos:36,chord:'Eb'},{pos:45,chord:'Ab'}]},
-        {lyric:'Ao Filho do eterno Deus,',anchors:[{pos:3,chord:'Ab'},{pos:11,chord:'Db'},{pos:14,chord:'Eb'},{pos:20,chord:'Ab'}]}
-      ]
+      {lyric:'Saudai o nome de Jesus!',anchors:[{pos:4,chord:'Ab'},{pos:15,chord:'Eb'},{pos:20,chord:'Ab'}]},
+      {lyric:'Arcanjos, vos prostrai; / Arcanjos, vos prostrai;',anchors:[{pos:2,chord:'Eb'},{pos:19,chord:'Ab'},{pos:28,chord:'Db'},{pos:36,chord:'Eb'},{pos:45,chord:'Ab'}]},
+      {lyric:'Ao Filho do eterno Deus,',anchors:[{pos:3,chord:'Ab'},{pos:9,chord:'Db'},{pos:14,chord:'Eb'},{pos:20,chord:'Ab'}]}
+    ]
     },
     {
       label:'Coro',
       lines:[
-        {lyric:'Com gló-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ória,',anchors:[{pos:4,chord:'Db'},{pos:13,chord:'Ab'},{pos:21,chord:'Eb'}]},
-        {lyric:'Glória, glória glória, ',anchors:[{pos:1,chord:'Db'},{pos:9,chord:'Eb'},{pos:15,chord:'Ab'}]},
-        {lyric:'Com gló-ó-ória, coroai!',anchors:[{pos:11,chord:'Db'},{pos:16,chord:'Eb'},{pos:20,chord:'Ab'}]}
-      ]
+      {lyric:'Com gló-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ó-ória,',anchors:[{pos:4,chord:'Db'},{pos:13,chord:'Ab'},{pos:21,chord:'Eb'}]},
+      {lyric:'Glória, glória glória, ',anchors:[{pos:1,chord:'Db'},{pos:9,chord:'Eb'},{pos:15,chord:'Ab'}]},
+      {lyric:'Com gló-ó-ória, coroai!',anchors:[{pos:11,chord:'Db'},{pos:16,chord:'Eb'},{pos:20,chord:'Ab'}]}
+    ]
     },
     {
       label:'2ª estrofe',
       lines:[
-        {lyric:'Ó escolhida geração',anchors:[{pos:1,chord:'Ab'},{pos:10,chord:'Db'},{pos:13,chord:'Eb'},{pos:17,chord:'Ab'}]},
-        {lyric:'Do bom eterno Pai, / Do bom eterno Pai;',anchors:[{pos:3,chord:'Eb'},{pos:14,chord:'Ab'},{pos:24,chord:'Db'},{pos:29,chord:'Eb'},{pos:35,chord:'Ab'}]},
-        {lyric:'Ao grande autor da salvação,',anchors:[{pos:3,chord:'Ab'},{pos:17,chord:'Db'},{pos:20,chord:'Eb'},{pos:24,chord:'Ab'}]}
-      ]
+      {lyric:'Ó escolhida geração',anchors:[{pos:1,chord:'Ab'},{pos:13,chord:'Eb'},{pos:17,chord:'Ab'}]},
+      {lyric:'Do bom eterno Pai, / Do bom eterno Pai;',anchors:[{pos:4,chord:'Eb'},{pos:14,chord:'Ab'},{pos:25,chord:'Db'},{pos:30,chord:'Eb'},{pos:36,chord:'Ab'}]},
+      {lyric:'Ao grande autor da salvação,',anchors:[{pos:3,chord:'Ab'},{pos:13,chord:'Db'},{pos:20,chord:'Eb'},{pos:25,chord:'Ab'}]}
+    ]
     },
     {
       label:'3ª estrofe',
       lines:[
-        {lyric:'Ó perdoados, cujo amor',anchors:[{pos:2,chord:'Ab'},{pos:10,chord:'Db'},{pos:14,chord:'Eb'},{pos:20,chord:'Ab'}]},
-        {lyric:'Bem triunfante vai, / Bem triunfante vai,',anchors:[{pos:4,chord:'Eb'},{pos:15,chord:'Ab'},{pos:26,chord:'Db'},{pos:31,chord:'Eb'},{pos:37,chord:'Ab'}]},
-        {lyric:'Ao Deus Varão, Conquistador,',anchors:[{pos:3,chord:'Ab'},{pos:17,chord:'Db'},{pos:19,chord:'Eb'},{pos:24,chord:'Ab'}]}
-      ]
+      {lyric:'Ó perdoados, cujo amor',anchors:[{pos:3,chord:'Ab'},{pos:14,chord:'Eb'},{pos:20,chord:'Ab'}]},
+      {lyric:'Bem triunfante vai, / Bem triunfante vai,',anchors:[{pos:15,chord:'Ab'},{pos:26,chord:'Db'},{pos:31,chord:'Eb'},{pos:37,chord:'Ab'}]},
+      {lyric:'Ao Deus Varão, Conquistador, ',anchors:[{pos:3,chord:'Ab'},{pos:11,chord:'Db'},{pos:19,chord:'Eb'},{pos:25,chord:'Ab'}]}
+    ]
     },
     {
       label:'4ª estrofe',
       lines:[
-        {lyric:'Ó raças, tribos e nações,',anchors:[{pos:1,chord:'Ab'},{pos:13,chord:'Db'},{pos:16,chord:'Eb'},{pos:20,chord:'Ab'}]},
-        {lyric:'Ao Rei dos reis honrai! / Ao Rei dos reis honrai!',anchors:[{pos:3,chord:'Eb'},{pos:19,chord:'Ab'},{pos:29,chord:'Db'},{pos:37,chord:'Eb'},{pos:45,chord:'Ab'}]},
-        {lyric:'A quem quebrou vossos grilhões,',anchors:[{pos:3,chord:'Ab'},{pos:17,chord:'Db'},{pos:20,chord:'Eb'},{pos:27,chord:'Ab'}]}
-      ]
+      {lyric:'Ó raças, tribos e nações,',anchors:[{pos:2,chord:'Ab'},{pos:16,chord:'Eb'},{pos:22,chord:'Ab'}]},
+      {lyric:'Ao Rei dos reis honrai! / Ao Rei dos reis honrai!',anchors:[{pos:3,chord:'Eb'},{pos:19,chord:'Ab'},{pos:29,chord:'Db'},{pos:37,chord:'Eb'},{pos:45,chord:'Ab'}]},
+      {lyric:'A quem quebrou vossos grilhões,',anchors:[{pos:3,chord:'Ab'},{pos:11,chord:'Db'},{pos:19,chord:'Eb'},{pos:27,chord:'Ab'}]}
+    ]
     }
   ]
-}
-,
+},
 /* =========================
    046 — UM PENDÃO REAL
 ========================= */
