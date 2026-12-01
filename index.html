@@ -2410,6 +2410,55 @@ body.sequence-active .tone-pill{
   letter-spacing:-0.02em;
 }
 
+/* MELODY — IDENTIDADE AZUL-ACINZENTADA */
+
+#melodyFilter{
+  background:#DCE4E9 !important;
+  color:#536B7A !important;
+}
+
+#melodyFilter:hover{
+  background:#CCD9E1 !important;
+  color:#435D6D !important;
+}
+
+#melodyFilter.active{
+  background:#AFC2D0 !important;
+  color:#405C70 !important;
+}
+
+
+/* =====================================================
+   MELODY — PALETA AZUL ESCURO / AZUL ACINZENTADO
+   ===================================================== */
+
+/* Numeração */
+.melody-item .song-number{
+  color:#71899A !important;
+  font-weight:600 !important;
+}
+
+/* Nome das músicas */
+.melody-item .song-name{
+  color:#354E61 !important;
+  font-weight:500 !important;
+}
+
+/* Identificação Melody no título */
+.melody-item .song-artist{
+  color:#8296A5 !important;
+  font-weight:400 !important;
+}
+
+/* Cifras / tons */
+.melody-item .song-tone{
+  background:#E2EAF0 !important;
+  border-color:#B8C9D5 !important;
+  color:#405C70 !important;
+  font-weight:700 !important;
+}
+
+
 </style>
 </head>
 <body>
@@ -5750,7 +5799,8 @@ if(historySongs.length){
       row.className='song-item'+
         (s.id===currentSongId?' active':'')+
         (s.maisTocada===true?' mais-tocada':'')+
-        (getSongCategory(s)==='Louvor'?' louvor-item':'');
+        (getSongCategory(s)==='Louvor'?' louvor-item':'')+
+        (getSongCategory(s)==='Melody'?' melody-item':'');
 
       const open=document.createElement('button');
       open.className='song-open';
@@ -6254,6 +6304,7 @@ favoritesFilter.onclick=()=>{
   favoritesFilter.classList.add('active');
   louvorFilter.classList.remove('active');
   mostPlayedFilter.classList.remove('active');
+  melodyFilter.classList.remove('active');
   allSongsFilter.classList.remove('active');
 
   renderLibrary();
@@ -6269,6 +6320,7 @@ louvorFilter.onclick=()=>{
   favoritesFilter.classList.remove('active');
   louvorFilter.classList.add('active');
   mostPlayedFilter.classList.remove('active');
+  melodyFilter.classList.remove('active');
   allSongsFilter.classList.remove('active');
 
   renderLibrary();
@@ -6284,6 +6336,7 @@ allSongsFilter.onclick=()=>{
   favoritesFilter.classList.remove('active');
   louvorFilter.classList.remove('active');
   mostPlayedFilter.classList.remove('active');
+  melodyFilter.classList.remove('active');
   allSongsFilter.classList.add('active');
 
   renderLibrary();
@@ -6299,11 +6352,11 @@ mostPlayedFilter.onclick=()=>{
   favoritesFilter.classList.remove('active');
   louvorFilter.classList.remove('active');
   mostPlayedFilter.classList.add('active');
+  melodyFilter.classList.remove('active');
   allSongsFilter.classList.remove('active');
 
   renderLibrary();
 };
-
 
 // FILTRO: MELODY
 melodyFilter.onclick=()=>{
