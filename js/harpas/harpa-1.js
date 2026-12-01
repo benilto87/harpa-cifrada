@@ -588,6 +588,110 @@ window.HARPA_SONGS_H1 = [
 }
 ,
 /* =========================
+   017 — PENSANDO EM JESUS
+========================= */
+
+{
+  id:'017',
+  number:'017',
+  title:'PENSANDO EM JESUS',
+  category:'Harpa Cristã',
+  sourceToneIndex:2,
+  maisTocada:true,  
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Nas horas que passo pensando em Jesus',anchors:[{pos:5,chord:'D'}]},
+      {lyric:'As trevas desfaço, buscando a luz;',anchors:[{pos:4,chord:'D'},{pos:31,chord:'A'}]},
+      {lyric:'Que horas de vida, tão doces p’ra mim,',anchors:[{pos:5,chord:'D'},{pos:24,chord:'E'},{pos:35,chord:'A'}]},
+      {lyric:'Jesus me convida, que eu suba p’ra Si!',anchors:[{pos:2,chord:'G'},{pos:12,chord:'D'},{pos:26,chord:'A'},{pos:36,chord:'D'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Da vida voando, sem nenhum temor;',anchors:[{pos:3,chord:'D'}]},
+      {lyric:'Acima buscando do véu o amor;',anchors:[{pos:2,chord:'D'},{pos:26,chord:'A'}]},
+      {lyric:'Que doce ventura, que aspecto feliz,',anchors:[{pos:5,chord:'D'},{pos:25,chord:'E'},{pos:32,chord:'A'}]},
+      {lyric:'Que nova natura minh’alma bendiz.',anchors:[{pos:4,chord:'G'},{pos:11,chord:'D'},{pos:21,chord:'A'},{pos:30,chord:'D'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Do mar o bramido, da brisa o langor',anchors:[{pos:4,chord:'D'}]},
+      {lyric:'Da ave o carpido de doce amor,',anchors:[{pos:3,chord:'D'},{pos:27,chord:'A'}]},
+      {lyric:'Me falam sentidos acordes dos céus,',anchors:[{pos:3,chord:'D'},{pos:20,chord:'E'},{pos:31,chord:'A'}]},
+      {lyric:'Me trazem aos ouvidos os hinos de Deus!',anchors:[{pos:3,chord:'G'},{pos:16,chord:'D'},{pos:26,chord:'A'},{pos:35,chord:'D'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Minh’alma ansiosa já quer percorrer',anchors:[{pos:5,chord:'D'}]},
+      {lyric:'A senda gloriosa que eu hei de ver;',anchors:[{pos:3,chord:'D'},{pos:32,chord:'A'}]},
+      {lyric:'Que coisa tão bela; oh! que luz sem véu!',anchors:[{pos:5,chord:'D'},{pos:25,chord:'E'},{pos:37,chord:'A'}]},
+      {lyric:'Jesus me revela mistérios do céu.',anchors:[{pos:3,chord:'G'},{pos:11,chord:'D'},{pos:20,chord:'A'},{pos:30,chord:'D'}]}
+    ]
+    }
+  ]
+}
+,
+/* =========================
+   018 — GRATA NOVA
+========================= */
+
+{
+  id:'018',
+  number:'018',
+  title:'GRATA NOVA',
+  category:'Harpa Cristã',
+  sourceToneIndex:2,
+  maisTocada:true,    
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Grata nova Deus proclama / Hoje, ao mundo pecador!',anchors:[{pos:6,chord:'Bm'},{pos:12,chord:'Gb'},{pos:19,chord:'Bm'},{pos:36,chord:'Bm'},{pos:46,chord:'Em'}]},
+      {lyric:'Doce nova revelada, / Lá na cruz do Salvador;',anchors:[{pos:5,chord:'Em'},{pos:15,chord:'Gb'},{pos:29,chord:'Bm'},{pos:37,chord:'Gb'},{pos:41,chord:'Bm'}]},
+      {lyric:'Cego e desviado, o homem, / Dos caminhos do Senhor,',anchors:[{pos:7,chord:'Bm'},{pos:34,chord:'Bm'},{pos:47,chord:'Em'}]},
+      {lyric:'Desconhece e desconfia / Deste Deus, o Deus de amor.',anchors:[{pos:5,chord:'Em'},{pos:19,chord:'Gb'},{pos:32,chord:'Bm'},{pos:40,chord:'Gb'},{pos:49,chord:'Bm'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Grata nova, doce nova,',anchors:[{pos:7,chord:'D'},{pos:13,chord:'A'},{pos:18,chord:'D'}]},
+      {lyric:'Vem dos lábios do Senhor;',anchors:[{pos:9,chord:'D'},{pos:21,chord:'A'}]},
+      {lyric:'Escutai com alegria:',anchors:[{pos:5,chord:'A'}]},
+      {lyric:'“Deus é luz, Deus é amor”.',anchors:[{pos:9,chord:'D'},{pos:18,chord:'A'},{pos:22,chord:'D'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Com ofertas e obras mortas, / Sacrifícios sem valor,',anchors:[{pos:5,chord:'Bm'},{pos:14,chord:'Gb'},{pos:21,chord:'Bm'},{pos:34,chord:'Bm'},{pos:48,chord:'Em'}]},
+      {lyric:'Enganado, pensa o homem, / Propiciar Seu Criador,',anchors:[{pos:3,chord:'Em'},{pos:19,chord:'Gb'},{pos:34,chord:'Bm'},{pos:42,chord:'Gb'},{pos:45,chord:'Bm'}]},
+      {lyric:'Meios de salvar-se inventa; / Clama, roga em seu favor,',anchors:[{pos:6,chord:'Bm'},{pos:37,chord:'Bm'},{pos:51,chord:'Em'}]},
+      {lyric:'A supostos mediadores, / Desprezando o Deus de amor.',anchors:[{pos:4,chord:'Em'},{pos:17,chord:'Gb'},{pos:31,chord:'Bm'},{pos:40,chord:'Gb'},{pos:49,chord:'Bm'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Luz divina, resplandece! / Mostra ao triste pecador,',anchors:[{pos:5,chord:'Bm'},{pos:13,chord:'Gb'},{pos:19,chord:'Bm'},{pos:38,chord:'Bm'},{pos:48,chord:'Em'}]},
+      {lyric:'Que na cruz estão unidos / A justiça e o amor.',anchors:[{pos:8,chord:'Em'},{pos:20,chord:'Gb'},{pos:31,chord:'Bm'},{pos:37,chord:'Gb'},{pos:43,chord:'Bm'}]},
+      {lyric:'Fala aos corações feridos, / Mostra-te, Deus Salvador;',anchors:[{pos:9,chord:'Bm'},{pos:35,chord:'Bm'},{pos:50,chord:'Em'}]},
+      {lyric:'E sem fim, proclamaremos: / “Deus é luz! Deus é amor!”',anchors:[{pos:6,chord:'Em'},{pos:20,chord:'Gb'},{pos:36,chord:'Bm'},{pos:45,chord:'Gb'},{pos:50,chord:'Bm'}]}
+    ]
+    }
+  ]
+}
+,
+/* =========================
    020 — OLHAI P’RA O CORDEIRO DE DEUS
 ========================= */
 
@@ -643,6 +747,64 @@ window.HARPA_SONGS_H1 = [
         {lyric:'Ele, com Sua graça, tudo quer suprir.',anchors:[{pos:0,chord:'D'},{pos:33,chord:'Bm'}]},
         {lyric:'Olhai p’ra o Cordeiro de Deus!',anchors:[{pos:3,chord:'A'},{pos:26,chord:'D'}]}
       ]
+    }
+  ]
+}
+,
+/* =========================
+   024 — PODER PENTECOSTAL
+========================= */
+
+{
+  id:'024',
+  number:'024',
+  title:'PODER PENTECOSTAL',
+  category:'Harpa Cristã',
+  sourceToneIndex:7,
+  maisTocada:true,  
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'No Pentecostes sucedeu / O que Jesus falou,',anchors:[{pos:4,chord:'G'},{pos:28,chord:'C'},{pos:40,chord:'G'}]},
+      {lyric:'Pois de repente lá do céu / Um vento assoprou,',anchors:[{pos:5,chord:'D'},{pos:16,chord:'G'},{pos:32,chord:'A'},{pos:43,chord:'D'}]},
+      {lyric:'Que veio a casa toda encher / E os corações com mui poder.',anchors:[{pos:5,chord:'G'},{pos:17,chord:'C'},{pos:25,chord:'G'},{pos:36,chord:'G'},{pos:49,chord:'D'},{pos:55,chord:'G'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Poder, poder, poder pentecostal.',anchors:[{pos:3,chord:'G'},{pos:17,chord:'C'},{pos:29,chord:'G'}]},
+      {lyric:'Ó vem nos inflamar,',anchors:[{pos:3,chord:'G'},{pos:16,chord:'D'}]},
+      {lyric:'Também nos renovar;',anchors:[{pos:4,chord:'G'}]},
+      {lyric:'Ó vem, sim, vem, ó chama divinal,',anchors:[{pos:3,chord:'G'},{pos:20,chord:'C'},{pos:30,chord:'G'}]},
+      {lyric:'Teus servos batizar.',anchors:[{pos:5,chord:'G/D'},{pos:13,chord:'D'},{pos:17,chord:'G'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Em cada um veio repousar / A preciosa luz,',anchors:[{pos:3,chord:'G'},{pos:30,chord:'C'},{pos:38,chord:'G'}]},
+      {lyric:'O Preceptor que veio ficar / Co\'os servos de Jesus;',anchors:[{pos:3,chord:'D'},{pos:17,chord:'G'},{pos:36,chord:'A'},{pos:48,chord:'D'}]},
+      {lyric:'Foi o fogo santo do Senhor, / Que os encheu com Seu vigor.',anchors:[{pos:6,chord:'G'},{pos:17,chord:'C'},{pos:24,chord:'G'},{pos:34,chord:'G'},{pos:49,chord:'D'},{pos:55,chord:'G'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'E começaram a falar, / Repletos de poder,',anchors:[{pos:3,chord:'G'},{pos:26,chord:'C'},{pos:38,chord:'G'}]},
+      {lyric:'Em outras línguas exaltar / Ao que mandou trazer',anchors:[{pos:3,chord:'D'},{pos:18,chord:'G'},{pos:32,chord:'A'},{pos:46,chord:'D'}]},
+      {lyric:'Os ricos dons do Seu amor / E o poder consolador.',anchors:[{pos:3,chord:'G'},{pos:18,chord:'C'},{pos:23,chord:'G'},{pos:30,chord:'G'},{pos:41,chord:'D'},{pos:46,chord:'G'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'E quem deseja receber / Esta água salutar,',anchors:[{pos:3,chord:'G'},{pos:28,chord:'C'},{pos:38,chord:'G'}]},
+      {lyric:'Que é prometida ao que crer / E humilde esperar,',anchors:[{pos:7,chord:'D'},{pos:16,chord:'G'},{pos:35,chord:'A'},{pos:45,chord:'D'}]},
+      {lyric:'Perseverando em oração, / Terá poder seu coração.',anchors:[{pos:3,chord:'G'},{pos:16,chord:'C'},{pos:20,chord:'G'},{pos:29,chord:'G'},{pos:42,chord:'D'},{pos:46,chord:'G'}]}
+    ]
     }
   ]
 }
