@@ -370,16 +370,24 @@ button.active{
 .library-search{
   width:100%;
   border:1px solid #cfc6b9;
-  background:#fffdf9;
+  background-color:#fffdf9;
+  background-repeat:no-repeat;
+  background-position:12px center;
+  background-size:17px 17px;
   color:var(--ink);
   border-radius:9px;
   padding:10px 11px;
+  padding-left:14px;
   font:500 .9rem/1.2 Arial,sans-serif;
   outline:none;
+  transition:background-position .15s ease,
+             padding-left .15s ease;
 }
 
 .library-search:focus{
   border-color:var(--accent);
+  padding-left:38px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%2325221e' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E");
 }
 
 /* Esconde a lupa e o texto ao selecionar o campo */
@@ -848,12 +856,12 @@ button.active{
   }
 
 /* =========================================================
-   No celular, letras de Louvor mais compactas
+   No celular, LETRAS LOUVER MAIS COMPACTAS
    ========================================================= */
 
 /* No celular, letras de Louvor mais compactas */
 .score.louvor-mode .aligned-line {
-  font-size: calc(1.16rem * var(--font-scale));
+  font-size: calc(1.14rem * var(--font-scale));
   line-height: 1.15;
   letter-spacing: -0.07em;
 }
@@ -2429,7 +2437,7 @@ body.sequence-active .tone-pill{
 </header>
 <div class="library-backdrop" id="libraryBackdrop"></div>
 <aside class="library-drawer" id="libraryDrawer" aria-hidden="true">
-  <div class="library-head"><div class="library-head-row"><div class="library-title">MÚSICAS</div><div class="library-options"><label class="library-check" title="Usar sustenidos"><input type="checkbox" id="toggleSharp">#</label><label class="library-check" title="Entrar meio tom abaixo"><input type="checkbox" id="toggleHalfDown">−½</label></div><button class="library-close" id="closeLibrary">×</button></div><input id="librarySearch" class="library-search" type="search" inputmode="numeric" pattern="[0-9]*" placeholder="🔎  Número do hino..."></div>
+  <div class="library-head"><div class="library-head-row"><div class="library-title">MÚSICAS</div><div class="library-options"><label class="library-check" title="Usar sustenidos"><input type="checkbox" id="toggleSharp">#</label><label class="library-check" title="Entrar meio tom abaixo"><input type="checkbox" id="toggleHalfDown">−½</label></div><button class="library-close" id="closeLibrary">×</button></div><input id="librarySearch" class="library-search" type="search" inputmode="numeric" pattern="[0-9]*" placeholder="Número do hino..."></div>
   <div class="library-tools">
   <button id="favoritesFilter">⭐ Favoritos</button>
   <button id="louvorFilter">🎵 Louvor</button>
