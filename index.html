@@ -785,11 +785,11 @@ button.active{
 }
 
 /* =========================================================
-   ESTILO DAS CANÇÕES DE LOUVOR — inspirado em cifras online
+   CIFRAS LOUVOR — inspirado em cifras online
    ========================================================= */
 .score.louvor-mode .aligned-line,
 .score.louvor-mode .lyrics-inline{
-  font-family:'Courier New',Courier,monospace;
+  font-family:'Bahnschrift;
   font-style:normal;
   font-weight:400;
   letter-spacing:0;
@@ -847,17 +847,21 @@ button.active{
     line-height:1.26;
   }
 
+/* =========================================================
+   No celular, letras de Louvor mais compactas
+   ========================================================= */
+
 /* No celular, letras de Louvor mais compactas */
 .score.louvor-mode .aligned-line {
   font-size: calc(1.09rem * var(--font-scale));
   line-height: 1.20;
-  letter-spacing: -0.09em;
+  letter-spacing: -0.05em;
 }
 
 .score.louvor-mode .lyrics-inline {
   font-size: calc(1.09rem * var(--font-scale));
   line-height: 1.22;
-  letter-spacing: -0.09em;
+  letter-spacing: -0.05em;
 }
 
 /* Espaçamento exclusivo das cifras */
@@ -1702,6 +1706,10 @@ body.sequence-active .tone-pill{
   font-size:.75rem;
 }
 
+/* =====================================================
+   YOUTUBE LINK
+   ===================================================== */
+
 /* Link do YouTube no final da música */
 .song-youtube-link {
   display:flex;
@@ -1726,6 +1734,9 @@ body.sequence-active .tone-pill{
   text-decoration: underline;
 }
 
+/* =====================================================
+   SEQUÊNCIA E ARRANGEMENT
+   ===================================================== */
 
 .sequence-song-time-editor{
   display:flex;
@@ -2095,7 +2106,7 @@ body.sequence-active .tone-pill{
   white-space:normal;
 }
 
-/* IDENTIDADE VISUAL DOS LOUVORES */
+/* IDENTIDADE VISUAL DOS LOUVORES**************************** */
 .louvor-item .song-name {
   color:#E66B16 !important;
   font-family:'Bahnschrift', sans-serif !important;
@@ -2113,7 +2124,7 @@ body.sequence-active .tone-pill{
   color:#EB7737;
 }
 
-/* NOVO VISUAL DOS FILTROS DA BIBLIOTECA */
+/* NOVO VISUAL DOS FILTROS DA BIBLIOTECA************************ */
 .library-tools button.active{
   background:#efe5d8;
   color:var(--ink);
@@ -2121,7 +2132,7 @@ body.sequence-active .tone-pill{
   box-shadow:0 0 0 2px rgba(184,135,81,.15);
 }
 
-/* BOTÕES H1 / H2 / PRO — GHOST COM PALETA DO TOM */
+/* BOTÕES H1 / H2 / PRO — GHOST COM PALETA DO*********************** TOM */
 .arrangement-switch{
   display:flex;
   align-items:center;
@@ -2152,7 +2163,7 @@ body.sequence-active .tone-pill{
   color:#F5650F;
 }
 
-/* HISTÓRICO EXPANSÍVEL */
+/* HISTÓRICO EXPANSÍVEL************************************* */
 .history-toggle{
   width:100%;
   display:flex;
@@ -2180,7 +2191,7 @@ body.sequence-active .tone-pill{
   padding-bottom:6px;
 }
 
-/* ITENS MAIS COMPACTOS SOMENTE NO HISTÓRICO */
+/* ITENS MAIS COMPACTOS SOMENTE NO HISTÓRICO*************************** */
 .history-content .song-item{
   min-height:34px;
   padding-top:2px;
@@ -2206,7 +2217,7 @@ body.sequence-active .tone-pill{
   font-size:.60rem;
 }
 
-/* REDUZIR ESPAÇAMENTO ENTRE MÚSICAS DO HISTÓRICO */
+/* REDUZIR ESPAÇAMENTO ENTRE MÚSICAS DO HISTÓRICO************* */
 .history-content .song-item{
   min-height:28px;
   margin-bottom:0;
@@ -2220,7 +2231,7 @@ body.sequence-active .tone-pill{
   padding-bottom:0;
 }
 
-/* MEMORIZAR TOM — ESTILO DISCRETO */
+/* MEMORIZAR TOM — ESTILO DISCRETO******************* */
 .tone-memory-check{
   display:flex;
   align-items:center;
@@ -2247,7 +2258,7 @@ body.sequence-active .tone-pill{
   color:#8290a0;
 }
 
-/* HARPA CRISTÃ — ESPESSURA NORMAL */
+/* HARPA CRISTÃ — ESPESSURA NORMAL******************************** */
 .song-item:not(.mais-tocada):not(.louvor-item) .song-name{
   font-weight:900 !important;
 }
@@ -2263,6 +2274,50 @@ body.sequence-active .tone-pill{
 /* TOM — HARPA CRISTÃ NORMAL */
 .song-item:not(.mais-tocada):not(.louvor-item) .song-tone{
   font-weight:600 !important;
+}
+
+/* =====================================================
+   BIBLIOTECA — BOTÕES GHOST NO PADRÃO H1 / H2 / PRO
+   ===================================================== */
+
+.library-tools button{
+  flex:1;
+  min-width:0;
+  padding:6px 3px;
+  border:none !important;
+  border-radius:9px;
+  background:transparent !important;
+  color:#746e64;
+  font:500 .75rem/1.15 Arial,sans-serif;
+  box-shadow:none !important;
+  outline:none;
+  transform:none !important;
+  cursor:pointer;
+  transition:background .15s ease, color .15s ease;
+}
+
+/* Passagem do mouse */
+.library-tools button:hover{
+  background:#e4d8c9 !important;
+  color:#704323;
+  border:none !important;
+  transform:none !important;
+}
+
+/* Botão selecionado */
+.library-tools button.active{
+  background:#dfc6a9 !important;
+  color:#F5650F !important;
+  border:none !important;
+  box-shadow:none !important;
+  outline:none !important;
+  transform:none !important;
+}
+
+/* Foco sem contorno */
+.library-tools button:focus-visible{
+  outline:none !important;
+  box-shadow:none !important;
 }
 
 </style>
