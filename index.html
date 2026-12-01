@@ -2341,6 +2341,75 @@ body.sequence-active .tone-pill{
   transform:none !important;
 }
 
+
+/* =====================================================
+   BOTÕES DE APLICATIVOS — GHOST SUAVE
+   ===================================================== */
+
+.library-app-button{
+  background:#eee9e2 !important;
+  border:1px solid transparent !important;
+  color:#704323 !important;
+  box-shadow:none !important;
+  border-radius:9px;
+  font-weight:600;
+  transition:background .15s ease;
+}
+
+/* Mouse */
+.library-app-button:hover,
+.library-app-button:focus-visible{
+  background:#e4d8c9 !important;
+  border-color:transparent !important;
+  box-shadow:none !important;
+  outline:none !important;
+  transform:none !important;
+}
+
+/* TIPOGRAFIA MAIS LEVE — BOTÕES DA BIBLIOTECA */
+
+.library-tools button,
+.library-app-button{
+  font-weight:400 !important;
+  letter-spacing:0;
+}
+
+
+/* ÍCONES ACIMA DOS TEXTOS — BIBLIOTECA */
+
+.library-tools button,
+.library-app-button{
+  display:flex !important;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:2px;
+  font-weight:400 !important;
+  text-align:center;
+}
+
+.library-tools .btn-icon,
+.library-app-button .btn-icon{
+  display:block;
+  font-size:14px;
+  line-height:1.1;
+}
+
+.library-tools .btn-label,
+.library-app-button .btn-label{
+  display:block;
+  line-height:1.15;
+}
+
+/* TIPOGRAFIA — FILTROS DA BIBLIOTECA */
+
+.library-tools .btn-label{
+  font-size:0.71rem !important;
+  line-height:1.15;
+  font-weight:400 !important;
+  letter-spacing:-0.02em;
+}
+
 </style>
 </head>
 <body>
@@ -2451,20 +2520,44 @@ body.sequence-active .tone-pill{
 <div class="library-backdrop" id="libraryBackdrop"></div>
 <aside class="library-drawer" id="libraryDrawer" aria-hidden="true">
   <div class="library-head"><div class="library-head-row"><div class="library-title">MÚSICAS</div><div class="library-options"><label class="library-check" title="Usar sustenidos"><input type="checkbox" id="toggleSharp">#</label><label class="library-check" title="Entrar meio tom abaixo"><input type="checkbox" id="toggleHalfDown">−½</label></div><button class="library-close" id="closeLibrary">×</button></div><input id="librarySearch" class="library-search" type="search" inputmode="numeric" pattern="[0-9]*" placeholder="Número do hino..."></div>
-  <div class="library-tools">
-  <button id="favoritesFilter">⭐ Favoritos</button>
-  <button id="louvorFilter">🎵 Louvor</button>
-  <button id="mostPlayedFilter">🔥 Mais tocadas</button>
-  <button id="allSongsFilter" class="active">Todas</button>
+
+<div class="library-tools">
+  <button id="melodyFilter">
+    <span class="btn-icon">🎷</span>
+    <span class="btn-label">Melódicas</span>
+  </button>
+
+  <button id="favoritesFilter">
+    <span class="btn-icon">⭐</span>
+    <span class="btn-label">Favoritos</span>
+  </button>
+
+  <button id="louvorFilter">
+    <span class="btn-icon">🎵</span>
+    <span class="btn-label">Louvor</span>
+  </button>
+
+  <button id="mostPlayedFilter">
+    <span class="btn-icon">🔥</span>
+    <span class="btn-label">+ Tocadas</span>
+  </button>
+
+  <button id="allSongsFilter" class="active">
+    <span class="btn-icon">☷</span>
+    <span class="btn-label">Todas</span>
+  </button>
 </div>
-  <div class="library-apps">
+
+<div class="library-apps">
 
   <button id="openEarTrainer" class="library-app-button">
-    🎧 Adivinhe o Tom
+    <span class="btn-icon">🎧</span>
+    <span class="btn-label">Adivinhe o Tom</span>
   </button>
 
   <button id="openOtherApps" class="library-app-button">
-    🧰 Outros apps
+    <span class="btn-icon">🧰</span>
+    <span class="btn-label">Outros apps</span>
   </button>
 
 </div>
@@ -2537,6 +2630,7 @@ body.sequence-active .tone-pill{
 <script src="js/harpas/harpa-1.js"></script>
 <script src="js/harpas/harpa-2.js"></script>
 <script src="js/harpas/harpa-pro.js"></script>
+<script src="js/harpas/harpa-mel.js"></script>
 
 <script src="js/acordes-piano.js"></script>
 <script src="js/acordes-violao.js"></script>
@@ -2565,6 +2659,14 @@ function prepareSongCollection(collection){
 prepareSongCollection(songs);
 prepareSongCollection(songsH2);
 prepareSongCollection(songsPro);
+
+// MELODY — coleção independente
+const songsMel = window.HARPA_SONGS_MEL || [];
+
+prepareSongCollection(songsMel);
+
+// Integra Melody à coleção principal da biblioteca
+songs.push(...songsMel);
 
 const chromatic=[{name:'C'},{name:'Db'},{name:'D'},{name:'Eb'},{name:'E'},{name:'F'},{name:'Gb'},{name:'G'},{name:'Ab'},{name:'A'},{name:'Bb'},{name:'B'}];
 
@@ -5148,7 +5250,8 @@ try{
 
 let favoritesOnly=false;
 let louvorOnly=false;
-let mostPlayedOnly = false;
+let melodyOnly=false;
+let mostPlayedOnly=false;
 // =========================
 // SEQUÊNCIA DE MÚSICAS
 // =========================
@@ -5540,6 +5643,7 @@ function renderLibrary(){
     return (!q||`${s.number} ${s.title} ${category}`.toLowerCase().includes(q))
       && (!favoritesOnly||favoriteSongs.has(s.id))
       && (!louvorOnly||category==='Louvor')
+      && (!melodyOnly||category==='Melody')
       && (!mostPlayedOnly||s.maisTocada===true);
   });
 
@@ -5887,8 +5991,8 @@ librarySearch=document.getElementById('librarySearch'),
 favoritesFilter=document.getElementById('favoritesFilter'),
 louvorFilter=document.getElementById('louvorFilter'),
 mostPlayedFilter=document.getElementById('mostPlayedFilter'),
-allSongsFilter=document.getElementById('allSongsFilter');
-
+allSongsFilter=document.getElementById('allSongsFilter'),
+melodyFilter=document.getElementById('melodyFilter');
 const ocultarComNotas=[
   'reset',
   'openRooms',
@@ -6086,14 +6190,18 @@ document.getElementById('openSequence').onclick=()=>{
 
   sequenceBuildMode = true;
 
-  // A montagem começa mostrando todas as músicas.
-  librarySearch.value = '';
-  favoritesOnly = false;
-  louvorOnly = false;
+// A montagem começa mostrando todas as músicas.
+librarySearch.value = '';
+favoritesOnly = false;
+louvorOnly = false;
+melodyOnly = false;
+mostPlayedOnly = false;
 
-  favoritesFilter.classList.remove('active');
-  louvorFilter.classList.remove('active');
-  allSongsFilter.classList.add('active');
+favoritesFilter.classList.remove('active');
+louvorFilter.classList.remove('active');
+melodyFilter.classList.remove('active');
+mostPlayedFilter.classList.remove('active');
+allSongsFilter.classList.add('active');
 
   renderLibrary();
   openLibrary();
@@ -6140,6 +6248,7 @@ closeLibraryBtn.onclick=closeLibrary;
 favoritesFilter.onclick=()=>{
   favoritesOnly=true;
   louvorOnly=false;
+  melodyOnly=false;
   mostPlayedOnly=false;
 
   favoritesFilter.classList.add('active');
@@ -6154,6 +6263,7 @@ favoritesFilter.onclick=()=>{
 louvorFilter.onclick=()=>{
   favoritesOnly=false;
   louvorOnly=true;
+  melodyOnly=false;
   mostPlayedOnly=false;
 
   favoritesFilter.classList.remove('active');
@@ -6168,6 +6278,7 @@ louvorFilter.onclick=()=>{
 allSongsFilter.onclick=()=>{
   favoritesOnly=false;
   louvorOnly=false;
+  melodyOnly=false;
   mostPlayedOnly=false;
 
   favoritesFilter.classList.remove('active');
@@ -6182,6 +6293,7 @@ allSongsFilter.onclick=()=>{
 mostPlayedFilter.onclick=()=>{
   favoritesOnly=false;
   louvorOnly=false;
+  melodyOnly=false;
   mostPlayedOnly=true;
 
   favoritesFilter.classList.remove('active');
@@ -6191,6 +6303,24 @@ mostPlayedFilter.onclick=()=>{
 
   renderLibrary();
 };
+
+
+// FILTRO: MELODY
+melodyFilter.onclick=()=>{
+  favoritesOnly=false;
+  louvorOnly=false;
+  melodyOnly=true;
+  mostPlayedOnly=false;
+
+  favoritesFilter.classList.remove('active');
+  louvorFilter.classList.remove('active');
+  melodyFilter.classList.add('active');
+  mostPlayedFilter.classList.remove('active');
+  allSongsFilter.classList.remove('active');
+
+  renderLibrary();
+};
+
 
 /* =========================================================
    TREINADOR DE OUVIDO

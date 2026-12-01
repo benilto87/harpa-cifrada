@@ -646,6 +646,7 @@ window.HARPA_SONGS_H1 = [
   title:'GRATA NOVA',
   category:'Harpa Cristã',
   sourceToneIndex:2,
+  maisTocada:true,
   sections:[
     {
       label:'1ª estrofe',
@@ -756,6 +757,7 @@ window.HARPA_SONGS_H1 = [
   title:'PODER PENTECOSTAL',
   category:'Harpa Cristã',
   sourceToneIndex:7,
+  maisTocada:true,
   sections:[
     {
       label:'1ª estrofe',
@@ -4324,6 +4326,7 @@ window.HARPA_SONGS_H1 = [
   title:'DEUS AMOU ESTE MUNDO',
   category:'Harpa Cristã',
   sourceToneIndex:2,
+  maisTocada:true,
   sections:[
     {
       label:'1ª estrofe',
@@ -6116,57 +6119,6 @@ window.HARPA_SONGS_H1 = [
 },
 
 /* =========================
-   400 — EM JESUS
-========================= */
-
-{
-  id:'400',
-  number:'400',
-  title:'EM JESUS',
-  category:'Harpa Cristã',
-  sourceToneIndex:3,
-  maisTocada:true,
-  sections:[
-    {
-      label:'1ª estrofe',
-      lines:[
-        {lyric:'Em Jesus, vivendo cada dia,',anchors:[{pos:0,chord:'Eb'},{pos:23,chord:'Bb'}]},
-        {lyric:'Em Jesus eu tenho alegria!',anchors:[{pos:0,chord:'Bb'},{pos:21,chord:'Eb'}]},
-        {lyric:'Em Jesus, oh, doce harmonia!',anchors:[{pos:0,chord:'Eb'},{pos:24,chord:'Ab'}]},
-        {lyric:'Em Jesus, desfruto a paz de Deus!',anchors:[{pos:0,chord:'Bb'},{pos:29,chord:'Eb'}]}
-      ]
-    },
-    {
-      label:'2ª estrofe',
-      lines:[
-        {lyric:'Em Jesus, na rocha inabalável,',anchors:[{pos:0,chord:'Eb'},{pos:24,chord:'Bb'}]},
-        {lyric:'Em Jesus, no homem incomparável!',anchors:[{pos:0,chord:'Bb'},{pos:26,chord:'Eb'}]},
-        {lyric:'Em Jesus, no Deus tão adorável!',anchors:[{pos:0,chord:'Eb'},{pos:25,chord:'Ab'}]},
-        {lyric:'Em Jesus, o mal não temerei!',anchors:[{pos:0,chord:'Bb'},{pos:24,chord:'Eb'}]}
-      ]
-    },
-    {
-      label:'3ª estrofe',
-      lines:[
-        {lyric:'Em Jesus a graça é infinita,',anchors:[{pos:0,chord:'Eb'},{pos:23,chord:'Bb'}]},
-        {lyric:'Em Jesus, oh! bênção inaudita;',anchors:[{pos:0,chord:'Bb'},{pos:25,chord:'Eb'}]},
-        {lyric:'Em Jesus, minh’alma é bendita;',anchors:[{pos:0,chord:'Eb'},{pos:25,chord:'Ab'}]},
-        {lyric:'Em Jesus eu tenho salvação!',anchors:[{pos:0,chord:'Bb'},{pos:23,chord:'Eb'}]}
-      ]
-    },
-    {
-      label:'4ª estrofe',
-      lines:[
-        {lyric:'Em Jesus não temo o mal e a morte,',anchors:[{pos:0,chord:'Eb'},{pos:28,chord:'Bb'}]},
-        {lyric:'Em Jesus estou firmado e forte!',anchors:[{pos:0,chord:'Bb'},{pos:25,chord:'Eb'}]},
-        {lyric:'Em Jesus meu barco ruma ao norte;',anchors:[{pos:0,chord:'Eb'},{pos:27,chord:'Ab'}]},
-        {lyric:'Em Jesus eu sempre hei de vencer!',anchors:[{pos:0,chord:'Bb'},{pos:29,chord:'Eb'}]}
-      ]
-    }
-  ]
-},
-
-/* =========================
    401 — JESUS VOLTARÁ
 ========================= */
 
@@ -7231,6 +7183,7 @@ window.HARPA_SONGS_H1 = [
   title:'AO PASSAR O JORDÃO',
   category:'Harpa Cristã',
   sourceToneIndex:7,
+  maisTocada:true,
   sections:[
     {
       label:'1ª estrofe',
