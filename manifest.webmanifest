@@ -1,0 +1,10 @@
+{
+  "name": "Harpa Cifrada",
+  "short_name": "Harpa Cifrada",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f2eee7",
+  "theme_color": "#f2eee7"
+}

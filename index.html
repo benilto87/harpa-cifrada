@@ -2332,7 +2332,7 @@ body.sequence-active .tone-pill{
 .library-tools button.active,
 .library-tools button.active:focus,
 .library-tools button.active:focus-visible{
-  background:#EAB37B !important;
+  background:#D7D4D0  !important; /*#BEBBB7 OU #D7D4D0 OU #C5C2BF OU #CFCCC9 - ORIGINAL #EAB37B */
   color:#FFFFFF !important;
 
   border:none !important;
@@ -2341,6 +2341,21 @@ body.sequence-active .tone-pill{
   transform:none !important;
 }
 
+/* CHECKBOXES DA BIBLIOTECA — ESTILO SALVAR TOM */
+
+.library-check{
+  gap:4px !important;
+  font:italic 400 .72rem/1 Times,serif !important;
+  color:#8a7968 !important;
+}
+
+.library-check input{
+  width:13px !important;
+  height:13px !important;
+  margin:0 !important;
+  accent-color:#a66b3c !important;
+  cursor:pointer;
+}
 
 /* =====================================================
    BOTÕES DE APLICATIVOS — GHOST SUAVE
@@ -2440,7 +2455,7 @@ body.sequence-active .tone-pill{
 
 /* Nome das músicas */
 .melody-item .song-name{
-  color:#354E61 !important;
+  color:#1B3F7E !important;
   font-weight:500 !important;
 }
 
@@ -2457,6 +2472,48 @@ body.sequence-active .tone-pill{
   color:#405C70 !important;
   font-weight:700 !important;
 }
+
+/* =====================================================
+ LOUVOR — LARANJA ACINZENTADO   
+ ===================================================== */
+
+
+#louvorFilter{
+  background:#F4CBB3 !important; /* OU #F2CCB5 */
+  color:#F24E1C !important;
+}
+
+#louvorFilter:hover{
+  background:#DFD0C3 !important;
+  color:#785A46 !important;
+}
+
+#louvorFilter.active{
+  background:#F2B28C !important; /* OU  #F2AF88 */
+  color:#F5650F !important;
+}
+
+/* MELODY — CIFRAS AZUL-ACINZENTADO */
+
+.score.melody-mode .chord-label,
+.score.melody-mode .inline-chord,
+.score.melody-mode .verse-title{
+  color:#405C70 !important; /* OU #AE870A OU #405C70 OU #564F06 #917108*/
+  
+  /* =====================================================
+   CHECKBOX PRO — VERMELHO DAS CIFRAS
+   ===================================================== */
+
+/* PRO — DESTAQUE VERMELHO */
+label.library-check:has(#togglePro){
+  color:#B00000 !important;
+  font-weight:700 !important;
+}
+
+#togglePro{
+  accent-color:#B00000 !important;
+}
+
 
 
 </style>
@@ -2568,7 +2625,50 @@ body.sequence-active .tone-pill{
 </header>
 <div class="library-backdrop" id="libraryBackdrop"></div>
 <aside class="library-drawer" id="libraryDrawer" aria-hidden="true">
-  <div class="library-head"><div class="library-head-row"><div class="library-title">MÚSICAS</div><div class="library-options"><label class="library-check" title="Usar sustenidos"><input type="checkbox" id="toggleSharp">#</label><label class="library-check" title="Entrar meio tom abaixo"><input type="checkbox" id="toggleHalfDown">−½</label></div><button class="library-close" id="closeLibrary">×</button></div><input id="librarySearch" class="library-search" type="search" inputmode="numeric" pattern="[0-9]*" placeholder="Número do hino..."></div>
+  
+<div class="library-head">
+
+  <div class="library-head-row">
+
+    <div class="library-title">MÚSICAS</div>
+
+    <div class="library-options">
+
+      <label class="library-check" title="Usar sustenidos">
+        <input type="checkbox" id="toggleSharp">#
+      </label>
+
+      <label class="library-check" title="Entrar meio tom abaixo">
+        <input type="checkbox" id="toggleHalfDown">−½
+      </label>
+
+      <label class="library-check pro-check"
+  title="Usar cifras profissionais quando disponíveis"
+  style="color:#B00000 !important; font-weight:700 !important;">
+
+  <input type="checkbox" id="togglePro"
+    style="accent-color:#B00000 !important;">PRO
+
+</label>
+
+    </div>
+
+    <button id="closeLibrary" class="library-close" type="button">×</button>
+
+  </div>
+
+  <input
+    type="search"
+    id="librarySearch"
+    class="library-search"
+    placeholder="Número do hino..."
+    autocomplete="off"
+  >
+
+</div>
+
+</div>
+</div>
 
 <div class="library-tools">
   <button id="melodyFilter">
@@ -2576,14 +2676,14 @@ body.sequence-active .tone-pill{
     <span class="btn-label">Melódicas</span>
   </button>
 
-  <button id="favoritesFilter">
-    <span class="btn-icon">⭐</span>
-    <span class="btn-label">Favoritos</span>
-  </button>
-
   <button id="louvorFilter">
     <span class="btn-icon">🎵</span>
     <span class="btn-label">Louvor</span>
+  </button>
+
+  <button id="favoritesFilter">
+    <span class="btn-icon">⭐</span>
+    <span class="btn-label">Favoritos</span>
   </button>
 
   <button id="mostPlayedFilter">
@@ -2611,6 +2711,7 @@ body.sequence-active .tone-pill{
 
 </div>
 
+
 <div class="other-apps-menu" id="otherAppsMenu">
 
   <button class="other-app-button"
@@ -2622,31 +2723,34 @@ body.sequence-active .tone-pill{
     onclick="window.location.href='memorize-notas.html'">
     🎼 Memorize as Notas
   </button>
-   
+
   <button class="other-app-button"
     onclick="window.location.href='criador-cifras.html'">
-   ✨ Criador de Cifras
+    ✨ Criador de Cifras
   </button>
-  
+
   <button class="other-app-button"
     onclick="window.location.href='dicionario-acordes.html'">
-   🎸 Dicionário de Acordes
+    🎸 Dicionário de Acordes
   </button>
-  
-    <button class="other-app-button"
+
+  <button class="other-app-button"
     onclick="window.location.href='treinar-ritmo.html'">
-   🥁 Treinar Ritmo
-      
-	 <button class="other-app-button"
+    🥁 Treinar Ritmo
+  </button>
+
+  <button class="other-app-button"
     onclick="window.location.href='aprendendo-grego.html'">
-   📜 Aprendendo Grego
-   
-   <button class="other-app-button"
-  onclick="window.location.href='https://contexto-biblico.onrender.com'">
-  🏺 Contexto Bíblico
+    📜 Aprendendo Grego
+  </button>
+
+  <button class="other-app-button"
+    onclick="window.location.href='https://contexto-biblico.onrender.com'">
+    🏺 Contexto Bíblico
   </button>
 
 </div>
+
 
 </div>
   <div class="library-list" id="libraryList"></div>
@@ -2729,6 +2833,7 @@ const chromatic=[{name:'C'},{name:'Db'},{name:'D'},{name:'Eb'},{name:'E'},{name:
 
 let useSharps=localStorage.getItem('harpa_use_sharps')==='1';
 let startHalfDown=localStorage.getItem('harpa_start_half_down')==='1';
+let useProChords=localStorage.getItem('harpa_use_pro_chords')==='1';
 function toneMemoryKey(songId){return `harpa_tom_${songId}`}
 function loadToneMemory(songId){try{const v=localStorage.getItem(toneMemoryKey(songId));if(v===null)return null;const n=Number(v);return Number.isFinite(n)&&n>=0&&n<12?n:null}catch{return null}}
 
@@ -2812,6 +2917,90 @@ function findArrangementSong(song, arrangement){
   ) || null;
 }
 
+// Seleciona automaticamente a versão PRO quando disponível.
+function getPreferredArrangementSong(song){
+
+  if(!song || !useProChords){
+    return song;
+  }
+
+  return findArrangementSong(song,'PRO') || song;
+}
+
+/* =====================================================
+   MELODIA PRO — BUSCA SOMENTE CIFRAS PROFISSIONAIS
+   Ignora versões provisórias.
+   Preserva letras e estrutura da música original.
+   ===================================================== */
+
+function getProChordSections(song){
+
+  if(!song || !Array.isArray(song.sections)){
+    return null;
+  }
+
+  const proSong=findArrangementSong(song,'PRO');
+
+  if(!proSong || !Array.isArray(proSong.sections)){
+    return null;
+  }
+
+  // As estruturas precisam corresponder.
+  if(song.sections.length!==proSong.sections.length){
+    return null;
+  }
+
+  const normalizeLyric=text=>
+    String(text??'').replace(/\s+/g,' ').trim();
+
+  const mergedSections=[];
+
+  for(let si=0;si<song.sections.length;si++){
+
+    const originalSection=song.sections[si];
+    const proSection=proSong.sections[si];
+
+    if(
+      !Array.isArray(originalSection.lines) ||
+      !Array.isArray(proSection.lines) ||
+      originalSection.lines.length!==proSection.lines.length
+    ){
+      return null;
+    }
+
+    const mergedLines=[];
+
+    for(let li=0;li<originalSection.lines.length;li++){
+
+      const originalLine=originalSection.lines[li];
+      const proLine=proSection.lines[li];
+
+      // Não aplicar cifras em letras diferentes.
+      if(
+        normalizeLyric(originalLine.lyric)!==
+        normalizeLyric(proLine.lyric)
+      ){
+        return null;
+      }
+
+      mergedLines.push({
+        ...originalLine,
+        anchors:Array.isArray(proLine.anchors)
+          ? proLine.anchors.map(anchor=>({...anchor}))
+          : []
+      });
+    }
+
+    mergedSections.push({
+      ...originalSection,
+      lines:mergedLines
+    });
+  }
+
+  return mergedSections;
+}
+
+
 function getArrangementButtonsHtml(song){
   const category=String(song?.category || '').trim();
   if(!['Harpa Cristã','Harpa Cristã 2','Harpa Cristã Pro'].includes(category))return '';
@@ -2845,12 +3034,24 @@ function getSongStartIndex(songId){
     : getSongBaseToneIndex(song);
 }
 
-let currentSongId=localStorage.getItem('harpa_current_song')||'001'; // MEMORIZA HINO ABERTO //
+let currentSongId=localStorage.getItem('harpa_current_song')||'001';
+
 if(!findSongById(currentSongId)){
   currentSongId='001';
-  localStorage.setItem('harpa_current_song',currentSongId);
 }
+
+// Se PRO estiver ativado, abre a versão profissional automaticamente.
+const savedSong=findSongById(currentSongId);
+const preferredSong=getPreferredArrangementSong(savedSong);
+
+if(preferredSong){
+  currentSongId=preferredSong.id;
+}
+
+localStorage.setItem('harpa_current_song',currentSongId);
+
 let currentIndex=getSongStartIndex(currentSongId);
+
 let sectionsHidden = true;
  // getSongCategory(songs.find(s => s.id === currentSongId) || songs[0]) !== 'Louvor';  (FUNÇÃO INVERTER HIDEM DESATIVADA)
 let progressionMode=false;
@@ -5031,14 +5232,18 @@ document.getElementById('currentSongLabel').innerHTML =
   '</label>';
 
 const root=document.getElementById('song');
-  // Mostra o título antes da letra somente em Louvor.
+
+root.innerHTML='';
+
+// Mostra o título antes da letra somente em Louvor.
 if (String(s.category || '').trim().toLowerCase() === 'louvor') {
+
   const tituloLouvor = document.createElement('div');
   tituloLouvor.className = 'louvor-song-title';
   tituloLouvor.textContent = s.title;
+
   root.appendChild(tituloLouvor);
 }
-  root.innerHTML='';
 
   document.getElementById('score').classList.toggle(
     'louvor-mode',
@@ -5051,25 +5256,45 @@ if (String(s.category || '').trim().toLowerCase() === 'louvor') {
     tituloLouvor.textContent = s.title;
     root.appendChild(tituloLouvor);
   }*/
+  
+  document.getElementById('score').classList.toggle(
+  'melody-mode',
+  getSongCategory(s)==='Melody'
+);
+  
   const isLouvor = getSongCategory(s)==='Louvor';
+
+  // Recupera o arranjo personalizado somente para Louvor.
   const savedLouvorArrangement = isLouvor
     ? readSavedLouvorArrangement(s)
     : null;
-  const louvorArrangement = isLouvor
-    ? (savedLouvorArrangement || getLouvorArrangement(s))
-    : null;
+
+  // CIFRAS PRO — preferência global.
+  const proChordSections =
+    useProChords && !isLouvor
+      ? getProChordSections(s)
+      : null;
+
+// Usa cifras PRO quando houver correspondência.
+// Caso contrário, mantém as cifras originais.
+const renderSections = proChordSections || s.sections;
+
+const louvorArrangement = isLouvor
+  ? (savedLouvorArrangement || getLouvorArrangement(s))
+  : null;
+
 
   // Antes de o usuário personalizar o arranjo, Louvor mantém a repetição
   // automática do Coro na rolagem. Depois de personalizar, vale a ordem salva.
   const renderEntries = isLouvor
     ? (autoScrollMode && !savedLouvorArrangement
         ? getAutoScrollSections(
-            s.sections,
+            renderSections,
             s.skipChorusAfterLastVerse === true
           ).map((sectionData,index)=>({
             entry:{
               id:`auto-${s.id}-${index}`,
-              sourceIndex:Math.max(0,s.sections.indexOf(sectionData)),
+              sourceIndex:Math.max(0,renderSections.indexOf(sectionData)),
               copy:false
             },
             sectionData,
@@ -5083,10 +5308,10 @@ if (String(s.category || '').trim().toLowerCase() === 'louvor') {
       )
     : (autoScrollMode
         ? getAutoScrollSections(
-            s.sections,
+            renderSections,
             s.skipChorusAfterLastVerse === true
-          )
-        : s.sections
+           )
+           : renderSections
       ).map(sectionData=>({sectionData,entry:null,arrangementIndex:-1}));
 
   renderEntries.forEach(({sectionData,entry,arrangementIndex})=>{
@@ -5751,7 +5976,9 @@ if(historySongs.length){
         resetAutoScrollForNewSong();
         registerLouvorHistory(s);
 
-        currentSongId=s.id;
+        const songToOpen=getPreferredArrangementSong(s);
+
+        currentSongId=songToOpen.id;
         localStorage.setItem('harpa_current_song',currentSongId);
         currentIndex=getSongStartIndex(currentSongId);
         autoScrollSpeedLevel=loadAutoScrollMemory(currentSongId);
@@ -5840,7 +6067,9 @@ open.onclick=()=>{
   resetAutoScrollForNewSong();
   registerLouvorHistory(s);
 	//	sectionsHidden = getSongCategory(s) !== 'Louvor'; (FUNÇÃO INVERTER HIDEM DESATIVADA)
-        currentSongId=s.id;
+        const songToOpen=getPreferredArrangementSong(s);
+
+        currentSongId=songToOpen.id;
         localStorage.setItem('harpa_current_song',currentSongId);
         currentIndex=getSongStartIndex(currentSongId);
         autoScrollSpeedLevel=loadAutoScrollMemory(currentSongId);
@@ -6166,6 +6395,54 @@ document.getElementById('toggleHalfDown').onchange=e=>{
 };
 
 document.getElementById('toggleHalfDown').checked=startHalfDown;
+
+/* =====================================================
+   CHECKBOX CIFRAS PRO — ATIVAR / DESATIVAR
+   ===================================================== */
+
+
+document.getElementById('togglePro').checked=useProChords;
+
+document.getElementById('togglePro').onchange=e=>{
+
+  useProChords=e.target.checked;
+
+  localStorage.setItem(
+    'harpa_use_pro_chords',
+    useProChords?'1':'0'
+  );
+
+  const song=getCurrentSong();
+  let targetSong=song;
+
+  if(useProChords){
+
+    targetSong=findArrangementSong(song,'PRO') || song;
+
+  }else if(
+    String(song.category||'').trim()==='Harpa Cristã Pro'
+  ){
+
+    targetSong=findArrangementSong(song,'H1') || song;
+
+  }
+
+  if(targetSong.id!==currentSongId){
+
+    currentSongId=targetSong.id;
+
+    localStorage.setItem(
+      'harpa_current_song',
+      currentSongId
+    );
+
+    currentIndex=getSongStartIndex(currentSongId);
+  }
+
+  render();
+  centerOriginalTone();
+};
+
 
 document.getElementById('currentSongLabel').addEventListener('change',e=>{
   if(e.target.id!=='toneMemory')return;
