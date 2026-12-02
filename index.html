@@ -1221,8 +1221,8 @@ body.rolagem-ativa header.topbar.topbar-fade-rolagem {
 }
 
 
-/* 
-Título elegante das músicas de Louvor / INATIVO POR HORA
+ 
+Título elegante das músicas de Louvor / ATIVO POR HORA
 .score.louvor-mode .louvor-song-title {
   background: #ffffff;
   color: #704323;
@@ -1243,7 +1243,13 @@ Título elegante das músicas de Louvor / INATIVO POR HORA
   overflow-wrap: anywhere;
   box-shadow: 0 2px 5px rgba(80, 48, 20, .06);
 } 
-*/
+
+
+/* ******************************OCULTAR TÍTULO ACIMA DA LETRA*************** 
+.louvor-song-title{
+  display:none !important;
+}*/ 
+
 
 /* =========================
    MONTAGEM DA SEQUÊNCIA
@@ -2516,11 +2522,6 @@ label.library-check:has(#togglePro){
   accent-color:#B00000 !important;
 }
 
-/* ******************************OCULTAR TÍTULO ACIMA DA LETRA*********************************************************** */ 
-.louvor-song-title{
-  display:none !important;
-}
-
 /* LOUVOR — OCULTAR MARCAÇÃO E POSICIONAR ORGANIZADOR */
 .score.louvor-mode.section-markers-hidden
 .stanza-heading.has-arrangement-actions{
@@ -2552,6 +2553,67 @@ label.library-check:has(#togglePro){
   top:0;
   right:30px;
   z-index:5;
+}
+
+/* PLACA DO TÍTULO — LOUVOR */
+.score.louvor-mode .louvor-song-title{
+  display:block !important;
+  background:#ffffff !important;
+  color:#704323 !important;
+  border-left:2px solid #f58220 !important;
+  border-radius:8px;
+  padding:14px;
+  margin:0 7px 9px;
+  font-family:"Bahnschrift Light", Arial, sans-serif;
+  font-size:.93rem;
+  font-weight:900;
+  line-height:1.4;
+  box-shadow:0 2px 5px rgba(80,48,20,.06);
+}
+
+/* NOME DA MÚSICA — LARANJA */
+.score.louvor-mode .louvor-title-main{
+  color:#E66B16 !important;
+  font-family:'Bahnschrift',sans-serif;
+  font-weight:700;
+  font-style:normal;
+}
+
+/* ARTISTA — CINZA E ITÁLICO */
+.score.louvor-mode .louvor-title-artist{
+  color:#8290A0 !important;
+  font-family:'Bahnschrift Light',sans-serif;
+  font-weight:300;
+  font-style:italic;
+}
+
+/* =====================================================
+   VISOR GERAL — IDENTIDADE VISUAL 
+===================================================== */
+
+
+/* Número mais suave */
+#currentSongLabel .current-song-number{
+  color:#B99575 !important;
+  font-weight:700 !important;
+}
+
+/* Nome da música */
+#currentSongLabel .current-song-title{
+  color:#704323 !important;
+  font-weight:900 !important;
+}
+
+/* Artista */
+#currentSongLabel .current-song-artist{
+  color:#8290A0 !important;
+  font-weight:300 !important;
+  font-style:italic !important;
+}
+
+#fontDown,
+#fontUp{
+  display:none !important;
 }
 
 </style>
@@ -5261,31 +5323,56 @@ function render(){
   document.getElementById('currentTone').textContent=current;
   const arrangementButtons=getArrangementButtonsHtml(s);
 
+const partesTitulo = String(s.title || '').split(/\s*[•·]\s*/);
+
+const tituloHtml =
+  '<strong>' +
+    '<span class="current-song-number">' + s.number + ' — </span>' +
+    '<span class="current-song-title">' + partesTitulo[0] + '</span>' +
+    (partesTitulo.length > 1
+      ? '<span class="current-song-artist"> · ' +
+          partesTitulo.slice(1).join(' · ') +
+        '</span>'
+      : '') +
+  '</strong>';
+
 document.getElementById('currentSongLabel').innerHTML =
-  '<strong>' + s.number + ' — ' + s.title + '</strong>' +
+  tituloHtml +
   arrangementButtons +
   '<label class="tone-memory-check" title="Memorizar o tom desta música">' +
     '<input type="checkbox" id="toneMemory">' +
     '<span>salvar tom</span>' +
   '</label>';
 
-'</label>';
-
-// Mostra o título antes da letra somente em Louvor. DESATIVADO
-/*
-if (String(s.category || '').trim().toLowerCase() === 'louvor') {
-
-  const tituloLouvor = document.createElement('div');
-  tituloLouvor.className = 'louvor-song-title';
-  tituloLouvor.textContent = s.title;
-
-  root.appendChild(tituloLouvor);
-}
-*/
-
 const root = document.getElementById('song');
 
 root.innerHTML = '';
+
+// Mostra o título antes da letra somente em Louvor. DESATIVADO
+// Placa do título e artista — Louvor
+if (getSongCategory(s) === 'Louvor') {
+
+  const tituloLouvor = document.createElement('div');
+  tituloLouvor.className = 'louvor-song-title';
+
+  const partesTitulo = String(s.title || '').split(/\s*[•·]\s*/);
+
+  const nomeMusica = document.createElement('span');
+  nomeMusica.className = 'louvor-title-main';
+  nomeMusica.textContent = partesTitulo[0];
+
+  tituloLouvor.appendChild(nomeMusica);
+
+  if (partesTitulo.length > 1) {
+    const artista = document.createElement('span');
+    artista.className = 'louvor-title-artist';
+    artista.textContent = ' · ' + partesTitulo.slice(1).join(' · ');
+    tituloLouvor.appendChild(artista);
+  }
+
+  root.appendChild(tituloLouvor);
+}
+
 
 document.getElementById('score').classList.toggle(
   'louvor-mode',
