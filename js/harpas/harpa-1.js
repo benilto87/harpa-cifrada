@@ -7,7 +7,7 @@ window.HARPA_SONGS_H1 = [
 {
   id:'001',
   number:'001',
-  title:'CHUVAS DE GRAÇA',
+  title:'CHUVAS DE GRAÇA • Harpa',
   category:'Harpa Cristã',
   sourceToneIndex:9,
   maisTocada:true,

@@ -826,7 +826,7 @@ button.active{
   }
 
   .current-song{
-    order:50;
+    order:-1;
     max-width:none;
     flex:1 1 100%;
     padding:0 2px 2px;
@@ -1174,7 +1174,7 @@ body.rolagem-ativa #currentSongLabel > strong {
   display: none;
 }
 
-body.rolagem-ativa #currentSongLabel .tone-memory-check {
+body.rolagem-ativa .tone-pill .tone-memory-check {
   display: none;
 }
 
@@ -2611,10 +2611,31 @@ label.library-check:has(#togglePro){
   font-style:italic !important;
 }
 
-#fontDown,
+#fontDown, /* - E + DESATOVADPS */
 #fontUp{
   display:none !important;
 }
+
+/*.current-song-title{
+  color:#704323 !important;
+}
+
+.current-song-artist{
+  color:#8290A0 !important;
+  font-weight:300 !important;
+  font-style:italic !important;
+}*/
+
+ #currentSongLabel .arrangement-switch button{
+  padding:4px 5px;
+  font-size:.80rem !important;
+  font-weight:600;
+}
+
+/*#currentSongLabel .arrangement-switch button{
+  padding:4px 5px;
+  font-size:.90rem;
+}*/
 
 </style>
 </head>
@@ -2681,8 +2702,12 @@ label.library-check:has(#togglePro){
   <button class="action" id="reset" title="Tom original">↺</button>
   
   <div class="tone-pill">
-    
     <strong id="currentTone">Bb</strong>
+
+    <label class="tone-memory-check" title="Memorizar o tom desta música">
+      <input type="checkbox" id="toneMemory">
+      <span>salvar tom</span>
+    </label>
   </div>
 
 </div>
@@ -2986,8 +3011,17 @@ function findArrangementSong(song, arrangement){
   if(!song)return null;
 
   const number=String(song.number ?? '');
-  const title=String(song.title ?? '').trim().toLocaleLowerCase('pt-BR');
+
+  // Compara somente o nome do hino, ignorando o artista após o ponto.
+  const normalizeTitle = value =>
+    String(value ?? '')
+      .split(/[•·]/)[0]
+      .trim()
+      .toLocaleLowerCase('pt-BR');
+
+  const title=normalizeTitle(song.title);
   const occurrence=Number(song._arrangementOccurrence)||0;
+
   let source=[];
   let expectedId='';
   let expectedCategory='';
@@ -3011,7 +3045,7 @@ function findArrangementSong(song, arrangement){
   return source.find(candidate=>
     String(candidate._sourceId||candidate.id)===expectedId &&
     String(candidate.number ?? '')===number &&
-    String(candidate.title ?? '').trim().toLocaleLowerCase('pt-BR')===title &&
+    normalizeTitle(candidate.title)===title &&
     (Number(candidate._arrangementOccurrence)||0)===occurrence &&
     String(candidate.category ?? '').trim()===expectedCategory
   ) || null;
@@ -5337,12 +5371,7 @@ const tituloHtml =
   '</strong>';
 
 document.getElementById('currentSongLabel').innerHTML =
-  tituloHtml +
-  arrangementButtons +
-  '<label class="tone-memory-check" title="Memorizar o tom desta música">' +
-    '<input type="checkbox" id="toneMemory">' +
-    '<span>salvar tom</span>' +
-  '</label>';
+  tituloHtml + arrangementButtons;
 
 const root = document.getElementById('song');
 
@@ -6566,7 +6595,7 @@ document.getElementById('togglePro').onchange=e=>{
 };
 
 
-document.getElementById('currentSongLabel').addEventListener('change',e=>{
+document.querySelector('.tone-pill').addEventListener('change',e=>{
   if(e.target.id!=='toneMemory')return;
   if(e.target.checked){
     safeSet(toneMemoryKey(currentSongId),String(currentIndex));
