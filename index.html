@@ -2500,10 +2500,11 @@ body.sequence-active .tone-pill{
 .score.melody-mode .inline-chord,
 .score.melody-mode .verse-title{
   color:#405C70 !important; /* OU #AE870A OU #405C70 OU #564F06 #917108*/
+}
   
-  /* =====================================================
+/* =====================================================
    CHECKBOX PRO — VERMELHO DAS CIFRAS
-   ===================================================== */
+===================================================== */
 
 /* PRO — DESTAQUE VERMELHO */
 label.library-check:has(#togglePro){
@@ -2515,7 +2516,43 @@ label.library-check:has(#togglePro){
   accent-color:#B00000 !important;
 }
 
+/* ******************************OCULTAR TÍTULO ACIMA DA LETRA*********************************************************** */ 
+.louvor-song-title{
+  display:none !important;
+}
 
+/* LOUVOR — OCULTAR MARCAÇÃO E POSICIONAR ORGANIZADOR */
+.score.louvor-mode.section-markers-hidden
+.stanza-heading.has-arrangement-actions{
+  position:relative;
+  height:0 !important;
+  min-height:0 !important;
+  margin:0 !important;
+  overflow:visible;
+}
+
+.score.louvor-mode.section-markers-hidden
+.stanza-heading .verse-title{
+  display:none !important;
+}
+
+.score.louvor-mode.section-markers-hidden
+.stanza-heading .louvor-arrangement-open{
+  position:absolute !important;
+  top:0;
+  right:0;
+  left:auto;
+  margin:0 !important;
+  z-index:5;
+}
+
+.score.louvor-mode.section-markers-hidden
+.stanza-heading .louvor-arrangement-restore-quick{
+  position:absolute !important;
+  top:0;
+  right:30px;
+  z-index:5;
+}
 
 </style>
 </head>
@@ -5232,11 +5269,10 @@ document.getElementById('currentSongLabel').innerHTML =
     '<span>salvar tom</span>' +
   '</label>';
 
-const root=document.getElementById('song');
+'</label>';
 
-root.innerHTML='';
-
-// Mostra o título antes da letra somente em Louvor.
+// Mostra o título antes da letra somente em Louvor. DESATIVADO
+/*
 if (String(s.category || '').trim().toLowerCase() === 'louvor') {
 
   const tituloLouvor = document.createElement('div');
@@ -5245,18 +5281,16 @@ if (String(s.category || '').trim().toLowerCase() === 'louvor') {
 
   root.appendChild(tituloLouvor);
 }
+*/
 
-  document.getElementById('score').classList.toggle(
-    'louvor-mode',
-    getSongCategory(s)==='Louvor'
-  );
+const root = document.getElementById('song');
 
-  /*if (getSongCategory(s) === 'Louvor') {
-    const tituloLouvor = document.createElement('div');
-    tituloLouvor.className = 'louvor-song-title';
-    tituloLouvor.textContent = s.title;
-    root.appendChild(tituloLouvor);
-  }*/
+root.innerHTML = '';
+
+document.getElementById('score').classList.toggle(
+  'louvor-mode',
+  getSongCategory(s) === 'Louvor'
+);
   
   document.getElementById('score').classList.toggle(
   'melody-mode',
