@@ -2386,6 +2386,70 @@ window.HARPA_SONGS_H2 = [
   ]
 }
 ,
+
+/* =========================
+   111 — QUE MUDANÇA!
+========================= */
+
+{
+  id:'111-harpa2',
+  number:'111',
+  title:'QUE MUDANÇA! • Harpa',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:9,
+  maisTocada:true,
+  youtubeUrls:[{label:'Ouvir no YouTube — opção 1',url:'https://www.youtube.com/watch?v=VpSKjoDYaBQ&t=1s'},{label:'Ouvir no YouTube — opção 2',url:'https://www.youtube.com/watch?v=5McKVQYT1P8'}],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Que mudança em mim fez o meu bom Jesus,',anchors:[{pos:7,chord:'A'}]},
+      {lyric:'Vindo Ele ao meu coração.',anchors:[{pos:4,chord:'D'},{pos:22,chord:'A'}]},
+      {lyric:'Deu-me paz divinal, deu-me gozo e luz,',anchors:[{pos:8,chord:'A'}]},
+      {lyric:'Entrando no meu coração!',anchors:[{pos:3,chord:'B'},{pos:21,chord:'E'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Entrando no meu coração!',anchors:[{pos:4,chord:'A'}]},
+      {lyric:'Entrando no meu coração!',anchors:[{pos:4,chord:'D'},{pos:21,chord:'A'}]},
+      {lyric:'Que mudança em mim',anchors:[{pos:7,chord:'A'}]},
+      {lyric:'Fez o meu bom Jesus,',anchors:[{pos:7,chord:'A'}]},
+      {lyric:'Vindo Ele ao meu coração.',anchors:[{pos:5,chord:'A/E'},{pos:22,chord:'A'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Eu andava perdido, Jesus me salvou,',anchors:[{pos:6,chord:'A'}]},
+      {lyric:'Entrando no meu coração.',anchors:[{pos:4,chord:'D'},{pos:21,chord:'A'}]},
+      {lyric:'Meus pecados sem conta, Seu sangue lavou,',anchors:[{pos:8,chord:'A'}]},
+      {lyric:'Vindo Ele ao meu coração!',anchors:[{pos:5,chord:'B'},{pos:22,chord:'E'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'E agora, do céu, a certeza me deu,',anchors:[{pos:4,chord:'A'}]},
+      {lyric:'Entrando no meu coração.',anchors:[{pos:3,chord:'D'},{pos:21,chord:'A'}]},
+      {lyric:'Seu Espírito, o selo e penhor concedeu,',anchors:[{pos:6,chord:'A'}]},
+      {lyric:'Vindo Ele ao meu coração.',anchors:[{pos:5,chord:'B'},{pos:22,chord:'E'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Pelo vale da morte não temo passar!',anchors:[{pos:6,chord:'A'}]},
+      {lyric:'Com Ele no meu coração;',anchors:[{pos:4,chord:'D'},{pos:20,chord:'A'}]},
+      {lyric:'A cidade celeste me vai transportar,',anchors:[{pos:5,chord:'A'}]},
+      {lyric:'O guarda do meu coração.',anchors:[{pos:3,chord:'B'},{pos:21,chord:'E'}]}
+    ]
+    }
+  ]
+},
+
 /* =========================
    115 — TRABALHAI E ORAI
 ========================= */

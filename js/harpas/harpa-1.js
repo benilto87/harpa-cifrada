@@ -2347,6 +2347,69 @@ window.HARPA_SONGS_H1 = [
 },
 
 /* =========================
+   111 — QUE MUDANÇA!
+========================= */
+
+{
+  id:'111',
+  number:'111',
+  title:'QUE MUDANÇA! • Harpa',
+  category:'Harpa Cristã',
+  sourceToneIndex:7,
+  maisTocada:true,
+  youtubeUrls:[{label:'Ouvir no YouTube — opção 1',url:'https://www.youtube.com/watch?v=VpSKjoDYaBQ&t=1s'},{label:'Ouvir no YouTube — opção 2',url:'https://www.youtube.com/watch?v=5McKVQYT1P8'}],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Que mudança em mim fez o meu bom Jesus,',anchors:[{pos:7,chord:'G'}]},
+      {lyric:'Vindo Ele ao meu coração.',anchors:[{pos:4,chord:'C'},{pos:22,chord:'G'}]},
+      {lyric:'Deu-me paz divinal, deu-me gozo e luz,',anchors:[{pos:8,chord:'G'}]},
+      {lyric:'Entrando no meu coração!',anchors:[{pos:3,chord:'A'},{pos:21,chord:'D'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Entrando no meu coração!',anchors:[{pos:4,chord:'G'}]},
+      {lyric:'Entrando no meu coração!',anchors:[{pos:4,chord:'C'},{pos:21,chord:'G'}]},
+      {lyric:'Que mudança em mim',anchors:[{pos:7,chord:'G'}]},
+      {lyric:'Fez o meu bom Jesus,',anchors:[{pos:7,chord:'G'}]},
+      {lyric:'Vindo Ele ao meu coração.',anchors:[{pos:5,chord:'G/D'},{pos:22,chord:'G'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Eu andava perdido, Jesus me salvou,',anchors:[{pos:6,chord:'G'}]},
+      {lyric:'Entrando no meu coração.',anchors:[{pos:4,chord:'C'},{pos:21,chord:'G'}]},
+      {lyric:'Meus pecados sem conta, Seu sangue lavou,',anchors:[{pos:8,chord:'G'}]},
+      {lyric:'Vindo Ele ao meu coração!',anchors:[{pos:5,chord:'A'},{pos:22,chord:'D'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'E agora, do céu, a certeza me deu,',anchors:[{pos:4,chord:'G'}]},
+      {lyric:'Entrando no meu coração.',anchors:[{pos:3,chord:'C'},{pos:21,chord:'G'}]},
+      {lyric:'Seu Espírito, o selo e penhor concedeu,',anchors:[{pos:6,chord:'G'}]},
+      {lyric:'Vindo Ele ao meu coração.',anchors:[{pos:5,chord:'A'},{pos:22,chord:'D'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Pelo vale da morte não temo passar!',anchors:[{pos:6,chord:'G'}]},
+      {lyric:'Com Ele no meu coração;',anchors:[{pos:4,chord:'C'},{pos:20,chord:'G'}]},
+      {lyric:'A cidade celeste me vai transportar,',anchors:[{pos:5,chord:'G'}]},
+      {lyric:'O guarda do meu coração.',anchors:[{pos:3,chord:'A'},{pos:21,chord:'D'}]}
+    ]
+    }
+  ]
+},
+
+/* =========================
    115 — TRABALHAI E ORAI
 ========================= */
 
@@ -7934,7 +7997,7 @@ window.HARPA_SONGS_H1 = [
     {
       label:'1ª Parte',
       lines:[
-        {lyric:'Bem mais que as forças,   poder e reis',anchors:[{pos:18,chord:'C'},{pos:27,chord:'D'},{pos:34,chord:'G'}]},
+        {lyric:'Bem mais que as forças,   poder e reis',anchors:[{pos:0,chord:'G'},{pos:18,chord:'C'},{pos:27,chord:'D'},{pos:34,chord:'G'}]},
         {lyric:'Que a natureza e tudo que se fez',anchors:[{pos:12,chord:'C'},{pos:18,chord:'D'},{pos:30,chord:'G'}]},
         {lyric:'Bem mais que tudo, criado por tuas mã______os',anchors:[{pos:10,chord:'Em'},{pos:22,chord:'D'},{pos:32,chord:'C'},{pos:44,chord:'G'}]},
         {lyric:'Deus, tu és início, meio e fim',anchors:[{pos:2,chord:'Am'},{pos:26,chord:'D'}]},
