@@ -748,6 +748,7 @@ Ele nos dá fortaleza e ricas bênçãos sem par</textarea>
     <div class="code-actions">
       <button id="applyCodeBtn" class="active">APLICAR CÓDIGO</button>
       <button id="updateCodeBtn">ATUALIZAR CÓDIGO</button>
+      <button id="downloadTxtBtn">BAIXAR .TXT</button>
     </div>
     <div class="hint">
       O código agora é editável. <b>APLICAR CÓDIGO</b> leva o que está escrito para as outras telas.
@@ -2208,6 +2209,44 @@ Ele nos dá fortaleza e ricas bênçãos sem par`;
   document.getElementById('autoBtn').classList.remove('active');
 
   parseSource();
+  
+  document.getElementById('downloadTxtBtn').addEventListener('click',()=>{
+  const content = codeEditor.value;
+
+  if(!content.trim()){
+    status.textContent = 'Não há código para salvar.';
+    return;
+  }
+
+  const number = document.getElementById('songNumber').value.trim() || '001';
+  const title = document.getElementById('songTitle').value.trim() || 'musica';
+
+  const safeTitle = title
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g,'')
+    .replace(/[^a-zA-Z0-9_-]+/g,'_');
+
+  const filename = `${number}_${safeTitle}.txt`;
+
+  const blob = new Blob(
+    ['\uFEFF' + content],
+    {type:'text/plain;charset=utf-8'}
+  );
+
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+
+  link.href = url;
+  link.download = filename;
+
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+
+  URL.revokeObjectURL(url);
+
+  status.textContent = `Arquivo ${filename} salvo.`;
+});
 </script>
 </body>
 </html>
