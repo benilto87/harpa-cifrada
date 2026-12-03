@@ -1,9 +1,11 @@
-
-const CACHE_NAME = 'harpa-cifrada-v1';
+const CACHE_NAME = 'harpa-cifrada-v3';
 
 const ARQUIVOS = [
   '/',
   '/index.html',
+  '/manifest.webmanifest',
+  '/icons/icon-192.png',
+  '/icons/icon-512.png',
   '/js/harpas/harpa-1.js',
   '/js/harpas/harpa-2.js',
   '/js/harpas/harpa-pro.js',
@@ -17,22 +19,32 @@ const ARQUIVOS = [
   '/audio/deus-velara.mp3'
 ];
 
+// INSTALAÇÃO E ARMAZENAMENTO INICIAL
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches.open(CACHE_NAME)
-      .then(async cache => {
-        for (const arquivo of ARQUIVOS) {
-          try {
-            await cache.add(arquivo);
-          } catch (erro) {
-            console.warn('Arquivo não armazenado:', arquivo);
+    (async () => {
+      const cache = await caches.open(CACHE_NAME);
+
+      for (const arquivo of ARQUIVOS) {
+        try {
+          const response = await fetch(arquivo, {
+            cache: 'no-store'
+          });
+
+          if (response.ok) {
+            await cache.put(arquivo, response);
           }
+        } catch (erro) {
+          console.warn('Arquivo não armazenado:', arquivo);
         }
-      })
-      .then(() => self.skipWaiting())
+      }
+
+      await self.skipWaiting();
+    })()
   );
 });
 
+// ATIVAÇÃO E LIMPEZA DOS CACHES ANTIGOS
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys =>
@@ -48,6 +60,7 @@ self.addEventListener('activate', event => {
   );
 });
 
+// ÚNICO BLOCO DE INTERCEPTAÇÃO DE REQUISIÇÕES
 self.addEventListener('fetch', event => {
   const request = event.request;
 
@@ -57,24 +70,68 @@ self.addEventListener('fetch', event => {
 
   if (url.origin !== self.location.origin) return;
 
-  // Páginas: tenta a versão online; se falhar, usa a salva.
+  // PÁGINAS: REDE PRIMEIRO
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request)
-        .then(response => {
+      (async () => {
+        try {
+          const response = await fetch(request, {
+            cache: 'no-store'
+          });
+
           if (response.ok) {
-            const copia = response.clone();
-            caches.open(CACHE_NAME)
-              .then(cache => cache.put('/index.html', copia));
+            const cache = await caches.open(CACHE_NAME);
+            await cache.put('/index.html', response.clone());
           }
+
           return response;
-        })
-        .catch(() => caches.match('/index.html'))
+
+        } catch (erro) {
+          const cached = await caches.match('/index.html');
+
+          if (cached) return cached;
+
+          throw erro;
+        }
+      })()
     );
+
     return;
   }
 
-  // Arquivos: usa primeiro a cópia armazenada.
+  // JAVASCRIPT: REDE PRIMEIRO, CACHE COMO ALTERNATIVA
+  if (
+    request.destination === 'script' ||
+    url.pathname.endsWith('.js')
+  ) {
+    event.respondWith(
+      (async () => {
+        try {
+          const response = await fetch(request, {
+            cache: 'no-store'
+          });
+
+          if (response.ok) {
+            const cache = await caches.open(CACHE_NAME);
+            await cache.put(request, response.clone());
+          }
+
+          return response;
+
+        } catch (erro) {
+          const cached = await caches.match(request);
+
+          if (cached) return cached;
+
+          throw erro;
+        }
+      })()
+    );
+
+    return;
+  }
+
+  // DEMAIS ARQUIVOS: CACHE PRIMEIRO
   event.respondWith(
     caches.match(request).then(cached => {
       if (cached) return cached;
@@ -82,9 +139,11 @@ self.addEventListener('fetch', event => {
       return fetch(request).then(response => {
         if (response.ok) {
           const copia = response.clone();
+
           caches.open(CACHE_NAME)
             .then(cache => cache.put(request, copia));
         }
+
         return response;
       });
     })
