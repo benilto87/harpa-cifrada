@@ -2611,6 +2611,12 @@ label.library-check:has(#togglePro){
   font-style:italic !important;
 }
 
+#currentSongLabel .current-song-artist.harpa-pro-label {
+  color: #c62828 !important;
+  font-weight: 700 !important;
+}
+
+
 #fontDown, /* - E + DESATOVADPS */
 #fontUp{
   display:none !important;
@@ -5369,21 +5375,36 @@ function render(){
 
 const partesTitulo = String(s.title || '').split(/\s*[•·]\s*/);
 
-const mostrarHarpa =
-  getSongCategory(s) === 'Harpa Cristã' &&
-  !partesTitulo.slice(1).join(' ').toLowerCase().includes('harpa');
+const categoriaAtual = String(getSongCategory(s) || '').trim();
+
+let identificacaoHarpa = '';
+
+if (categoriaAtual === 'Harpa Cristã') {
+  identificacaoHarpa = 'Harpa';
+} else if (categoriaAtual === 'Harpa Cristã 2') {
+  identificacaoHarpa = 'Harpa 2';
+} else if (categoriaAtual === 'Harpa Cristã Pro') {
+  identificacaoHarpa = 'Harpa pro';
+}
+
+// Remove identificações antigas para evitar duplicação.
+const artistas = partesTitulo.slice(1).filter(parte =>
+  !/^harpa(?:\s*(?:1|2|pro))?$/i.test(parte.trim())
+);
 
 const tituloHtml =
   '<strong>' +
     '<span class="current-song-number">' + s.number + ' — </span>' +
     '<span class="current-song-title">' + partesTitulo[0] + '</span>' +
-    (partesTitulo.length > 1
+    (artistas.length
       ? '<span class="current-song-artist"> · ' +
-          partesTitulo.slice(1).join(' · ') +
+          artistas.join(' · ') +
         '</span>'
       : '') +
-    (mostrarHarpa
-      ? '<span class="current-song-artist"> · Harpa</span>'
+    (identificacaoHarpa
+      ? '<span class="current-song-artist' +
+          (categoriaAtual === 'Harpa Cristã Pro' ? ' harpa-pro-label' : '') +
+          '"> · ' + identificacaoHarpa + '</span>'
       : '') +
   '</strong>';
 
