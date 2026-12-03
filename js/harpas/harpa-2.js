@@ -6189,6 +6189,67 @@ window.HARPA_SONGS_H2 = [
 }
 ,
 /* =========================
+   399 — TERRA DE JESUS
+========================= */
+
+{
+  id:'399-harpa2',
+  number:'399',
+  title:'TERRA DE JESUS',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=5yezOZ1lVTA'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=yfJzgSteiMw'
+    }
+  ], 
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Deste mundo, sim, além, há um país de luz;',anchors:[{pos:7,chord:'Eb'},{pos:27,chord:'Ab'},{pos:38,chord:'Eb'}]},
+      {lyric:'Oh! Não queres ir lá? Oh! Não queres ir lá?',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Bb'},{pos:40,chord:'Eb'}]},
+      {lyric:'Onde as trevas não se vêem, pois brilha ali Jesus;',anchors:[{pos:8,chord:'Eb'},{pos:33,chord:'Ab'},{pos:46,chord:'Eb'}]},
+      {lyric:'Oh! Não queres ir lá? Oh! Não queres ir lá?',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Bb'},{pos:39,chord:'Eb'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Terra de Jesus, terra de amor!',anchors:[{pos:0,chord:'Ab'},{pos:16,chord:'Eb'}]},
+      {lyric:'Oh! Não queres ir lá? Oh! Não queres ir lá?',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Bb'},{pos:39,chord:'Eb'}]},
+      {lyric:'Onde brilha a luz do meu Salvador;',anchors:[{pos:0,chord:'Ab'},{pos:18,chord:'Eb'}]},
+      {lyric:'Oh! Não queres ir lá? Oh! Não queres ir lá?',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Bb'},{pos:39,chord:'Eb'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Pelas portas de fulgor, não pode o mal entrar;',anchors:[{pos:7,chord:'Eb'},{pos:28,chord:'Ab'},{pos:42,chord:'Eb'}]},
+      {lyric:'Oh! Não queres ir lá? Oh! Não queres ir lá?',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Bb'},{pos:40,chord:'Eb'}]},
+      {lyric:'Nem a morte, luto ou dor, no céu terão lugar,',anchors:[{pos:6,chord:'Eb'},{pos:29,chord:'Ab'},{pos:41,chord:'Eb'}]},
+      {lyric:'Oh! Não queres ir lá? Oh! Não queres ir lá?',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Bb'},{pos:39,chord:'Eb'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Oh! Que divinal mansão Jesus nos preparou!',anchors:[{pos:8,chord:'Eb'},{pos:26,chord:'Ab'},{pos:38,chord:'Eb'}]},
+      {lyric:'Oh! Não queres ir lá? Oh! Não queres ir lá?',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Bb'},{pos:40,chord:'Eb'}]},
+      {lyric:'Onde todos os irmãos vão ver quem os salvou,',anchors:[{pos:6,chord:'Eb'},{pos:26,chord:'Ab'},{pos:40,chord:'Eb'}]},
+      {lyric:'Oh! Não queres ir lá? Oh! Não queres ir lá?',anchors:[{pos:0,chord:'Eb'},{pos:17,chord:'Bb'},{pos:40,chord:'Eb'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    400 — EM JESUS
 ========================= */
 
