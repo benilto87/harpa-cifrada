@@ -3202,6 +3202,7 @@ let autoScrollSegmentStartTime=0;
 let autoScrollSegmentStartY=0;
 let autoScrollSegmentDuration=180000;
 let autoScrollResumeY=null; let autoScrollSequenceSegments=null; let autoScrollSequenceIndex=0;
+let autoScrollManualInput=false;
 let fontScale=.80;
 const MIN_FONT_SCALE=.75,MAX_FONT_SCALE=1.35,FONT_STEP=.05;
 
@@ -3730,6 +3731,14 @@ function getAutoScrollSections(
   return result.length ? result : sections;
 }
 
+function autoScrollTo(y){
+  window.scrollTo({
+    left:window.scrollX,
+    top:y,
+    behavior:'instant'
+  });
+}
+
 function getAutoScrollMax(){return Math.max(0,document.documentElement.scrollHeight-window.innerHeight)}
 function getAutoScrollMultiplier(){return Math.pow(1.15,autoScrollSpeedLevel)}
 function getSequenceEntryDurationSeconds(entry){
@@ -3819,29 +3828,12 @@ function updateAutoScrollPanel(){
 function cancelAutoScrollFrame(){
   if(autoScrollFrame){cancelAnimationFrame(autoScrollFrame);autoScrollFrame=0;}
 }
-function resetAutoScrollForNewSong(){
-  cancelAutoScrollFrame();
-  clearTimeout(autoScrollFadeTimer);
-  autoScrollFadeTimer=0;
 
-  autoScrollRunning=false;
-  autoScrollMode=false;
-  autoScrollResumeY=null;
-  autoScrollSequenceSegments=null;
-  autoScrollSequenceIndex=0;
-
-  const panel=document.getElementById('autoScrollPanel');
-  if(panel){
-    panel.classList.add('hidden');
-    panel.classList.remove('fade-50');
-  }
-
-  updateAutoScrollPanel();
-}
 /* =========================================================
    FIM DA ROLAGEM
    Mantém a visualização própria da rolagem no final.
    ========================================================= */
+autoScrollResumeY=null;
 
 function finishAutoScroll(){
 
@@ -3871,12 +3863,13 @@ if(panel){
 }
 
   // Não há mais posição para retomar
+  autoScrollManualInput=false;
   autoScrollResumeY=null;
   autoScrollSequenceSegments=null;
   autoScrollSequenceIndex=0;
 
   // Garante que fique exatamente no final
-  window.scrollTo(0,getAutoScrollMax());
+  autoScrollTo(getAutoScrollMax());
 
   // Mantém a plaquinha visível e atualiza o botão para ▶
   updateAutoScrollPanel();
@@ -3955,7 +3948,7 @@ function autoScrollTick(now){
     const elapsed=now-autoScrollSegmentStartTime;
     const p=Math.min(1,elapsed/Math.max(1,autoScrollSegmentDuration));
     const y=autoScrollSegmentStartY+(segment.endY-autoScrollSegmentStartY)*p;
-    window.scrollTo(0,y);
+    autoScrollTo(y);
 
     if(p>=1){
       const nextIndex=autoScrollSequenceIndex+1;
@@ -3978,7 +3971,7 @@ function autoScrollTick(now){
   const elapsed=now-autoScrollSegmentStartTime;
   const p=Math.min(1,elapsed/Math.max(1,autoScrollSegmentDuration));
   const y=autoScrollSegmentStartY+(maxY-autoScrollSegmentStartY)*p;
-  window.scrollTo(0,y);
+  autoScrollTo(y);
   if(p>=1){finishAutoScroll();return;}
   autoScrollFrame=requestAnimationFrame(autoScrollTick);
 }
@@ -4048,6 +4041,7 @@ document.querySelector('header.topbar')?.addEventListener(
 );
 
 function startAutoScroll(){
+  autoScrollManualInput=false;
   const panel=document.getElementById('autoScrollPanel');
 
   if(panel){
@@ -4080,14 +4074,14 @@ function startAutoScroll(){
       if(!autoScrollSequenceSegments){finishAutoScroll();return;}
       const index=autoScrollSequenceSegments.findIndex(segment=>startY<segment.endY);
       if(index<0){finishAutoScroll();return;}
-      window.scrollTo(0,startY);
+      autoScrollTo(startY);
       startSequenceScrollSegment(index,startY,performance.now());
     }else{
       autoScrollSequenceSegments=null;
       autoScrollSegmentStartY=startY;
       autoScrollSegmentStartTime=performance.now();
       autoScrollSegmentDuration=getAutoScrollDurationMs()*Math.max(0,(maxY-startY)/maxY);
-      window.scrollTo(0,startY);
+      autoScrollTo(startY);
     }
 
     autoScrollFrame=requestAnimationFrame(autoScrollTick);
@@ -4100,15 +4094,31 @@ function stopAutoScroll(){
   autoScrollMode=true;
   updateAutoScrollPanel();
 }
+
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden && autoScrollRunning){
+    stopAutoScroll();
+  }
+});
+
+['wheel','touchstart','pointerdown','keydown'].forEach(type=>{
+  window.addEventListener(type,()=>{
+    if(autoScrollMode && !autoScrollRunning){
+      autoScrollManualInput=true;
+    }
+  },{passive:true});
+});
 /* =========================================================
    SCROLL MANUAL DURANTE A PAUSA
    ========================================================= */
 window.addEventListener('scroll',()=>{
-
-  if(autoScrollMode && !autoScrollRunning){
+  if(
+    autoScrollMode &&
+    !autoScrollRunning &&
+    autoScrollManualInput
+  ){
     autoScrollResumeY=window.scrollY;
   }
-
 },{passive:true});
 
 function setAutoScrollSpeed(level){
@@ -6055,6 +6065,8 @@ function resetAutoScrollForNewSong(){
   updateAutoScrollPanel();
 }
 
+autoScrollSequenceSegments=null;
+autoScrollSequenceIndex=0;
 
 /* =========================================================
    BIBLIOTECA DE MÚSICAS
