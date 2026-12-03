@@ -6187,6 +6187,67 @@ window.HARPA_SONGS_PRO = [
 }
 ,
 /* =========================
+   407 — Ó CRIADOR BENDITO
+========================= */
+
+{
+  id:'407-prov',
+  number:'407',
+  title:'Ó CRIADOR BENDITO',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:5,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=WrNsU_4ccJo'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=Fdj8xRTxjRE'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Ó Criador bendito, ó fonte de esperança,',anchors:[{pos:3,chord:'F'},{pos:22,chord:'C'},{pos:34,chord:'F'}]},
+      {lyric:'A Ti, ó Pai contritos, buscamos com confiança;',anchors:[{pos:2,chord:'Bb'},{pos:26,chord:'C'},{pos:41,chord:'F'}]},
+      {lyric:'Nos deste em herança a glória sempiterna;',anchors:[{pos:5,chord:'F'},{pos:24,chord:'C'},{pos:36,chord:'F'}]},
+      {lyric:'O pão da vida eterna, o manda-nos dos céus!',anchors:[{pos:3,chord:'Bb'},{pos:25,chord:'C'},{pos:39,chord:'F'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Excelso Criador, supremo benfeitor,',anchors:[{pos:3,chord:'C'},{pos:32,chord:'F'}]},
+      {lyric:'O Teu amor derrama em nós, qual viva chama',anchors:[{pos:3,chord:'Bb'},{pos:23,chord:'C'},{pos:39,chord:'F'}]},
+      {lyric:'Excelso Criador, supremo benfeitor,',anchors:[{pos:2,chord:'C'},{pos:31,chord:'F'}]},
+      {lyric:'O Teu amor derrama, por Teu Consolador.',anchors:[{pos:2,chord:'Bb'},{pos:25,chord:'C'},{pos:36,chord:'F'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Unidos esperamos o Teu celeste ensino;',anchors:[{pos:1,chord:'F'},{pos:20,chord:'C'},{pos:33,chord:'F'}]},
+      {lyric:'Ó manda, suplicamos por Teu poder divino;',anchors:[{pos:3,chord:'Bb'},{pos:25,chord:'C'},{pos:36,chord:'F'}]},
+      {lyric:'Aceita este hino, que nós a Ti cantamos,',anchors:[{pos:2,chord:'F'},{pos:22,chord:'C'},{pos:35,chord:'F'}]},
+      {lyric:'Pois gratos Te louvamos, por Tua salvação.',anchors:[{pos:5,chord:'Bb'},{pos:30,chord:'C'},{pos:39,chord:'F'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'O coração se alegra e a alma está contente',anchors:[{pos:3,chord:'F'},{pos:23,chord:'C'},{pos:38,chord:'F'}]},
+      {lyric:'No dia em que se entrega ao Deus onipotente;',anchors:[{pos:3,chord:'Bb'},{pos:29,chord:'C'},{pos:39,chord:'F'}]},
+      {lyric:'Que paz profunda sente a alma do perdido',anchors:[{pos:5,chord:'F'},{pos:25,chord:'C'},{pos:36,chord:'F'}]},
+      {lyric:'Que hoje é um remido por Cristo, o Salvador!',anchors:[{pos:4,chord:'Bb'},{pos:26,chord:'C'},{pos:41,chord:'F'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    409 — TRABALHADORES DO EVANGELHO
 ========================= */
 
@@ -6296,6 +6357,66 @@ window.HARPA_SONGS_PRO = [
   ]
 }
 ,
+/* =========================
+   418 — SOU UM SOLDADO
+========================= */
+
+{
+  id:'418-prov',
+  number:'418',
+  title:'SOU UM SOLDADO',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:7,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=yPlR6wy0uDc'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=lupS422p-pc'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Sou um soldado de Jesus / E servo do Senhor;',anchors:[{pos:5,chord:'G'},{pos:29,chord:'D'},{pos:41,chord:'G'}]},
+      {lyric:'Não temerei levar a cruz, / Sofrendo grande dor.',anchors:[{pos:5,chord:'G'},{pos:31,chord:'D'},{pos:45,chord:'G'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Depois da batalha me coroará,',anchors:[{pos:3,chord:'G'}]},
+      {lyric:'Deus me coroará;',anchors:[{pos:5,chord:'D'}]},
+      {lyric:'Deus me coroará;',anchors:[{pos:5,chord:'G'}]},
+      {lyric:'Depois da batalha me coroará,',anchors:[{pos:3,chord:'G'}]},
+      {lyric:'Na celestial mansão;',anchors:[{pos:5,chord:'C'},{pos:10,chord:'D'},{pos:17,chord:'G'}]},
+      {lyric:'Lá verei o meu Rei,',anchors:[{pos:6,chord:'D'},{pos:16,chord:'G'}]},
+      {lyric:'E terei meu galardão,',anchors:[{pos:5,chord:'G'},{pos:18,chord:'D'}]},
+      {lyric:'Depois da batalha me coroará,',anchors:[{pos:3,chord:'G'}]},
+      {lyric:'Na cidade de Sião!',anchors:[{pos:5,chord:'C'},{pos:7,chord:'D'},{pos:15,chord:'G'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Lutaram outros sem temor, / Mui forte hei de ser;',anchors:[{pos:2,chord:'G'},{pos:32,chord:'D'},{pos:46,chord:'G'}]},
+      {lyric:'Pelejarei por meu Senhor, / Confiando em Seu poder.',anchors:[{pos:2,chord:'G'},{pos:33,chord:'D'},{pos:48,chord:'G'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Se eu for fiel ao meu Jesus / E não voltar p’ra trás,',anchors:[{pos:4,chord:'G'},{pos:33,chord:'D'},{pos:50,chord:'G'}]},
+      {lyric:'Alcançarei no céu de luz, / Lugar de santa paz.',anchors:[{pos:3,chord:'G'},{pos:31,chord:'D'},{pos:44,chord:'G'}]}
+    ]
+    }
+  ]
+},
 /* =========================
    419 — VINDE, PECADORES
 ========================= */

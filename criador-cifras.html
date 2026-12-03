@@ -133,6 +133,58 @@
     line-height:1.45;
     margin-top:7px;
   }
+  .metadata-options{
+    display:grid;
+    gap:9px;
+    margin-top:12px;
+    padding:10px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    background:#faf7f1;
+  }
+  .metadata-check{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    margin:0;
+    color:var(--ink);
+    font-size:.86rem;
+    font-weight:700;
+    letter-spacing:0;
+    text-transform:none;
+    cursor:pointer;
+  }
+  .metadata-check input{
+    width:17px;
+    height:17px;
+    margin:0;
+    padding:0;
+    accent-color:var(--accent);
+    flex:0 0 17px;
+  }
+  .youtube-fields[hidden]{display:none}
+  .mobile-nudge-options{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:6px 12px;
+    margin:10px 0 9px;
+    padding:9px 11px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    background:#faf7f1;
+  }
+  .mobile-nudge-options .metadata-check{margin:0}
+  .mobile-nudge-options .hint{margin:0;font-size:.73rem}
+  #enableMobileNudges{accent-color:var(--accent)}
+  #youtubeUrls{
+    min-height:82px;
+    height:82px;
+    resize:vertical;
+    white-space:pre-wrap;
+    font:400 13px/1.4 "Courier New",monospace;
+  }
   .actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
   .status{
     min-height:20px;
@@ -175,10 +227,53 @@
     border-radius:5px;
   }
   .anchor-chord:hover,.anchor-chord.selected{
-    background:#eadccb;
-    outline:1px solid #d8c1a4;
+    background:#f1e4d3;
+    outline:1px solid #c9a982;
+    box-shadow:0 2px 6px rgba(76,49,25,.12);
   }
   .anchor-chord:active{cursor:grabbing}
+
+  /* Controles compactos de ajuste fino no celular */
+  .mobile-nudge-btn{
+    position:absolute;
+    top:-1px;
+    z-index:9;
+    display:grid;
+    place-items:center;
+    width:23px;
+    height:24px;
+    min-height:24px;
+    padding:0 0 2px;
+    border:1px solid #d8c3a8;
+    border-radius:8px;
+    background:linear-gradient(180deg,#fffdf9 0%,#f3e9dc 100%);
+    color:#80502b;
+    font:700 23px/1 Georgia,"Times New Roman",serif;
+    box-shadow:0 2px 5px rgba(65,45,27,.13),inset 0 1px 0 rgba(255,255,255,.9);
+    display:grid;
+    place-items:center;
+    touch-action:none;
+    user-select:none;
+    -webkit-user-select:none;
+    -webkit-tap-highlight-color:transparent;
+    transition:background .12s ease,box-shadow .12s ease,border-color .12s ease,transform .12s ease;
+  }
+  .mobile-nudge-btn:hover{
+    border-color:#b88751;
+    background:#f0e1ce;
+    color:#633b1d;
+  }
+  .mobile-nudge-btn:active{
+    transform:translateY(1px) scale(.94);
+    border-color:#9a6536;
+    background:#7a4a24;
+    color:#fffaf4;
+    box-shadow:0 1px 2px rgba(65,45,27,.18),inset 0 1px 2px rgba(0,0,0,.12);
+  }
+  .mobile-nudge-btn:focus-visible{
+    outline:2px solid #b88751;
+    outline-offset:1px;
+  }
   .ruler{
     position:absolute;
     left:0;
@@ -501,17 +596,51 @@
     .visual-add-lyrics,.visual-edit-lyrics{font-size:19px}
     .preview-shell.mobile-preview .lyrics{font-size:19px}
   }
+  .transposer-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:36px;
+  padding:8px 12px;
+  border:1px solid #b88751;
+  border-radius:9px;
+  background:#f3e9dc;
+  color:#7a4a24;
+  text-decoration:none;
+  font:700 13px Arial,sans-serif;
+  white-space:nowrap;
+  cursor:pointer;
+  transition:background .2s, transform .2s;
+}
+
+.transposer-btn:hover{
+  background:#e9d7c1;
+  transform:translateY(-1px);
+}
+
+@media(max-width:600px){
+  .transposer-btn{
+    min-height:34px;
+    padding:7px 9px;
+    font-size:11px;
+  }
+}
 </style>
 </head>
 <body>
 <header>
   <div class="top">
+  <a href="transpositor_unitario_semitom.html"
+   target="_blank"
+   class="transposer-btn">
+   🎼 TRANSPOSITOR
+</a>
     <a class="back-arrow" href="index.html" title="Voltar para a Harpa Cifrada" aria-label="Voltar para a Harpa Cifrada">←</a>
     <div class="brand">HarpaCifrada — Editor de Cifras</div>
     <button id="addBtn" class="add-action">ACRESCENTAR</button>
     <div class="mode" aria-label="Modo do editor">
-      <button id="autoBtn" class="active">AUTOMÁTICO</button>
-      <button id="fineBtn">AJUSTE FINO</button>
+      <button id="autoBtn">AUTOMÁTICO</button>
+      <button id="fineBtn" class="active">AJUSTE FINO</button>
     </div>
     <button id="copyBtn">COPIAR CÓDIGO</button>
   </div>
@@ -536,12 +665,35 @@
 
     <label for="songCategory">Categoria</label>
     <select id="songCategory">
-      <option value="Harpa Cristã" selected>Harpa Cristã</option>
+      <option value="Harpa Cristã" selected>Harpa Cristã — H1</option>
+      <option value="Harpa Cristã 2">Harpa Cristã 2 — H2</option>
+      <option value="Harpa Cristã Pro">Harpa Cristã Pro</option>
+      <option value="Melody">Melody — Harpa Melody</option>
       <option value="Louvor">Louvor</option>
+      <option value="Harpa Cristã Provisória">Músicas provisórias</option>
     </select>
+    <div class="hint">O identificador é criado automaticamente conforme a categoria: H1 <b>001</b>, H2 <b>001-harpa2</b>, Pro <b>001-pro</b>, Melody <b>001-mel</b>, Louvor <b>1100</b> e Harpa Cristã Provisória <b>001-prov</b>.</div>
+    <div class="hint" id="categoryTarget">Destino no aplicativo: <b>window.HARPA_SONGS_H1</b></div>
 
     <label for="songTitle">Título</label>
     <input id="songTitle" value="Chuvas de Graça">
+
+    <div class="metadata-options">
+      <label class="metadata-check" for="maisTocada">
+        <input type="checkbox" id="maisTocada">
+        <span>Marcar como mais tocada (`maisTocada:true`)</span>
+      </label>
+      <label class="metadata-check" for="includeYoutube">
+        <input type="checkbox" id="includeYoutube">
+        <span>Adicionar link(s) do YouTube</span>
+      </label>
+      <div class="youtube-fields" id="youtubeFields" hidden>
+        <label for="youtubeUrls">Links do YouTube — um por linha</label>
+        <textarea id="youtubeUrls" rows="3" spellcheck="false" placeholder="https://youtu.be/...
+Ouvir no YouTube — versão 2 | https://www.youtube.com/watch?v=..."></textarea>
+        <div class="hint">Um link gera <b>youtubeUrl</b>. Dois ou mais geram <b>youtubeUrls</b>. Para personalizar o nome, escreva: rótulo | URL.</div>
+      </div>
+    </div>
 
     <label>Letra + cifras</label>
     <textarea id="source">Bb              F        Bb       F       Bb
@@ -579,7 +731,15 @@ Ele nos dá fortaleza e ricas bênçãos sem par</textarea>
     <h2>2. Prévia e ajuste fino</h2>
     <div class="hint">
       No modo <b>AUTOMÁTICO</b>, as posições são estimadas. No modo <b>AJUSTE FINO</b>,
-      clique e arraste as cifras. Elas se encaixam na posição de cada caractere da letra.
+      ajuste as cifras por arraste. No celular, toque numa cifra e use <b>◀</b> e <b>▶</b>:
+      cada toque move uma posição; manter pressionado acelera o deslocamento.
+    </div>
+    <div class="mobile-nudge-options">
+      <label class="metadata-check" for="enableMobileNudges">
+        <input type="checkbox" id="enableMobileNudges">
+        <span>Mostrar setas de ajuste no celular</span>
+      </label>
+      <div class="hint">Desativado por padrão. Quando ativado, as setas aparecem ao selecionar uma cifra.</div>
     </div>
     <div class="preview-shell" id="preview"></div>
 
@@ -602,7 +762,8 @@ Ele nos dá fortaleza e ricas bênçãos sem par</textarea>
   let parsedLines = [];
   let selected = null;
   let drag = null;
-  let fineMode = false;
+  let fineMode = true;
+  let activeMobileNudge = null;
 
   const source = document.getElementById('source');
   const preview = document.getElementById('preview');
@@ -611,12 +772,106 @@ Ele nos dá fortaleza e ricas bênçãos sem par</textarea>
   let codeDirty = false;
   const selectedInfo = document.getElementById('selectedInfo');
   const status = document.getElementById('status');
+  const songCategory = document.getElementById('songCategory');
+  const maisTocadaInput = document.getElementById('maisTocada');
+  const includeYoutubeInput = document.getElementById('includeYoutube');
+  const youtubeFields = document.getElementById('youtubeFields');
+  const youtubeUrlsInput = document.getElementById('youtubeUrls');
+  const categoryTarget = document.getElementById('categoryTarget');
+  const enableMobileNudgesInput = document.getElementById('enableMobileNudges');
 
-  document.getElementById('songCategory').addEventListener('change', () => {
+  enableMobileNudgesInput.addEventListener('change',()=>{
+    stopMobileNudge();
+    renderPreview();
+    status.textContent = enableMobileNudgesInput.checked
+      ? 'Setas de ajuste ativadas para a prévia mobile.'
+      : 'Setas de ajuste desativadas. No celular, você pode arrastar as cifras.';
+  });
+
+  function updateCategoryTarget(){
+    const targets = {
+      'Harpa Cristã':'window.HARPA_SONGS_H1',
+      'Harpa Cristã 2':'window.HARPA_SONGS_H2',
+      'Harpa Cristã Pro':'window.HARPA_SONGS_PRO',
+      'Melody':'window.HARPA_SONGS_MEL',
+      'Louvor':'Coleção de Louvores',
+      'Harpa Cristã Provisória':'Coleção de Músicas Provisórias (variável global a definir no aplicativo principal)'
+    };
+    const target = targets[songCategory.value] || 'Coleção correspondente';
+    categoryTarget.textContent = `Destino no aplicativo: ${target}`;
+  }
+
+  function syncYoutubeFields(){
+    youtubeFields.hidden = !includeYoutubeInput.checked;
+  }
+
+  function getSongId(number, category){
+    const suffixByCategory = {
+      'Harpa Cristã 2':'harpa2',
+      'Harpa Cristã Pro':'pro',
+      'Melody':'mel',
+      'Harpa Cristã Provisória':'prov'
+    };
+    const suffix = suffixByCategory[category];
+    return suffix ? `${number}-${suffix}` : String(number);
+  }
+
+  function parseYoutubeEntries(){
+    if(!includeYoutubeInput.checked) return [];
+
+    const raw = String(youtubeUrlsInput.value || '').trim();
+    if(!raw) return [];
+
+    const entries = [];
+    const lines = raw.split(/\r?\n/).map(line=>line.trim()).filter(Boolean);
+
+    lines.forEach(line=>{
+      const separator = line.indexOf('|');
+      const customLabel = separator >= 0 ? line.slice(0,separator).trim() : '';
+      const urlPart = separator >= 0 ? line.slice(separator+1).trim() : line;
+
+      // Aceita tanto um URL por linha quanto vários URLs separados por espaços.
+      // Isso evita que dois links colados sejam tratados como um único youtubeUrl.
+      const foundUrls = urlPart.match(/https?:\/\/[^\s|]+/gi) || [];
+      foundUrls.forEach(urlRaw=>{
+        const url = urlRaw.replace(/[),.;]+$/,'').trim();
+        if(!url) return;
+        entries.push({
+          label:customLabel || `Ouvir no YouTube — opção ${entries.length+1}`,
+          url
+        });
+      });
+    });
+
+    return entries;
+  }
+
+  function refreshOutputFromMetadata(message){
     codeDirty = false;
     renderOutput(true);
-    status.textContent = `Categoria definida como “${document.getElementById('songCategory').value}”.`;
+    if(message) status.textContent = message;
+  }
+
+  songCategory.addEventListener('change', () => {
+    updateCategoryTarget();
+    refreshOutputFromMetadata(`Categoria definida como “${songCategory.value}”.`);
   });
+  maisTocadaInput.addEventListener('change', () => {
+    refreshOutputFromMetadata(maisTocadaInput.checked
+      ? 'Música marcada como mais tocada.'
+      : 'Destaque “mais tocada” removido.');
+  });
+  includeYoutubeInput.addEventListener('change', () => {
+    syncYoutubeFields();
+    refreshOutputFromMetadata(includeYoutubeInput.checked
+      ? 'Campo de YouTube ativado.'
+      : 'Links do YouTube não serão incluídos no código.');
+  });
+  youtubeUrlsInput.addEventListener('input', () => {
+    if(includeYoutubeInput.checked) refreshOutputFromMetadata();
+  });
+  syncYoutubeFields();
+  updateCategoryTarget();
 
   const addBtn = document.getElementById('addBtn');
   let addMode = false;
@@ -1118,6 +1373,8 @@ function isSectionLabel(text) {
         chord.dataset.lineIndex=lineIndex;
         chord.dataset.anchorIndex=anchorIndex;
         chord.style.left=`${positionForIndex(lyricEl,anchor.pos)}px`;
+        const isSelected=!!selected && selected.lineIndex===lineIndex && selected.anchorIndex===anchorIndex;
+        if(isSelected) chord.classList.add('selected');
 
         chord.addEventListener('click',(e)=>{
           e.stopPropagation();
@@ -1126,13 +1383,21 @@ function isSectionLabel(text) {
             return;
           }
           selected={lineIndex,anchorIndex};
+          renderPreview();
           updateSelectionUI();
-          document.querySelectorAll('.anchor-chord').forEach(el=>el.classList.remove('selected'));
-          chord.classList.add('selected');
         });
 
         chord.addEventListener('pointerdown',(e)=>{
           if(!fineMode || addMode) return;
+          // No celular, tocar na cifra apenas a seleciona. O deslocamento
+          // passa a ser feito pelas setas laterais, sem exigir arrastar.
+          if(areMobileNudgeControlsEnabled() && (e.pointerType==='touch' || e.pointerType==='pen')){
+            e.preventDefault();
+            selected={lineIndex,anchorIndex};
+            renderPreview();
+            updateSelectionUI();
+            return;
+          }
           e.preventDefault();
           selected={lineIndex,anchorIndex};
           updateSelectionUI();
@@ -1158,6 +1423,9 @@ function isSectionLabel(text) {
         });
 
         row.appendChild(chord);
+        if(isSelected && areMobileNudgeControlsEnabled()){
+          addMobileNudgeControls(row,chord,lineIndex,anchorIndex);
+        }
       });
 
       if(addMode){
@@ -1172,6 +1440,107 @@ function isSectionLabel(text) {
     }
 
     updateSelectionUI();
+  }
+
+  function isMobileContext(){
+    return preview.classList.contains('mobile-preview') ||
+      (window.matchMedia && window.matchMedia('(max-width: 600px)').matches);
+  }
+
+  function areMobileNudgeControlsEnabled(){
+    return !!enableMobileNudgesInput.checked && isMobileContext();
+  }
+
+  function placeMobileNudgeControls(row,chord,lineIndex,anchorIndex){
+    if(!row || !chord) return;
+    const anchor=parsedLines[lineIndex]?.anchors[anchorIndex];
+    const leftBtn=row.querySelector(`.mobile-nudge-btn[data-line-index="${lineIndex}"][data-anchor-index="${anchorIndex}"][data-direction="-1"]`);
+    const rightBtn=row.querySelector(`.mobile-nudge-btn[data-line-index="${lineIndex}"][data-anchor-index="${anchorIndex}"][data-direction="1"]`);
+    if(!anchor) return;
+    const chordLeft=positionForIndex(row.querySelector('.lyrics'),anchor.pos);
+    // A prévia pode ainda estar fora do DOM durante a montagem da linha.
+    // Nesse caso, mede o texto do acorde pelo mesmo canvas usado na letra,
+    // em vez de depender de getBoundingClientRect() (que retornaria zero).
+    const chordFont=getComputedStyle(chord).font || '700 16px "Courier New",monospace';
+    const measuredChordWidth=measurePrefix(chord.textContent,chord.textContent.length,chordFont)+8;
+    const chordWidth=chord.getBoundingClientRect().width || chord.offsetWidth || measuredChordWidth || 28;
+    const buttonWidth=23;
+    const gap=5;
+
+    // Quando há espaço, as setas flanqueiam a cifra. No primeiro caractere,
+    // ambas ficam juntas à direita para nunca cobrir o nome do acorde nem
+    // desaparecer para fora da borda do celular.
+    if(chordLeft >= buttonWidth+gap+2){
+      if(leftBtn) leftBtn.style.left=`${chordLeft-buttonWidth-gap}px`;
+      if(rightBtn) rightBtn.style.left=`${chordLeft+chordWidth+gap}px`;
+    }else{
+      const controlsStart=chordLeft+chordWidth+gap;
+      if(leftBtn) leftBtn.style.left=`${controlsStart}px`;
+      if(rightBtn) rightBtn.style.left=`${controlsStart+buttonWidth+4}px`;
+    }
+  }
+
+  function stopMobileNudge(e){
+    if(!activeMobileNudge) return;
+    if(e && e.currentTarget && activeMobileNudge.button!==e.currentTarget) return;
+    clearTimeout(activeMobileNudge.timer);
+    activeMobileNudge=null;
+  }
+
+  function startMobileNudge(e,delta,button,lineIndex,anchorIndex){
+    if(e.button!==undefined && e.button!==0) return;
+    e.preventDefault();
+    e.stopPropagation();
+    stopMobileNudge();
+    selected={lineIndex,anchorIndex};
+    activeMobileNudge={button,pointerId:e.pointerId,timer:null,startedAt:Date.now(),repeats:0};
+
+    // Um toque curto sempre desloca exatamente uma posição.
+    moveSelected(delta,true);
+
+    const repeat=()=>{
+      if(!activeMobileNudge || activeMobileNudge.button!==button || !button.isConnected) return;
+      activeMobileNudge.repeats++;
+      moveSelected(delta,true);
+      const elapsed=Date.now()-activeMobileNudge.startedAt;
+      // Pressionar continuamente acelera gradualmente o deslocamento.
+      const delay=elapsed>1300 ? 38 : elapsed>750 ? 65 : 105;
+      activeMobileNudge.timer=setTimeout(repeat,delay);
+    };
+
+    try{button.setPointerCapture(e.pointerId)}catch(_){ }
+    activeMobileNudge.timer=setTimeout(repeat,320);
+  }
+
+  function addMobileNudgeControls(row,chord,lineIndex,anchorIndex){
+    const makeButton=(delta,glyph,label)=>{
+      const button=document.createElement('button');
+      button.type='button';
+      button.className='mobile-nudge-btn';
+      button.textContent=glyph;
+      button.title=label+' — toque para mover uma posição; segure para acelerar';
+      button.setAttribute('aria-label',button.title);
+      button.dataset.lineIndex=lineIndex;
+      button.dataset.anchorIndex=anchorIndex;
+      button.dataset.direction=String(delta);
+      button.addEventListener('pointerdown',e=>startMobileNudge(e,delta,button,lineIndex,anchorIndex));
+      button.addEventListener('pointerup',stopMobileNudge);
+      button.addEventListener('pointercancel',stopMobileNudge);
+      button.addEventListener('lostpointercapture',stopMobileNudge);
+      button.addEventListener('click',e=>{
+        // Acessibilidade por teclado: Enter/Espaço também move uma casa.
+        if(e.detail===0){
+          e.preventDefault();
+          selected={lineIndex,anchorIndex};
+          moveSelected(delta,true);
+        }
+      });
+      row.appendChild(button);
+      return button;
+    };
+    makeButton(-1,'‹','Mover acorde para a esquerda');
+    makeButton(1,'›','Mover acorde para a direita');
+    placeMobileNudgeControls(row,chord,lineIndex,anchorIndex);
   }
 
   function updateSelectionUI(){
@@ -1269,6 +1638,18 @@ function isSectionLabel(text) {
         })
       };
     });
+    const youtubeUrls = Array.isArray(song.youtubeUrls)
+      ? song.youtubeUrls.map((item,index)=>{
+          if(typeof item === 'string'){
+            return {label:`Ouvir no YouTube — opção ${index+1}`,url:item.trim()};
+          }
+          return {
+            label:String(item?.label || `Ouvir no YouTube — opção ${index+1}`),
+            url:String(item?.url || '').trim()
+          };
+        }).filter(item=>item.url)
+      : [];
+
     return {
       id:String(song.id ?? song.number ?? ''),
       number:String(song.number ?? song.id ?? ''),
@@ -1276,7 +1657,10 @@ function isSectionLabel(text) {
       category:String(song.category ?? 'Harpa Cristã'),
       sourceToneIndex:Number.isFinite(Number(song.sourceToneIndex)) ? Number(song.sourceToneIndex) : 0,
       sourceToneLabel:String(song.sourceToneLabel || ''),
-	  sections
+      maisTocada:song.maisTocada === true,
+      youtubeUrl:String(song.youtubeUrl || '').trim(),
+      youtubeUrls,
+      sections
     };
   }
 
@@ -1298,8 +1682,21 @@ function isSectionLabel(text) {
   function applySongObject(song){
     document.getElementById('songNumber').value=song.number;
     document.getElementById('songTitle').value=song.title;
-    document.getElementById('songCategory').value =
-      song.category === 'Louvor' ? 'Louvor' : 'Harpa Cristã';
+
+    const supportedCategories = [...songCategory.options].map(option=>option.value);
+    songCategory.value = supportedCategories.includes(song.category)
+      ? song.category
+      : 'Harpa Cristã';
+    updateCategoryTarget();
+
+    maisTocadaInput.checked = song.maisTocada === true;
+    const importedYoutube = song.youtubeUrls.length
+      ? song.youtubeUrls.map((item,index)=>`${item.label || `Ouvir no YouTube — opção ${index+1}`} | ${item.url}`)
+      : (song.youtubeUrl ? [song.youtubeUrl] : []);
+    youtubeUrlsInput.value = importedYoutube.join('\n');
+    includeYoutubeInput.checked = importedYoutube.length > 0;
+    syncYoutubeFields();
+
     const chromatic=['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'];
     const toneIndex=Number(song.sourceToneIndex);
 
@@ -1322,16 +1719,11 @@ function isSectionLabel(text) {
 
   
 function renderOutput(force = false) {
-  const n = escapeHtml(
-    document.getElementById('songNumber').value.trim() || '001'
-  );
-  const title = escapeHtml(
-    document.getElementById('songTitle').value.trim() || 'Sem título'
-  );
-  const key = escapeHtml(
-    document.getElementById('songKey').value.trim() || 'C'
-  );
-  const category = document.getElementById('songCategory').value || 'Harpa Cristã';
+  const n = String(document.getElementById('songNumber').value.trim() || '001');
+  const title = String(document.getElementById('songTitle').value.trim() || 'Sem título');
+  const key = String(document.getElementById('songKey').value.trim() || 'C');
+  const category = songCategory.value || 'Harpa Cristã';
+  const songId = getSongId(n, category);
 
   const groupedSections = [];
   let lastLabel = null;
@@ -1359,22 +1751,41 @@ function renderOutput(force = false) {
   });
 
   const sectionCode = groupedSections.map(section => `    {
-      label:'${section.label.replace(/'/g, "\\'")}',
+      label:'${escapeJsString(section.label)}',
       lines:${formatLines(section.lines)}
     }`).join(',\n');
+
+  const optionalFields = [];
+  if(maisTocadaInput.checked) optionalFields.push("  maisTocada:true,");
+
+  const youtubeEntries = parseYoutubeEntries();
+  if(youtubeEntries.length === 1){
+    optionalFields.push(`  youtubeUrl:'${escapeJsString(youtubeEntries[0].url)}',`);
+  }else if(youtubeEntries.length > 1){
+    const entriesCode = youtubeEntries.map(item=>
+      `    {\n      label:'${escapeJsString(item.label)}',\n      url:'${escapeJsString(item.url)}'\n    }`
+    ).join(',\n');
+    optionalFields.push(`  youtubeUrls:[\n${entriesCode}\n  ],`);
+  }
+
+  const toneIndex = getSourceToneIndex(key);
+  const toneLabel = getSourceToneLabel(key);
+  const optionalCode = optionalFields.length ? optionalFields.join('\n') + '\n' : '';
+  const toneLabelCode = toneLabel
+    ? `  sourceToneLabel:'${escapeJsString(toneLabel)}',\n`
+    : '';
 
   const js = `/* =========================
    ${n} — ${title.toUpperCase()}
 ========================= */
 
 {
-  id:'${n}',
-  number:'${n}',
-  title:'${title.replace(/'/g, "\\'")}',
+  id:'${escapeJsString(songId)}',
+  number:'${escapeJsString(n)}',
+  title:'${escapeJsString(title)}',
   category:'${escapeJsString(category)}',
-  sourceToneIndex:${getSourceToneIndex(key)},
-  ${getSourceToneLabel(key) ? `sourceToneLabel:'${getSourceToneLabel(key)}',` : ''}
-
+  sourceToneIndex:${toneIndex},
+${toneLabelCode}${optionalCode}
   sections:[
 ${sectionCode}
   ]
@@ -1382,7 +1793,6 @@ ${sectionCode}
 
   if (force || !codeDirty) codeEditor.value = js;
 }
-
 
   function formatLines(lines){
     if(!lines.length) return '[]';
@@ -1569,14 +1979,28 @@ ${sectionCode}
     status.textContent='Modo de edição direta: clique em qualquer linha já feita para editá-la ou use a linha ao final para acrescentar.';
   }
 
-  function moveSelected(delta){
+  function moveSelected(delta,preserveMobileButtons=false){
     if(!selected) return;
-    const a=parsedLines[selected.lineIndex]?.anchors[selected.anchorIndex];
-    const line=parsedLines[selected.lineIndex];
+    const lineIndex=selected.lineIndex;
+    const anchorIndex=selected.anchorIndex;
+    const a=parsedLines[lineIndex]?.anchors[anchorIndex];
+    const line=parsedLines[lineIndex];
     if(!a || !line) return;
     a.pos=Math.max(0,Math.min(line.lyric.length,a.pos+delta));
-    renderPreview();
-    selected={lineIndex:selected.lineIndex,anchorIndex:selected.anchorIndex};
+    selected={lineIndex,anchorIndex};
+
+    if(preserveMobileButtons){
+      const chord=preview.querySelector(`.anchor-chord[data-line-index="${lineIndex}"][data-anchor-index="${anchorIndex}"]`);
+      const row=chord?.parentElement;
+      const lyricEl=row?.querySelector('.lyrics');
+      if(chord && lyricEl){
+        chord.style.left=`${positionForIndex(lyricEl,a.pos)}px`;
+        placeMobileNudgeControls(row,chord,lineIndex,anchorIndex);
+      }
+      updateSelectionUI();
+    }else{
+      renderPreview();
+    }
     renderOutput();
   }
 
@@ -1650,9 +2074,13 @@ Deus prometeu com certeza, chuvas de graça mandar
 
 Eb              Bb       Gm       C       F
 Ele nos dá fortaleza e ricas bênçãos sem par`;
-    fineMode=false;
-    document.getElementById('autoBtn').classList.add('active');
-    document.getElementById('fineBtn').classList.remove('active');
+    maisTocadaInput.checked=false;
+    includeYoutubeInput.checked=false;
+    youtubeUrlsInput.value='';
+    syncYoutubeFields();
+    fineMode=true;
+    document.getElementById('fineBtn').classList.add('active');
+    document.getElementById('autoBtn').classList.remove('active');
     parseSource();
   });
 
@@ -1718,9 +2146,23 @@ Ele nos dá fortaleza e ricas bênçãos sem par`;
 
   document.addEventListener('keydown',(e)=>{
     if(!selected) return;
-    if(e.target.matches('input,textarea')) return;
-    if(e.key==='ArrowLeft'){e.preventDefault();moveSelected(-1);}
-    if(e.key==='ArrowRight'){e.preventDefault();moveSelected(1);}
+
+    // O teclado é independente da opção que mostra/oculta as setas mobile.
+    // Ignora as setas somente quando o usuário está digitando texto; checkbox
+    // e outros controles de configuração não bloqueiam o ajuste da cifra.
+    const target=e.target;
+    const isTextEntry = !!(target && target.matches && target.matches(
+      'textarea, [contenteditable="true"], input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"])'
+    ));
+
+    if(e.key==='ArrowLeft' || e.key==='ArrowRight'){
+      if(isTextEntry) return;
+      e.preventDefault();
+      moveSelected(e.key==='ArrowLeft' ? -1 : 1);
+      return;
+    }
+
+    if(isTextEntry) return;
 
     if(e.key==='Tab' && fineMode){
       e.preventDefault();
@@ -1759,7 +2201,11 @@ Ele nos dá fortaleza e ricas bênçãos sem par`;
   }
 
   preview.classList.add('mobile-preview');
+  enableMobileNudgesInput.checked=false;
   mobilePreviewBtn.textContent='🖥️ TELA NORMAL';
+  fineMode=true;
+  document.getElementById('fineBtn').classList.add('active');
+  document.getElementById('autoBtn').classList.remove('active');
 
   parseSource();
 </script>
