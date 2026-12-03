@@ -62,7 +62,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'002-harpa2',
   number:'002',
-  title:'SAUDOSA LEMBRANÇA',
+  title:'SAUDOSA LEMBRANÇA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
