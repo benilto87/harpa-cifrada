@@ -5359,6 +5359,10 @@ function render(){
 
 const partesTitulo = String(s.title || '').split(/\s*[•·]\s*/);
 
+const mostrarHarpa =
+  getSongCategory(s) === 'Harpa Cristã' &&
+  !partesTitulo.slice(1).join(' ').toLowerCase().includes('harpa');
+
 const tituloHtml =
   '<strong>' +
     '<span class="current-song-number">' + s.number + ' — </span>' +
@@ -5367,6 +5371,9 @@ const tituloHtml =
       ? '<span class="current-song-artist"> · ' +
           partesTitulo.slice(1).join(' · ') +
         '</span>'
+      : '') +
+    (mostrarHarpa
+      ? '<span class="current-song-artist"> · Harpa</span>'
       : '') +
   '</strong>';
 
