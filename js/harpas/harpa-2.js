@@ -7,7 +7,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'001-harpa2',
   number:'001',
-  title:'CHUVAS DE GRAÇA • Harpa',
+  title:'CHUVAS DE GRAÇA • Harpa 2',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -114,7 +114,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'003-harpa2',
   number:'003',
-  title:'PLENA PAZ',
+  title:'PLENA PAZ • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   maisTocada:true,
@@ -177,7 +177,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'004-harpa2',
   number:'004',
-  title:'DEUS VELARÁ POR TI',
+  title:'DEUS VELARÁ POR TI • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -236,7 +236,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'007-harpa2',
   number:'007',
-  title:'CRISTO CURA, SIM!',
+  title:'CRISTO CURA, SIM! • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -288,7 +288,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'008-harpa2',
   number:'008',
-  title:'CRISTO, O FIEL AMIGO',
+  title:'CRISTO, O FIEL AMIGO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -347,7 +347,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'010-harpa2',
   number:'010',
-  title:'EU TE LOUVO',
+  title:'EU TE LOUVO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:3,
   maisTocada:true,
@@ -407,7 +407,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'014-harpa2',
   number:'014',
-  title:'GOZO EM JESUS',
+  title:'GOZO EM JESUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:8,
   maisTocada:true,
@@ -472,7 +472,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'015-harpa2',
   number:'015',
-  title:'CONVERSÃO',
+  title:'CONVERSÃO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   maisTocada:true,
@@ -533,7 +533,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'016-harpa2',
   number:'016',
-  title:'DESPERTAR PARA O TRABALHO',
+  title:'DESPERTAR PARA O TRABALHO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:2,
   maisTocada:true,
@@ -603,7 +603,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'017-harpa2',
   number:'017',
-  title:'PENSANDO EM JESUS',
+  title:'PENSANDO EM JESUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,  
@@ -655,7 +655,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'018-harpa2',
   number:'018',
-  title:'GRATA NOVA',
+  title:'GRATA NOVA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   
@@ -707,7 +707,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'020-harpa2',
   number:'020',
-  title:'OLHAI P’RA O CORDEIRO DE DEUS',
+  title:'OLHAI P’RA O CORDEIRO DE DEUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -767,7 +767,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'024-harpa2',
   number:'024',
-  title:'PODER PENTECOSTAL',
+  title:'PODER PENTECOSTAL • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   
@@ -825,7 +825,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'026-harpa2',
   number:'026',
-  title:'A FORMOSA JERUSALÉM',
+  title:'A FORMOSA JERUSALÉM • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -892,7 +892,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'033-harpa2',
   number:'033',
-  title:'COM TUA MÃO SEGURA',
+  title:'COM TUA MÃO SEGURA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:8,
   maisTocada:true,
@@ -952,7 +952,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'036-harpa2',
   number:'036',
-  title:'O EXILADO',
+  title:'O EXILADO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:2,
   maisTocada:true,
@@ -1003,7 +1003,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'037-harpa2',
   number:'037',
-  title:'CRISTO P’RA MIM',
+  title:'CRISTO P’RA MIM • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:8,
   maisTocada:true,
@@ -1071,7 +1071,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'039-harpa2',
   number:'039',
-  title:'ALVO MAIS QUE A NEVE',
+  title:'ALVO MAIS QUE A NEVE • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:2,
   maisTocada:true,
@@ -1122,7 +1122,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'042-harpa2',
   number:'042',
-  title:'SAUDAI JESUS',
+  title:'SAUDAI JESUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:8,
   youtubeUrl:'https://youtu.be/Qi5GniH3qjA?list=RDQi5GniH3qjA',
@@ -1177,7 +1177,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'046-harpa2',
   number:'046',
-  title:'UM PENDÃO REAL',
+  title:'UM PENDÃO REAL • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -1229,7 +1229,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'048-harpa2',
   number:'048',
-  title:'O DIA DO TRIUNFO DE JESUS',
+  title:'O DIA DO TRIUNFO DE JESUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -1289,7 +1289,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'061-harpa2',
   number:'061',
-  title:'DEUS TOMARÁ CONTA DE TI',
+  title:'DEUS TOMARÁ CONTA DE TI • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -1341,7 +1341,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'063-harpa2',
   number:'063',
-  title:'ACORDAI, ACORDAI',
+  title:'ACORDAI, ACORDAI • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:8,
   maisTocada:true,
@@ -1407,7 +1407,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'064-harpa2',
   number:'064',
-  title:'DE TODO O MUNDO: ALELUIA!',
+  title:'DE TODO O MUNDO: ALELUIA! • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   maisTocada:true,
@@ -1469,7 +1469,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'065-harpa2',
   number:'065',
-  title:'QUEM IRÁ?',
+  title:'QUEM IRÁ? • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:9,
   maisTocada:true,
@@ -1529,7 +1529,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'075-harpa2',
   number:'075',
-  title:'EM JESUS TENS A PALMA DA VITÓRIA',
+  title:'EM JESUS TENS A PALMA DA VITÓRIA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -1581,7 +1581,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'077-harpa2',
   number:'077',
-  title:'GUARDA O CONTACTO',
+  title:'GUARDA O CONTACTO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -1641,7 +1641,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'084-harpa2',
   number:'084',
-  title:'O GRANDE “EU SOU”',
+  title:'O GRANDE “EU SOU” • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   maisTocada:true,
@@ -1702,7 +1702,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'086-harpa2',
   number:'086',
-  title:'SATISFEITO COM CRISTO',
+  title:'SATISFEITO COM CRISTO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   maisTocada:true,
@@ -1754,7 +1754,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'087-harpa2',
   number:'087',
-  title:'MEU TESTEMUNHO',
+  title:'MEU TESTEMUNHO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -1821,7 +1821,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'088-harpa2',
   number:'088',
-  title:'REVELA A NÓS, SENHOR',
+  title:'REVELA A NÓS, SENHOR • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:3,
   maisTocada:true,
@@ -1881,7 +1881,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'089-harpa2',
   number:'089',
-  title:'SUBLIME E GRANDE AMOR',
+  title:'SUBLIME E GRANDE AMOR • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -1949,7 +1949,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'091-harpa2',
   number:'091',
-  title:'NÍVEA LUZ',
+  title:'NÍVEA LUZ • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:9,
   maisTocada:true,
@@ -2008,7 +2008,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'094-harpa2',
   number:'094',
-  title:'NA JERUSALÉM DE DEUS',
+  title:'NA JERUSALÉM DE DEUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:9,
   maisTocada:true,
@@ -2080,7 +2080,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'096-harpa2',
   number:'096',
-  title:'DEIXA PENETRAR A LUZ',
+  title:'DEIXA PENETRAR A LUZ • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:8,
   maisTocada:true,
@@ -2139,7 +2139,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'100-harpa2',
   number:'100',
-  title:'O BOM CONSOLADOR',
+  title:'O BOM CONSOLADOR • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -2210,7 +2210,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'104-harpa2',
   number:'104',
-  title:'JESUS PROCURA A OVELHA',
+  title:'JESUS PROCURA A OVELHA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:3,
   maisTocada:true,
@@ -2282,7 +2282,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'107-harpa2',
   number:'107',
-  title:'FIRME NAS PROMESSAS',
+  title:'FIRME NAS PROMESSAS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -2342,7 +2342,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'108-harpa2',
   number:'108',
-  title:'PELEJAR POR JESUS',
+  title:'PELEJAR POR JESUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -2393,7 +2393,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'115-harpa2',
   number:'115',
-  title:'TRABALHAI E ORAI',
+  title:'TRABALHAI E ORAI • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:8,
   maisTocada:true,
@@ -2448,7 +2448,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'116-harpa2',
   number:'116',
-  title:'LIVRE ESTOU',
+  title:'LIVRE ESTOU • Harpa • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -2502,7 +2502,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'120-harpa2',
   number:'120',
-  title:'NOITE DE PAZ',
+  title:'NOITE DE PAZ • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -2550,7 +2550,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'123-harpa2',
   number:'123',
-  title:'CRISTO VOLTARÁ',
+  title:'CRISTO VOLTARÁ • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:8,
   maisTocada:true,
@@ -2603,7 +2603,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'124-harpa2',
   number:'124',
-  title:'ADORAÇÃO',
+  title:'ADORAÇÃO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   maisTocada:true,
@@ -2672,7 +2672,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'126-harpa2',
   number:'126',
-  title:'BEM-AVENTURANÇA DO CRENTE',
+  title:'BEM-AVENTURANÇA DO CRENTE • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -2752,7 +2752,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'127-harpa2',
   number:'127',
-  title:'O SENHOR DA CEIFA CHAMA',
+  title:'O SENHOR DA CEIFA CHAMA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   maisTocada:true,
@@ -2812,7 +2812,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'141-harpa2',
   number:'141',
-  title:'GUIA-ME SEMPRE, MEU SENHOR',
+  title:'GUIA-ME SEMPRE, MEU SENHOR • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:3,
   maisTocada:true,
@@ -2872,7 +2872,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'142-harpa2',
   number:'142',
-  title:'A CIDADE CELESTE',
+  title:'A CIDADE CELESTE • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -2947,7 +2947,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'144-harpa2',
   number:'144',
-  title:'VEM À ASSEMBLÉIA DE DEUS',
+  title:'VEM À ASSEMBLÉIA DE DEUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -3008,7 +3008,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'147-harpa2',
   number:'147',
-  title:'SERVIR A JESUS',
+  title:'SERVIR A JESUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -3068,7 +3068,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'151-harpa2',
   number:'151',
-  title:'FALA, JESUS QUERIDO',
+  title:'FALA, JESUS QUERIDO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:3,
   maisTocada:true,
@@ -3119,7 +3119,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'154-harpa2',
   number:'154',
-  title:'DOCE NOME DE JESUS',
+  title:'DOCE NOME DE JESUS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -3171,7 +3171,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'155-harpa2',
   number:'155',
-  title:'IMPLORAMOS TEU PODER',
+  title:'IMPLORAMOS TEU PODER • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -3238,7 +3238,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'156-harpa2',
   number:'156',
-  title:'A OVELHA PERDIDA',
+  title:'A OVELHA PERDIDA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   maisTocada:true,
@@ -3306,7 +3306,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'166-harpa2',
   number:'166',
-  title:'DEIXA ENTRAR O REI DA GLÓRIA',
+  title:'DEIXA ENTRAR O REI DA GLÓRIA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -3358,7 +3358,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'169-harpa2',
   number:'169',
-  title:'OH! JESUS ME AMA',
+  title:'OH! JESUS ME AMA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:2,
   maisTocada:true,
@@ -3418,7 +3418,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'171-harpa2',
   number:'171',
-  title:'UM PECADOR REMIDO',
+  title:'UM PECADOR REMIDO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -3478,7 +3478,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'175-harpa2',
   number:'175',
-  title:'IRMÃOS AMADOS',
+  title:'IRMÃOS AMADOS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:3,
   maisTocada:true,
@@ -3529,7 +3529,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'185-harpa2',
   number:'185',
-  title:'INVOCAÇÃO E LOUVOR',
+  title:'INVOCAÇÃO E LOUVOR • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -3580,7 +3580,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'186-harpa2',
   number:'186',
-  title:'DE VALOR EM VALOR',
+  title:'DE VALOR EM VALOR • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -3640,7 +3640,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'187-harpa2',
   number:'187',
-  title:'MAIS PERTO, MEU DEUS, DE TI!',
+  title:'MAIS PERTO, MEU DEUS, DE TI! • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -3691,7 +3691,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'192-harpa2',
   number:'192',
-  title:'PELO SANGUE',
+  title:'PELO SANGUE • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:3,
   maisTocada:true,
@@ -3740,7 +3740,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'193-harpa2',
   number:'193',
-  title:'A ALMA ABATIDA',
+  title:'A ALMA ABATIDA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -3791,7 +3791,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'196-harpa2',
   number:'196',
-  title:'UMA FLOR GLORIOSA',
+  title:'UMA FLOR GLORIOSA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -3844,7 +3844,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'198-harpa2',
   number:'198',
-  title:'JESUS, O BOM AMIGO',
+  title:'JESUS, O BOM AMIGO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -3903,7 +3903,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'200-harpa2',
   number:'200',
-  title:'O BONDOSO AMIGO',
+  title:'O BONDOSO AMIGO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -3945,7 +3945,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'202-harpa2',
   number:'202',
-  title:'LUGAR DE DELÍCIAS',
+  title:'LUGAR DE DELÍCIAS • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
@@ -4012,7 +4012,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'205-harpa2',
   number:'205',
-  title:'GRAÇA, GRAÇA',
+  title:'GRAÇA, GRAÇA • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -4072,7 +4072,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'210-harpa2',
   number:'210',
-  title:'FALA, FALA, SENHOR',
+  title:'FALA, FALA, SENHOR • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:7,
   maisTocada:true,
@@ -4123,7 +4123,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'212-harpa2',
   number:'212',
-  title:'OS GUERREIROS SE PREPARAM',
+  title:'OS GUERREIROS SE PREPARAM • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
@@ -4186,7 +4186,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'214-harpa2',
   number:'214',
-  title:'DESEJAMOS IR LÁ',
+  title:'DESEJAMOS IR LÁ • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:5,
   maisTocada:true,
@@ -4247,7 +4247,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'224-harpa2',
   number:'224',
-  title:'É O TEMPO DE SEGAR',
+  title:'É O TEMPO DE SEGAR • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:2,
   maisTocada:true,
@@ -4302,7 +4302,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'225-harpa2',
   number:'225',
-  title:'SÊ VALENTE',
+  title:'SÊ VALENTE • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:8,
   maisTocada:true,
@@ -4372,7 +4372,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'227-harpa2',
   number:'227',
-  title:'DEUS AMOU ESTE MUNDO',
+  title:'DEUS AMOU ESTE MUNDO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:3,
   maisTocada:true,
@@ -4427,7 +4427,7 @@ window.HARPA_SONGS_H2 = [
 {
   id:'231-harpa2',
   number:'231',
-  title:'NÃO FOI COM OURO',
+  title:'NÃO FOI COM OURO • Harpa',
   category:'Harpa Cristã 2',
   sourceToneIndex:0,
   maisTocada:true,
