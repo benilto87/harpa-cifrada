@@ -618,6 +618,10 @@
   transform:translateY(-1px);
 }
 
+#autoBtn {
+    display: none;
+}
+
 @media(max-width:600px){
   .transposer-btn{
     min-height:34px;
@@ -683,6 +687,10 @@
         <input type="checkbox" id="maisTocada">
         <span>Marcar como mais tocada (`maisTocada:true`)</span>
       </label>
+	  <label class="metadata-check" for="skipChorusAfterLastVerse">
+  	  <input type="checkbox" id="skipChorusAfterLastVerse">
+  	  <span>Não repetir último coro (`skipChorusAfterLastVerse:true`)</span>
+	  </label>
       <label class="metadata-check" for="includeYoutube">
         <input type="checkbox" id="includeYoutube">
         <span>Adicionar link(s) do YouTube</span>
@@ -775,6 +783,7 @@ Ele nos dá fortaleza e ricas bênçãos sem par</textarea>
   const status = document.getElementById('status');
   const songCategory = document.getElementById('songCategory');
   const maisTocadaInput = document.getElementById('maisTocada');
+  const skipChorusInput = document.getElementById('skipChorusAfterLastVerse');
   const includeYoutubeInput = document.getElementById('includeYoutube');
   const youtubeFields = document.getElementById('youtubeFields');
   const youtubeUrlsInput = document.getElementById('youtubeUrls');
@@ -861,6 +870,11 @@ Ele nos dá fortaleza e ricas bênçãos sem par</textarea>
     refreshOutputFromMetadata(maisTocadaInput.checked
       ? 'Música marcada como mais tocada.'
       : 'Destaque “mais tocada” removido.');
+  });
+  skipChorusInput.addEventListener('change', () => {
+    refreshOutputFromMetadata(skipChorusInput.checked
+      ? 'Repetição automática do último coro desativada.'
+      : 'Repetição automática do último coro restaurada.');
   });
   includeYoutubeInput.addEventListener('change', () => {
     syncYoutubeFields();
@@ -1659,6 +1673,7 @@ function isSectionLabel(text) {
       sourceToneIndex:Number.isFinite(Number(song.sourceToneIndex)) ? Number(song.sourceToneIndex) : 0,
       sourceToneLabel:String(song.sourceToneLabel || ''),
       maisTocada:song.maisTocada === true,
+	  skipChorusAfterLastVerse:song.skipChorusAfterLastVerse === true,
       youtubeUrl:String(song.youtubeUrl || '').trim(),
       youtubeUrls,
       sections
@@ -1691,6 +1706,7 @@ function isSectionLabel(text) {
     updateCategoryTarget();
 
     maisTocadaInput.checked = song.maisTocada === true;
+	skipChorusInput.checked = song.skipChorusAfterLastVerse === true;
     const importedYoutube = song.youtubeUrls.length
       ? song.youtubeUrls.map((item,index)=>`${item.label || `Ouvir no YouTube — opção ${index+1}`} | ${item.url}`)
       : (song.youtubeUrl ? [song.youtubeUrl] : []);
@@ -1757,7 +1773,12 @@ function renderOutput(force = false) {
     }`).join(',\n');
 
   const optionalFields = [];
-  if(maisTocadaInput.checked) optionalFields.push("  maisTocada:true,");
+
+  if(maisTocadaInput.checked)
+    optionalFields.push("  maisTocada:true,");
+
+  if(skipChorusInput.checked)
+    optionalFields.push("  skipChorusAfterLastVerse:true,");
 
   const youtubeEntries = parseYoutubeEntries();
   if(youtubeEntries.length === 1){
@@ -2076,6 +2097,7 @@ Deus prometeu com certeza, chuvas de graça mandar
 Eb              Bb       Gm       C       F
 Ele nos dá fortaleza e ricas bênçãos sem par`;
     maisTocadaInput.checked=false;
+	skipChorusInput.checked = false;
     includeYoutubeInput.checked=false;
     youtubeUrlsInput.value='';
     syncYoutubeFields();

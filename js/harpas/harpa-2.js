@@ -2002,6 +2002,68 @@ window.HARPA_SONGS_H2 = [
 }
 ,
 /* =========================
+   092 — O BONDOSO SALVADOR
+========================= */
+
+{
+  id:'092-harpa2',
+  number:'092',
+  title:'O BONDOSO SALVADOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:10,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=BaFyko4UcnU'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=bMXmY2lw-x8'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Meu bondoso Salvador / Meus pecados carregou;',anchors:[{pos:7,chord:'Bb'},{pos:31,chord:'F'}]},
+      {lyric:'Foi Jesus, o Redentor, / Que da morte me livrou.',anchors:[{pos:7,chord:'F'},{pos:33,chord:'C'},{pos:44,chord:'F'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Oh! Que Salvador eu tenho!',anchors:[{pos:8,chord:'Bb'},{pos:21,chord:'C'}]},
+      {lyric:'O Seu sangue me remiu,',anchors:[{pos:7,chord:'F'},{pos:18,chord:'Bb'}]},
+      {lyric:'Quando, sobre o rude lenho,',anchors:[{pos:8,chord:'Bb'},{pos:21,chord:'C'}]},
+      {lyric:'Meu castigo Ele cumpriu.',anchors:[{pos:8,chord:'F'},{pos:20,chord:'Bb'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Oh! Que amor do meu Jesus, / Que em homem se encarnou,',anchors:[{pos:9,chord:'Bb'},{pos:37,chord:'F'}]},
+      {lyric:'P’ra sofrer por mim, na cruz; / E meus crimes perdoou.',anchors:[{pos:8,chord:'F'},{pos:40,chord:'C'},{pos:51,chord:'F'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Não há outro nome igual / Ao bom nome de Jesus,',anchors:[{pos:6,chord:'Bb'},{pos:34,chord:'F'}]},
+      {lyric:'Porque livra-me do mal / E à glória me conduz.',anchors:[{pos:7,chord:'F'},{pos:30,chord:'C'},{pos:43,chord:'F'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Com Jesus, alegre, vou / Sua graça publicar,',anchors:[{pos:6,chord:'Bb'},{pos:30,chord:'F'}]},
+      {lyric:'Porque Ele me chamou / Na Sua vinha a trabalhar.',anchors:[{pos:7,chord:'F'},{pos:30,chord:'C'},{pos:45,chord:'F'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    094 — NA JERUSALÉM DE DEUS
 ========================= */
 
@@ -6896,6 +6958,67 @@ window.HARPA_SONGS_H2 = [
 }
 ,
 /* =========================
+   440 — FAZE JÁ O SEU QUERER
+========================= */
+
+{
+  id:'440-harpa2',
+  number:'440',
+  title:'FAZE JÁ O SEU QUERER',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:5,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=xeaiQhWB3Ko'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=ikfii90Oluc'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Em viver p’ra Cristo firme permanecerás',anchors:[{pos:0,chord:'F'},{pos:28,chord:'C'}]},
+      {lyric:'E a paz após, tu sempre seguirás?',anchors:[{pos:0,chord:'C'},{pos:18,chord:'F'}]},
+      {lyric:'E ao pé da cruz os teus cuidados deixarás?',anchors:[{pos:0,chord:'F'},{pos:27,chord:'Bb'}]},
+      {lyric:'Faze já o Seu querer!',anchors:[{pos:0,chord:'C'},{pos:18,chord:'F'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'O Seu poder e Seus dons te dará;',anchors:[{pos:3,chord:'C'},{pos:24,chord:'F'}]},
+      {lyric:'De gozo, Cristo, sim, te inundará;',anchors:[{pos:3,chord:'C'},{pos:27,chord:'F'}]},
+      {lyric:'Do coração as manchas limpará',anchors:[{pos:4,chord:'F'},{pos:8,chord:'C'},{pos:22,chord:'Bb'}]},
+      {lyric:'Fazendo tu, p’ra sempre, Seu querer!',anchors:[{pos:3,chord:'C'},{pos:26,chord:'C'},{pos:33,chord:'F'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Queres ir após de Cristo e carregar a cruz?',anchors:[{pos:1,chord:'F'},{pos:28,chord:'C'}]},
+      {lyric:'Queres conhecer a paz que dá Jesus?',anchors:[{pos:1,chord:'C'},{pos:19,chord:'F'}]},
+      {lyric:'Queres que te guie com a verdadeira luz?',anchors:[{pos:1,chord:'F'},{pos:25,chord:'Bb'}]},
+      {lyric:'Faze já o Seu querer!',anchors:[{pos:0,chord:'C'},{pos:18,chord:'F'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Queres lá no céu os teus amigos encontrar?',anchors:[{pos:1,chord:'F'},{pos:26,chord:'C'}]},
+      {lyric:'Deves preparar tua vida sem tardar,',anchors:[{pos:1,chord:'C'},{pos:20,chord:'F'}]},
+      {lyric:'Queres p’ra Jesus a tua vida consagrar?',anchors:[{pos:1,chord:'F'},{pos:24,chord:'Bb'}]},
+      {lyric:'Faze já o Seu querer!',anchors:[{pos:0,chord:'C'},{pos:18,chord:'F'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    442 — BREVE VEREI O BOM JESUS
 ========================= */
 
@@ -6930,6 +7053,7 @@ window.HARPA_SONGS_H2 = [
       lines:[
         {lyric:'Na vinda do Senhor irei eu receber,',anchors:[{pos:10,chord:'C'}]},
         {lyric:'Do Seu eterno amor, repouso e prazer,',anchors:[{pos:9,chord:'G'},{pos:28,chord:'C'}]},
+        {lyric:'- Disso, meu bom Jesus, tem-me falado já',anchors:[{pos:14,chord:'G'},{pos:33,chord:'C'}]},
         {lyric:'E da celeste luz de Jeová!',anchors:[{pos:8,chord:'G'},{pos:24,chord:'C'}]}
       ]
     },
@@ -7343,6 +7467,70 @@ window.HARPA_SONGS_H2 = [
 }
 ,
 /* =========================
+   473 — OUTRO BEM NÃO ACHAREI
+========================= */
+
+{
+  id:'473-harpa2',
+  number:'473',
+  title:'OUTRO BEM NÃO ACHAREI',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=VM515Ar6tSM'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=ay4t_2Gn9rE'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Que outro bem ansioso buscarei?',anchors:[{pos:11,chord:'Eb'},{pos:22,chord:'Bb'}]},
+      {lyric:'Bem melhor, que Jesus não acharei;',anchors:[{pos:7,chord:'Bb'},{pos:25,chord:'Eb'}]},
+      {lyric:'NEle só para sempre, hei de estar, / E de coração O amar.',anchors:[{pos:5,chord:'Eb'},{pos:21,chord:'Bb'},{pos:42,chord:'Bb'},{pos:47,chord:'F'},{pos:53,chord:'Bb'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Outro bem não procurarei,',anchors:[{pos:7,chord:'Eb'}]},
+      {lyric:'Outro bem eu não acharei;',anchors:[{pos:7,chord:'Eb'},{pos:21,chord:'Bb'}]},
+      {lyric:'Já em mim, ‘stá Jesus,',anchors:[{pos:6,chord:'Bb'}]},
+      {lyric:'NEle só vou confiar.',anchors:[{pos:5,chord:'Bb'},{pos:17,chord:'Eb'}]},
+      {lyric:'Quem aqui pode me saciar,',anchors:[{pos:7,chord:'Eb'}]},
+      {lyric:'Neste mundo enganador?',anchors:[{pos:7,chord:'Cm'}]},
+      {lyric:'Só Jesus, Jesus, só Jesus, Jesus,',anchors:[{pos:6,chord:'Eb'},{pos:12,chord:'Ab'},{pos:22,chord:'Bb'},{pos:29,chord:'Ab'}]},
+      {lyric:'Rei meu e fiel Senhor!',anchors:[{pos:5,chord:'Bb'},{pos:18,chord:'Eb'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'A vaidade do mundo acabará,',anchors:[{pos:5,chord:'Eb'},{pos:20,chord:'Bb'}]},
+      {lyric:'Tudo aqui a seu tempo findará;',anchors:[{pos:6,chord:'Bb'},{pos:22,chord:'Eb'}]},
+      {lyric:'Para sempre somente, há de durar',anchors:[{pos:5,chord:'Eb'},{pos:24,chord:'Bb'}]},
+      {lyric:'Quem na luz de Cristo andar.',anchors:[{pos:8,chord:'Bb'},{pos:17,chord:'F'},{pos:24,chord:'Bb'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Entre os homens não buscarei a luz;',anchors:[{pos:9,chord:'Eb'},{pos:25,chord:'Bb'}]},
+      {lyric:'Não mais vivo, mais vive em mim Jesus;',anchors:[{pos:8,chord:'Bb'},{pos:29,chord:'Eb'}]},
+      {lyric:'Sua graça é bastante para mim,',anchors:[{pos:5,chord:'Eb'},{pos:21,chord:'Bb'}]},
+      {lyric:'Não terá no céu, mais fim!',anchors:[{pos:6,chord:'Bb'},{pos:13,chord:'F'},{pos:22,chord:'Bb'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    485 — ANDANDO PARA O CÉU
 ========================= */
 
@@ -7661,6 +7849,7 @@ window.HARPA_SONGS_H2 = [
   category:'Harpa Cristã 2',
   sourceToneIndex:10,
   maisTocada:true,
+  skipChorusAfterLastVerse:true,
   sections:[
     {
       label:'1ª estrofe',
@@ -7788,6 +7977,67 @@ window.HARPA_SONGS_H2 = [
   ]
 }
 ,
+/* =========================
+   535 — TU ÉS FIEL, SENHOR
+========================= */
+
+{
+  id:'535-harpa2',
+  number:'535',
+  title:'TU ÉS FIEL, SENHOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:3,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=JL4PvMJnbsk'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=N3fo27K4eKA'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Tu és fiel, Senhor, meu Pai celeste!',anchors:[{pos:0,chord:'Eb'},{pos:7,chord:'Fm'},{pos:21,chord:'Bb'},{pos:33,chord:'Eb'}]},
+      {lyric:'Pleno poder aos teus filhos darás.',anchors:[{pos:0,chord:'Ab'},{pos:8,chord:'Eb'},{pos:21,chord:'F'},{pos:30,chord:'Bb'}]},
+      {lyric:'Nunca mudaste: tu nunca faltaste:',anchors:[{pos:1,chord:'Bb'},{pos:8,chord:'Eb'},{pos:26,chord:'Ab'}]},
+      {lyric:' Tal como eras, tu sempre serás.',anchors:[{pos:0,chord:'Adim'},{pos:8,chord:'Eb/Bb'},{pos:20,chord:'Bb'},{pos:29,chord:'Eb'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Tu és fiel, Senhor! Tu és fiel, Senhor!',anchors:[{pos:0,chord:'Bb'},{pos:7,chord:'Eb'},{pos:20,chord:'C'},{pos:27,chord:'Fm'}]},
+      {lyric:'Dia após dia, com bênçãos sem fim,',anchors:[{pos:0,chord:'Bb'},{pos:9,chord:'Eb'},{pos:19,chord:'F'},{pos:31,chord:'Bb'}]},
+      {lyric:'Tua mercê me sustenta e me guarda.',anchors:[{pos:1,chord:'Bb'},{pos:7,chord:'Eb'},{pos:28,chord:'Ab'}]},
+      {lyric:'   Tu és fiel, Senhor, fiel a mim.',anchors:[{pos:0,chord:'Adim'},{pos:8,chord:'Eb/Bb'},{pos:21,chord:'Bb'},{pos:31,chord:'Eb'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Flores e frutos, montanhas e mares,',anchors:[{pos:0,chord:'Eb'},{pos:9,chord:'Fm'},{pos:20,chord:'Bb'},{pos:31,chord:'Eb'}]},
+      {lyric:'Sol, Lua, estrelas no céu a brilhar:',anchors:[{pos:0,chord:'Ab'},{pos:13,chord:'Eb'},{pos:23,chord:'F'},{pos:32,chord:'Bb'}]},
+      {lyric:'Tudo criaste na terra e nos ares.',anchors:[{pos:0,chord:'Bb'},{pos:7,chord:'Eb'},{pos:27,chord:'Ab'}]},
+      {lyric:' Todo o Universo vem pois te louvar!',anchors:[{pos:0,chord:'Adim'},{pos:10,chord:'Eb/Bb'},{pos:21,chord:'Bb'},{pos:32,chord:'Eb'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Pleno perdão tu dás: paz, segurança:',anchors:[{pos:1,chord:'Eb'},{pos:9,chord:'Fm'},{pos:21,chord:'Bb'},{pos:33,chord:'Eb'}]},
+      {lyric:'Cada momento me guias, Senhor.',anchors:[{pos:0,chord:'Ab'},{pos:7,chord:'Eb'},{pos:18,chord:'F'},{pos:26,chord:'Bb'}]},
+      {lyric:' E, no porvir, oh! que doce esperança:',anchors:[{pos:0,chord:'Bb'},{pos:10,chord:'Eb'},{pos:32,chord:'Ab'}]},
+      {lyric:' Desfrutarei do teu rico favor!',anchors:[{pos:0,chord:'Adim'},{pos:7,chord:'Eb/Bb'},{pos:19,chord:'Bb'},{pos:27,chord:'Eb'}]}
+    ]
+    }
+  ]
+},
 /* =========================
    541 — CALVÁRIO, REVELAÇÃO DE AMOR
 ========================= */
