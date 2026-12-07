@@ -677,6 +677,157 @@ button.active{
   padding-left:0;                      /* CORO SEM RECUO */
 }
 
+/* =====================================================
+   AVISO — CONFIGURAÇÃO SALVA EM H2 / PRO (REFINADO)
+   ===================================================== */
+
+.saved-arrangement-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(40, 30, 20, 0.3);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.saved-arrangement-card {
+  width: min(340px, 100%);
+  padding: 24px 20px 18px;
+  border: 1px solid #efe8df;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 20px 40px -10px rgba(60, 45, 30, 0.15), 0 0 1px rgba(0,0,0,0.05);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.saved-arrangement-question {
+  margin: 0 0 12px;
+  color: #4a3b2c;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.saved-arrangement-song {
+  margin: 0 0 24px;
+  color: #8c8176;
+  font-size: 0.78rem;
+  font-style: italic;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.saved-arrangement-options {
+  display: grid;
+  gap: 10px;
+}
+
+.saved-arrangement-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 130px;
+  align-items: center;
+  gap: 12px;
+}
+
+.saved-arrangement-prefix {
+  color: #8a735f;
+  font-size: 0.72rem;
+  font-weight: 500; /* Reduzi um pouco o peso para o itálico ficar mais elegante */
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.3;
+  font-style: italic; /*  ADICIONADO AQUI */
+}
+
+.saved-arrangement-option {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 14px !important;
+  border: 1px solid transparent !important;
+  border-radius: 10px !important;
+  background: #f7f4f0 !important;
+  color: #842510 !important; /* OU #5c3a21 */
+  font-size: 0.82rem !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+  box-shadow: none !important;
+  outline: none !important;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.saved-arrangement-option:hover,
+.saved-arrangement-option:focus-visible {
+  background: #ebe4da !important;
+  border-color: #ddcbb7 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 8px rgba(60, 45, 30, 0.05) !important;
+}
+
+/* Estado de Perigo (H2/Pro) */
+.saved-arrangement-option.is-pro {
+  color: #c95851 !important;
+  background: #fdf5f4 !important;
+}
+
+.saved-arrangement-option.is-pro:hover,
+.saved-arrangement-option.is-pro:focus-visible {
+  background: #fae6e5 !important;
+  border-color: #e8c9c3 !important;
+}
+
+/* Botão Cancelar */
+.saved-arrangement-cancel {
+  display: block;
+  width: 100%;
+  min-height: 36px;
+  margin-top: 16px;
+  padding: 8px 10px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #9a8f83 !important;
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  cursor: pointer;
+  box-shadow: none !important;
+  outline: none !important;
+  transition: color 0.2s ease;
+}
+
+.saved-arrangement-cancel:hover,
+.saved-arrangement-cancel:focus-visible {
+  color: #5c3a21 !important;
+  background: transparent !important;
+}
+
+/* Responsividade para telas pequenas */
+@media (max-width: 360px) {
+  .saved-arrangement-card {
+    padding: 20px 16px 14px;
+  }
+
+  .saved-arrangement-row {
+    grid-template-columns: minmax(0, 1fr) 110px;
+    gap: 8px;
+  }
+
+  .saved-arrangement-prefix {
+    font-size: 0.68rem;
+  }
+
+  .saved-arrangement-option {
+    font-size: 0.78rem !important;
+    padding: 8px 10px !important;
+  }
+}
+
 /* =========================
    CIFRAS ALINHADAS
 ========================= */
@@ -2835,6 +2986,159 @@ label.library-check:has(#togglePro){
   background: transparent !important;
 }
 
+/* =====================================================
+   AVALIAÇÃO DA MÚSICA — JOINHA
+   ===================================================== */
+
+.song-feedback-footer{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  margin:22px 7px 12px;
+  padding:12px 0 4px;
+  border-top:1px solid #ddd5ca;
+}
+
+.song-feedback-label{
+  color:#8a8177;
+  font:400 .72rem Arial,sans-serif;
+}
+
+.song-feedback-controls{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.song-feedback-button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+
+  width:38px;
+  min-width:38px;
+  height:35px;
+  min-height:35px;
+
+  padding:0 !important;
+  border:1px solid #d8cbbb !important;
+  border-radius:9px !important;
+
+  background:#fffdf9 !important;
+  color:#927f6b !important;
+
+  box-shadow:none !important;
+  outline:none !important;
+  transform:none !important;
+}
+
+.song-feedback-button svg{
+  width:19px;
+  height:19px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.song-feedback-button.down svg{
+  transform:rotate(180deg);
+}
+
+.song-feedback-button.up.selected{
+  color:#58745a !important;
+  background:#edf3eb !important;
+  border-color:#cbdac7 !important;
+}
+
+.song-feedback-button.down.selected{
+  color:#b94d46 !important;
+  background:#f8eae8 !important;
+  border-color:#e8c9c3 !important;
+}
+
+.song-feedback-button:hover,
+.song-feedback-button:focus-visible{
+  transform:none !important;
+  box-shadow:none !important;
+  outline:none !important;
+  background:#f3eee7 !important;
+}
+
+.song-feedback-button.up.selected:hover{
+  background:#e3eddf !important;
+}
+
+.song-feedback-button.down.selected:hover{
+  background:#f3dfdc !important;
+}
+
+@media(max-width:760px){
+  .song-feedback-footer{
+    margin-top:18px;
+    padding-top:11px;
+  }
+}
+
+/* Alinhamento fixo: joinha, tom e estrela */
+
+.library-list .song-item{
+  grid-template-columns:minmax(0,1fr) 37px !important;
+  gap:2px !important;
+}
+
+.library-list .song-open{
+  grid-template-columns:44px minmax(0,1fr) 24px 30px !important;
+  gap:4px !important;
+}
+
+.library-list .song-open .song-feedback-indicator{
+  grid-column:3;
+  width:24px;
+  min-width:24px;
+}
+
+.library-list .song-open .song-tone{
+  grid-column:4;
+}
+
+/* Indicador de avaliação */
+.song-feedback-indicator{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:24px;
+  min-width:24px;
+  height:30px;
+  visibility:hidden;
+}
+
+.song-feedback-indicator svg{
+  width:17px;
+  height:17px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.song-feedback-indicator.up{
+  visibility:visible;
+  color:#58745A;
+}
+
+.song-feedback-indicator.down{
+  visibility:visible;
+  color:#B94D46;
+}
+
+.song-feedback-indicator.down svg{
+  transform:rotate(180deg);
+}
+
 </style>
 </head>
 <body>
@@ -3151,6 +3455,26 @@ label.library-check:has(#togglePro){
 </aside>
 
 </aside>
+<div class="saved-arrangement-backdrop ocultado"
+     id="savedArrangementPrompt"
+     aria-hidden="true">
+
+  <div class="saved-arrangement-card"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="savedArrangementQuestion">
+
+    <p class="saved-arrangement-question"
+       id="savedArrangementQuestion"></p>
+
+    <div class="saved-arrangement-song"
+         id="savedArrangementSongName"></div>
+
+    <div class="saved-arrangement-options"
+         id="savedArrangementOptions"></div>
+
+  </div>
+</div>
 <main id="score" class="score"><div id="song"></div></main>
 <script src="js/harpas/harpa-1.js"></script>
 <script src="js/harpas/harpa-2.js"></script>
@@ -4049,6 +4373,309 @@ function getAutoScrollDurationMs(){
 function formatAutoScrollTime(ms){const total=Math.max(1,Math.round(ms/1000));const minutes=Math.floor(total/60);const seconds=total%60;return `${minutes}:${String(seconds).padStart(2,'0')}`}
 function autoScrollMemoryKey(songId){return `harpa_scroll_tempo_${songId}`}
 function loadAutoScrollMemory(songId){const raw=safeGet(autoScrollMemoryKey(songId),null);const n=raw===null?0:Number(raw);return Number.isFinite(n)?Math.max(-5,Math.min(5,n)):0}
+
+// Detecta configurações realmente memorizadas em H2 ou PRO.
+// H1 é deliberadamente ignorado.
+function hasSavedArrangementSettings(song){
+  if(!song)return false;
+
+  const savedTone=loadToneMemory(song.id)!==null;
+
+  const rawTempo=safeGet(
+    autoScrollMemoryKey(song.id),
+    null
+  );
+
+  const savedTempo=
+    rawTempo!==null &&
+    String(rawTempo).trim()!=='' &&
+    Number.isFinite(Number(rawTempo));
+
+  return savedTone || savedTempo;
+}
+
+
+// Localiza as versões com configurações salvas.
+function getSavedAlternativeArrangements(song){
+
+  const saved=[];
+
+  const h2=findArrangementSong(song,'H2');
+
+  if(h2 && hasSavedArrangementSettings(h2)){
+    saved.push({key:'H2',song:h2});
+  }
+
+  const pro=findArrangementSong(song,'PRO');
+
+  if(pro && hasSavedArrangementSettings(pro)){
+    saved.push({key:'PRO',song:pro});
+  }
+
+  return saved;
+}
+
+
+// Nome visual de cada versão.
+function getArrangementDisplayName(song){
+
+  const category=String(song?.category||'').trim();
+
+  if(category==='Harpa Cristã 2')return 'HARPA 2';
+
+  if(category==='Harpa Cristã Pro')return 'HARPA PRO';
+
+  return 'HARPA 1';
+}
+
+
+let pendingSavedArrangementSong=null;
+
+
+function closeSavedArrangementPrompt(){
+
+  pendingSavedArrangementSong=null;
+
+  const prompt=document.getElementById(
+    'savedArrangementPrompt'
+  );
+
+  if(!prompt)return;
+
+  prompt.classList.add('ocultado');
+
+  prompt.setAttribute('aria-hidden','true');
+}
+
+
+// Abre efetivamente a música escolhida.
+function completeLibrarySongOpen(sourceSong,targetSong){
+
+  if(!sourceSong || !targetSong)return;
+
+  sequenceMode=false;
+
+  document.body.classList.remove('sequence-active');
+
+  document.getElementById('score')
+    .classList.remove('sequence-mode');
+
+  resetAutoScrollForNewSong();
+
+  registerLouvorHistory(sourceSong);
+
+  currentSongId=String(targetSong.id);
+
+  localStorage.setItem(
+    'harpa_current_song',
+    currentSongId
+  );
+
+  currentIndex=getSongStartIndex(currentSongId);
+
+  autoScrollSpeedLevel=loadAutoScrollMemory(currentSongId);
+
+  closeSavedArrangementPrompt();
+
+  render();
+
+  centerOriginalTone();
+
+  window.scrollTo(0,0);
+
+  closeLibrary();
+
+  renderLibrary();
+}
+
+
+// Monta a plaquinha.
+function openSavedArrangementPrompt(
+  sourceSong,
+  defaultSong,
+  savedArrangements
+){
+
+  pendingSavedArrangementSong=sourceSong;
+
+  const prompt=document.getElementById(
+    'savedArrangementPrompt'
+  );
+
+  const question=document.getElementById(
+    'savedArrangementQuestion'
+  );
+
+  const songName=document.getElementById(
+    'savedArrangementSongName'
+  );
+
+  const optionsBox=document.getElementById(
+    'savedArrangementOptions'
+  );
+
+  const savedNames=savedArrangements.map(
+    item=>item.key==='H2'?'H2':'PRO'
+  );
+
+  if(savedNames.length===1){
+
+    question.textContent=
+      `Você salvou essa música em ${savedNames[0]}, deseja seguir com isso?`;
+
+  }else{
+
+    question.textContent=
+      'Você salvou configurações em H2 e PRO. Deseja seguir com uma delas?';
+  }
+
+  songName.textContent=
+    `${sourceSong.number} — ${sourceSong.title}`;
+
+  optionsBox.innerHTML='';
+
+  const choices=[
+    {
+      song:defaultSong,
+      prefix:'QUERO FICAR EM'
+    }
+  ];
+
+  // Quando H2 e PRO estão salvos, oferece também H1,
+  // mesmo que PRO seja a apresentação padrão atual.
+  if(savedArrangements.length===2){
+
+    const h1=findArrangementSong(sourceSong,'H1');
+
+    if(h1 && String(h1.id)!==String(defaultSong.id)){
+      choices.push({
+        song:h1,
+        prefix:'QUERO IR PARA'
+      });
+    }
+  }
+
+  // Acrescenta as versões salvas diferentes da padrão.
+  savedArrangements.forEach(item=>{
+
+    if(
+      String(item.song.id)!==
+      String(defaultSong.id) &&
+      !choices.some(
+        choice=>String(choice.song.id)===String(item.song.id)
+      )
+    ){
+      choices.push({
+        song:item.song,
+        prefix:'QUERO IR PARA'
+      });
+    }
+  });
+
+  choices.forEach(choice=>{
+
+    const row=document.createElement('div');
+
+    row.className='saved-arrangement-row';
+
+    const prefix=document.createElement('span');
+
+    prefix.className='saved-arrangement-prefix';
+
+    prefix.textContent=choice.prefix;
+
+    const button=document.createElement('button');
+
+    button.type='button';
+
+    button.className='saved-arrangement-option';
+
+    const name=getArrangementDisplayName(choice.song);
+
+    button.textContent=name;
+
+    if(name==='HARPA PRO'){
+      button.classList.add('is-pro');
+    }
+
+    button.onclick=()=>{
+
+  const selectedSong=choice.song;
+
+  // Se escolher a versão já aberta,
+  // apenas fecha a plaquinha.
+  if(String(selectedSong.id)===String(currentSongId)){
+    closeSavedArrangementPrompt();
+    return;
+  }
+
+  // Se escolher outra versão,
+  // troca a música e recupera suas configurações.
+  completeLibrarySongOpen(
+    sourceSong,
+    selectedSong
+  );
+};
+
+    row.append(prefix,button);
+
+    optionsBox.appendChild(row);
+  });
+
+  prompt.classList.remove('ocultado');
+
+  prompt.setAttribute('aria-hidden','false');
+}
+
+// Fecha o aviso ao clicar fora e mantém a Harpa 1.
+document.getElementById('savedArrangementPrompt')
+  .addEventListener('click', function(e){
+
+    // Só fecha quando o clique for no fundo,
+    // nunca quando clicar dentro da plaquinha.
+    if(e.target === this){
+      closeSavedArrangementPrompt();
+    }
+
+  });
+
+
+// Decide se abre direto ou mostra o aviso.
+function openLibrarySong(song){
+
+  if(sequenceBuildMode){
+    addSongToSequence(song);
+    return;
+  }
+
+  const defaultSong=
+    getPreferredArrangementSong(song)||song;
+
+  const savedArrangements=
+    getSavedAlternativeArrangements(song);
+
+  const hasAlternative=savedArrangements.some(
+    item=>String(item.song.id)!==String(defaultSong.id)
+  );
+
+  if(hasAlternative){
+
+    // PRIMEIRO ABRE A MÚSICA.
+    completeLibrarySongOpen(song,defaultSong);
+
+    // DEPOIS MOSTRA A PLAQUINHA.
+    openSavedArrangementPrompt(
+      song,
+      defaultSong,
+      savedArrangements
+    );
+
+    return;
+  }
+
+  completeLibrarySongOpen(song,defaultSong);
+}
+
 function isAutoScrollMemorySaved(){return String(safeGet(autoScrollMemoryKey(currentSongId),'__none__'))===String(autoScrollSpeedLevel)}
 function updateAutoScrollMemoryButton(){
   const checkbox=document.getElementById('autoScrollMemory');
@@ -4795,8 +5422,11 @@ function renderSequenceSong(song,entry,index){
       });
     });
 
-    block.appendChild(section);
+        block.appendChild(section);
   });
+
+  // Avaliação da música na sequência
+  appendSongFeedback(block,song);
 
   return block;
 }
@@ -5841,7 +6471,8 @@ if (labelSecao === 'pre-refrao') {
   });
 
   appendYoutubeLink(root,s);
-
+  appendSongFeedback(root,s);
+  
   document.getElementById('score').classList.toggle(
     'section-markers-hidden',
     sectionsHidden
@@ -5908,6 +6539,136 @@ function safeRemove(k){
   try{
     localStorage.removeItem(k)
   }catch{}
+}
+
+
+/* =====================================================
+   AVALIAÇÃO INDIVIDUAL DAS MÚSICAS
+   ===================================================== */
+
+function songFeedbackKey(songId){
+  return `harpa_feedback_${songId}`;
+}
+
+function loadSongFeedback(songId){
+  const value=safeGet(songFeedbackKey(songId),'');
+
+  return value==='up' || value==='down'
+    ? value
+    : '';
+}
+
+function saveSongFeedback(songId,value){
+
+  if(value==='up' || value==='down'){
+    safeSet(songFeedbackKey(songId),value);
+  }else{
+    safeRemove(songFeedbackKey(songId));
+  }
+}
+
+// Cria o indicador de avaliação da biblioteca.
+function createSongFeedbackIndicator(songId,enabled=true){
+
+  const indicator=document.createElement('span');
+
+  indicator.className='song-feedback-indicator';
+
+  if(!enabled)return indicator;
+
+  const feedback=loadSongFeedback(songId);
+
+  if(feedback!=='up' && feedback!=='down'){
+    return indicator;
+  }
+
+  indicator.classList.add(feedback);
+
+  indicator.title=feedback==='up'
+    ? 'Avaliação positiva'
+    : 'Avaliação negativa';
+
+  indicator.innerHTML=`
+    <svg viewBox="0 0 24 24">
+      <path d="M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H7a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L13 2.5a2 2 0 0 1 2 3.38Z"/>
+    </svg>
+  `;
+
+  return indicator;
+}
+
+// Cria os botões no final da música.
+function appendSongFeedback(container,song){
+
+  if(!container || !song)return;
+
+  const footer=document.createElement('div');
+  footer.className='song-feedback-footer';
+
+  const label=document.createElement('span');
+  label.className='song-feedback-label';
+  label.textContent='Como você tocou?';
+
+  const controls=document.createElement('div');
+  controls.className='song-feedback-controls';
+
+  const thumbSVG=`
+    <svg viewBox="0 0 24 24"
+         xmlns="http://www.w3.org/2000/svg">
+      <path d="M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H7a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L13 2.5a2 2 0 0 1 2 3.38Z"/>
+    </svg>
+  `;
+
+  const up=document.createElement('button');
+  up.type='button';
+  up.className='song-feedback-button up';
+  up.innerHTML=thumbSVG;
+  up.title='Gostei desta música';
+  up.setAttribute('aria-label','Gostei desta música');
+
+  const down=document.createElement('button');
+  down.type='button';
+  down.className='song-feedback-button down';
+  down.innerHTML=thumbSVG;
+  down.title='Não gostei desta música';
+  down.setAttribute('aria-label','Não gostei desta música');
+
+  let currentVote=loadSongFeedback(song.id);
+
+  function updateButtons(){
+
+    up.classList.toggle('selected',currentVote==='up');
+    down.classList.toggle('selected',currentVote==='down');
+
+    up.setAttribute(
+      'aria-pressed',
+      String(currentVote==='up')
+    );
+
+    down.setAttribute(
+      'aria-pressed',
+      String(currentVote==='down')
+    );
+  }
+
+  function vote(value){
+
+    currentVote=currentVote===value?'':value;
+
+    saveSongFeedback(song.id,currentVote);
+
+    updateButtons();
+  }
+
+  up.onclick=()=>vote('up');
+  down.onclick=()=>vote('down');
+
+  updateButtons();
+
+  controls.append(up,down);
+  footer.append(label,controls);
+
+  container.appendChild(footer);
 }
 
 
@@ -6447,57 +7208,73 @@ if(historySongs.length){
 
   if(historyExpanded){
 
-    const historyContainer=document.createElement('div');
-    historyContainer.className='history-content';
+  const historyContainer=document.createElement('div');
+  historyContainer.className='history-content';
 
-    historySongs.forEach(s=>{
-      const row=document.createElement('div');
-      row.className='song-item';
+  historySongs.forEach(s=>{
 
-      const open=document.createElement('button');
-      open.className='song-open';
+    const row=document.createElement('div');
+    row.className='song-item';
 
-      const toneIndex=getSongStartIndex(s.id);
-      const songTone=formatSongTone(s,toneIndex);
+    const open=document.createElement('button');
+    open.className='song-open';
 
-      open.innerHTML=
-        `<span class="song-number">${s.number}</span>`+
-        `<span class="song-name">${s.title}</span>`+
-        `<span class="song-tone">${songTone}</span>`;
+    
+const toneIndex=getSongStartIndex(s.id);
+const songTone=formatSongTone(s,toneIndex);
 
-      open.onclick=()=>{
-        if(sequenceBuildMode){
-          addSongToSequence(s);
-          return;
-        }
+const smallTone=
+  ['Dbm','Ebm','Gbm','Abm','Bbm'].includes(songTone);
 
-        sequenceMode=false;
-        resetAutoScrollForNewSong();
-        registerLouvorHistory(s);
+const titleParts=String(s.title || '').split(' • ');
 
-        const songToOpen=getPreferredArrangementSong(s);
+const titleHtml=titleParts.length>1
+  ? `<span>${titleParts[0]}</span><span class="song-artist"> • ${titleParts.slice(1).join(' • ')}</span>`
+  : String(s.title || '');
 
-        currentSongId=songToOpen.id;
-        localStorage.setItem('harpa_current_song',currentSongId);
-        currentIndex=getSongStartIndex(currentSongId);
-        autoScrollSpeedLevel=loadAutoScrollMemory(currentSongId);
+// Uma única declaração de feedback.
+const feedback=loadSongFeedback(s.id);
 
-        render();
-        centerOriginalTone();
-        window.scrollTo(0,0);
-        closeLibrary();
-        renderLibrary();
-      };
+const feedbackClass=
+  feedback==='up' || feedback==='down'
+    ? feedback
+    : '';
 
-      row.appendChild(open);
-      historyContainer.appendChild(row);
-    });
+const feedbackTitle=
+  feedback==='up'
+    ? 'Avaliação positiva'
+    : feedback==='down'
+      ? 'Avaliação negativa'
+      : '';
 
-    list.appendChild(historyContainer);
+const feedbackSVG=`
+  <svg viewBox="0 0 24 24">
+    <path d="M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H7a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L13 2.5a2 2 0 0 1 2 3.38Z"/>
+  </svg>
+`;
+
+open.innerHTML=
+  `<span class="song-number">${s.number}</span>`+
+  `<span class="song-name">${titleHtml}</span>`+
+  `<span class="song-feedback-indicator ${feedbackClass}" title="${feedbackTitle}">`+
+    (feedback ? feedbackSVG : '')+
+  `</span>`+
+  `<span class="song-tone${smallTone ? ' song-tone-small' : ''}">${songTone}</span>`;
+
+    open.onclick=()=>openLibrarySong(s);
+
+    row.appendChild(open);
+    historyContainer.appendChild(row);
+
+  });
+
+  list.appendChild(historyContainer);
   }
 }
 
-  if(!filtered.length && !historySongs.length){
+// Fim do histórico.
+
+if(!filtered.length && !historySongs.length){
     const empty=document.createElement('div');
     empty.className='library-empty';
     empty.textContent=myListOnly
@@ -6551,35 +7328,16 @@ open.innerHTML =
   `<span class="song-name">${titleHtml}</span>`+
   `<span class="song-tone${smallTone ? ' song-tone-small' : ''}">${songTone}</span>`;
 
-open.onclick=()=>{
+// Joinha antes do tom.
+const toneElement=open.querySelector('.song-tone');
 
-  // Durante a montagem, o clique adiciona à sequência.
-  if(sequenceBuildMode){
-    addSongToSequence(s);
-    return;
-  }
+if(toneElement){
+  toneElement.before(
+    createSongFeedbackIndicator(s.id,true)
+  );
+}
 
-  // Fora da montagem, mantém a abertura normal.
-  sequenceMode = false;
-  document.body.classList.remove('sequence-active');
-  document.getElementById('score')
-    .classList.remove('sequence-mode');
-
-  resetAutoScrollForNewSong();
-  registerLouvorHistory(s);
-	//	sectionsHidden = getSongCategory(s) !== 'Louvor'; (FUNÇÃO INVERTER HIDEM DESATIVADA)
-        const songToOpen=getPreferredArrangementSong(s);
-
-        currentSongId=songToOpen.id;
-        localStorage.setItem('harpa_current_song',currentSongId);
-        currentIndex=getSongStartIndex(currentSongId);
-        autoScrollSpeedLevel=loadAutoScrollMemory(currentSongId);
-        render();
-        centerOriginalTone();
-        window.scrollTo(0,0);
-        closeLibrary();
-        renderLibrary();
-      };
+open.onclick=()=>openLibrarySong(s);
 
       const fav=document.createElement('button');
       fav.className='song-fav';
