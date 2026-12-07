@@ -1013,7 +1013,7 @@ button.active{
 
 .library-apps{
   display:grid;
-  grid-template-columns:1fr 1fr;
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:7px;
   padding:10px 8px;
   border-bottom:1px solid var(--line);
@@ -1032,6 +1032,23 @@ button.active{
 .library-app-button:hover,
 .library-app-button:focus-visible{
   background:#e5d7c7;
+}
+
+@media(max-width:420px){
+  .library-app-button{
+    padding:9px 3px;
+    font-size:.68rem;
+  }
+
+  .library-app-button .btn-icon{
+    display:block;
+    margin-bottom:3px;
+  }
+}
+
+/* Estrela vermelha: Minha lista */
+.song-fav.in-my-list{
+  color:#d12d2d !important;
 }
 
 .other-apps-menu{
@@ -2339,8 +2356,8 @@ body.sequence-active .tone-pill{
 .library-tools button.active,
 .library-tools button.active:focus,
 .library-tools button.active:focus-visible{
-  background:#EAB37B  !important; /*#BEBBB7 OU #D7D4D0 OU #C5C2BF OU #CFCCC9 - ORIGINAL #EAB37B */
-  color:#333333 !important; /* OU #FFFFFF */
+  background:#BEBBB7  !important; /*#BEBBB7 OU #D7D4D0 OU #C5C2BF OU #CFCCC9 - ORIGINAL #EAB37B */
+  color:#FFFFFF !important; /* OU #FFFFFF */
 
   border:none !important;
   box-shadow:none !important;
@@ -2648,6 +2665,176 @@ label.library-check:has(#togglePro){
   font-size:.90rem;
 }*/
 
+/* =====================================================
+   /* LUCIDE BIBLIOTECA */
+===================================================== */
+
+.library-app-button i[data-lucide] {
+  width: 20px;
+  height: 20px;
+  display: block;
+  margin: 0 auto 5px;
+  stroke-width: 1.8;
+}
+
+.library-tools .btn-icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+  margin: 0 auto 4px;
+  stroke-width: 1.8;
+}
+
+
+/* =====================================================
+   CONFIRMAÇÃO — REMOVER DA MINHA LISTA (REFINADO)
+   ===================================================== */
+
+.my-list-confirm-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(40, 30, 20, 0.3);
+  backdrop-filter: blur(3px); /* Aumentei levemente o blur para destacar o modal */
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.my-list-confirm-card {
+  width: min(310px, 100%); /* Um pouquinho mais largo para respirar */
+  padding: 24px 20px;
+  border: 1px solid #efe8df;
+  border-radius: 18px; /* Bordas mais arredondadas e modernas */
+  background: #ffffff;
+  box-shadow: 0 20px 40px -10px rgba(60, 45, 30, 0.15), 0 0 1px rgba(0,0,0,0.05);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /* Fonte mais moderna */
+}
+
+.my-list-confirm-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  color: #a67c52;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.my-list-confirm-close {
+  border: 0 !important;
+  background: transparent !important;
+  color: #b0a79d !important;
+  min-height: 30px !important;
+  width: 30px;
+  border-radius: 50%;
+  padding: 0 !important;
+  font-size: 16px !important;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.my-list-confirm-close:hover {
+  background: #f5f2ee !important;
+  color: #704323 !important;
+}
+
+.my-list-confirm-question {
+  margin: 0 0 10px;
+  text-align: center;
+  color: #a67c52;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.my-list-confirm-song {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #9e968e;
+  font-size: 0.8rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.my-list-confirm-actions {
+  display: grid;
+  gap: 10px;
+}
+
+/* BOTÕES */
+.my-list-confirm-option {
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 16px !important;
+  border: 1px solid transparent !important;
+  border-radius: 12px !important;
+  background: #f7f4f0 !important;
+  color: #5c3a21 !important;
+  font-size: 0.85rem !important;
+  font-weight: 500 !important;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Primeiro botão */
+.my-list-confirm-option:not(.danger) {
+  background: #f7f4f0 !important;
+  color: #5c3a21 !important;
+}
+
+/* Segundo botão — remoção completa */
+.my-list-confirm-option.danger {
+  color: #c95851 !important;
+  background: #fdf5f4 !important; /* Fundo levemente avermelhado */
+}
+
+/* Hover dos botões */
+.my-list-confirm-option:hover {
+  background: #efe8df !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(60, 45, 30, 0.05);
+}
+
+.my-list-confirm-option.danger:hover {
+  background: #fae6e5 !important;
+}
+
+/* Foco (Acessibilidade) */
+.my-list-confirm-option:focus-visible {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(184, 135, 81, 0.2) !important;
+}
+
+/* Botão Cancelar repensado */
+.my-list-confirm-cancel {
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px !important;
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  color: #9a8f83 !important;
+  background: transparent !important;
+  border: none !important;
+  cursor: pointer;
+  transition: color 0.2s;
+  text-align: center;
+}
+
+.my-list-confirm-cancel:hover {
+  color: #5c3a21 !important;
+  background: transparent !important;
+}
+
 </style>
 </head>
 <body>
@@ -2735,7 +2922,7 @@ label.library-check:has(#togglePro){
 
   <label class="memory-check" title="Memorizar o tempo desta música">
     <input type="checkbox" id="autoScrollMemory">
-    <span>⏱</span>
+    <span>⏰</span>
   </label>
 
   <button type="button" class="speed-btn" id="autoScrollSlow" title="Mais devagar">−</button>
@@ -2808,40 +2995,45 @@ label.library-check:has(#togglePro){
 
 <div class="library-tools">
   <button id="melodyFilter">
-    <span class="btn-icon">🎷</span>
+    <i data-lucide="guitar" class="btn-icon"></i>
     <span class="btn-label">Melódicas</span>
   </button>
 
   <button id="louvorFilter">
-    <span class="btn-icon">🎵</span>
+    <i data-lucide="music-2" class="btn-icon"></i>
     <span class="btn-label">Louvor</span>
   </button>
 
   <button id="favoritesFilter">
-    <span class="btn-icon">⭐</span>
+    <i data-lucide="star" class="btn-icon"></i>
     <span class="btn-label">Favoritos</span>
   </button>
 
   <button id="mostPlayedFilter">
-    <span class="btn-icon">🔥</span>
+    <i data-lucide="flame" class="btn-icon"></i>
     <span class="btn-label">+ Tocadas</span>
   </button>
 
   <button id="allSongsFilter" class="active">
-    <span class="btn-icon">☷</span>
+    <i data-lucide="list" class="btn-icon"></i>
     <span class="btn-label">Todas</span>
   </button>
 </div>
 
 <div class="library-apps">
 
+  <button id="myListFilter" class="library-app-button">
+    <i data-lucide="list-music"></i>
+    <span class="btn-label">Minha lista</span>
+  </button>
+
   <button id="openEarTrainer" class="library-app-button">
-    <span class="btn-icon">🎧</span>
+    <i data-lucide="headphones"></i>
     <span class="btn-label">Adivinhe o Tom</span>
   </button>
 
   <button id="openOtherApps" class="library-app-button">
-    <span class="btn-icon">🧰</span>
+    <i data-lucide="briefcase-business"></i>
     <span class="btn-label">Outros apps</span>
   </button>
 
@@ -2914,6 +3106,50 @@ label.library-check:has(#togglePro){
     </button>
   </div>
 </div>
+
+<div class="my-list-confirm-backdrop ocultado"
+     id="myListRemovalPrompt"
+     aria-hidden="true">
+
+  <!-- ESTA DIV É ESSENCIAL -->
+  <div class="my-list-confirm-card">
+
+    <p class="my-list-confirm-question"
+       id="myListConfirmQuestion">
+      O que deseja fazer com esta música?
+    </p>
+
+    <div class="my-list-confirm-song"
+         id="myListRemovalSongName"></div>
+
+    <div class="my-list-confirm-actions">
+
+      <button type="button"
+              class="my-list-confirm-option"
+              id="removeFromMyListOnly">
+        Tirar da lista
+      </button>
+
+      <button type="button"
+              class="my-list-confirm-option danger"
+              id="removeFromMyListAndFavorites">
+        Tirar da lista e dos favoritos
+      </button>
+
+    </div>
+
+    <button type="button"
+            class="my-list-confirm-cancel"
+            id="myListConfirmCancel">
+      Cancelar
+    </button>
+
+  </div>
+  <!-- FIM DA CAIXA INTERNA -->
+
+</div>
+</aside>
+
 </aside>
 <main id="score" class="score"><div id="song"></div></main>
 <script src="js/harpas/harpa-1.js"></script>
@@ -5715,7 +5951,74 @@ try{
   }
 }catch{}
 
+let myListSongs=new Set();
+
+try{
+  const savedMyList=JSON.parse(
+    safeGet('harpa_minha_lista','[]')
+  );
+
+  if(Array.isArray(savedMyList)){
+    myListSongs=new Set(savedMyList);
+  }
+}catch{}
+
+function saveMyList(){
+  safeSet(
+    'harpa_minha_lista',
+    JSON.stringify([...myListSongs])
+  );
+}
+
+let pendingMyListRemovalId=null;
+
+function openMyListRemovalPrompt(song){
+
+  pendingMyListRemovalId=String(song.id);
+
+  document.getElementById('myListRemovalSongName')
+    .textContent=`${song.number} — ${song.title}`;
+
+  const prompt=document.getElementById('myListRemovalPrompt');
+
+  prompt.classList.remove('ocultado');
+  prompt.setAttribute('aria-hidden','false');
+}
+
+function closeMyListRemovalPrompt(){
+
+  pendingMyListRemovalId=null;
+
+  const prompt=document.getElementById('myListRemovalPrompt');
+
+  prompt.classList.add('ocultado');
+  prompt.setAttribute('aria-hidden','true');
+}
+
+function confirmMyListRemoval(removeFromFavorites){
+
+  const id=pendingMyListRemovalId;
+
+  if(!id)return;
+
+  myListSongs.delete(id);
+
+  if(removeFromFavorites){
+    favoriteSongs.delete(id);
+  }else{
+    // Continua como favorito.
+    favoriteSongs.add(id);
+  }
+
+  saveMyList();
+  saveFav();
+
+  closeMyListRemovalPrompt();
+  renderLibrary();
+}
+
 let favoritesOnly=false;
+let myListOnly=false;
 let louvorOnly=false;
 let melodyOnly=false;
 let mostPlayedOnly=false;
@@ -6110,7 +6413,8 @@ function renderLibrary(){
     if(category==='Harpa Cristã Pro') return false;
 
     return (!q||`${s.number} ${s.title} ${category}`.toLowerCase().includes(q))
-      && (!favoritesOnly||favoriteSongs.has(s.id))
+      && (!favoritesOnly||favoriteSongs.has(s.id)||myListSongs.has(s.id))
+      && (!myListOnly||myListSongs.has(s.id))
       && (!louvorOnly||category==='Louvor')
       && (!melodyOnly||category==='Melody')
       && (!mostPlayedOnly||s.maisTocada===true);
@@ -6196,11 +6500,13 @@ if(historySongs.length){
   if(!filtered.length && !historySongs.length){
     const empty=document.createElement('div');
     empty.className='library-empty';
-    empty.textContent=favoritesOnly
-      ? 'Nenhuma música favorita.'
-      : louvorOnly
-        ? 'Nenhuma canção de louvor encontrada.'
-        : 'Nenhuma música encontrada.';
+    empty.textContent=myListOnly
+      ? 'Sua lista ainda está vazia.'
+      : favoritesOnly
+        ? 'Nenhuma música favorita.'
+        : louvorOnly
+          ? 'Nenhuma canção de louvor encontrada.'
+          : 'Nenhuma música encontrada.';
     list.appendChild(empty);
     return;
   }
@@ -6277,15 +6583,55 @@ open.onclick=()=>{
 
       const fav=document.createElement('button');
       fav.className='song-fav';
-      fav.textContent=favoriteSongs.has(s.id)?'★':'☆';
-      fav.title=favoriteSongs.has(s.id)?'Remover dos favoritos':'Adicionar aos favoritos';
+
+      const isInMyList=myListSongs.has(s.id);
+      const isFavorite=favoriteSongs.has(s.id);
+
+      if(isInMyList){
+        fav.classList.add('in-my-list');
+        fav.textContent='★';
+        fav.title='Está em Minha lista — clique para retirar';
+      }else if(isFavorite){
+        fav.textContent='★';
+        fav.title='Favorito — clique novamente para enviar a Minha lista';
+      }else{
+        fav.textContent='☆';
+        fav.title='Clique para favoritar';
+      }
+
       fav.onclick=e=>{
-        e.stopPropagation();
-        if(favoriteSongs.has(s.id)) favoriteSongs.delete(s.id);
-        else favoriteSongs.add(s.id);
-        saveFav();
-        renderLibrary();
-      };
+  e.stopPropagation();
+
+  if(myListSongs.has(s.id)){
+
+    // Estrela vermelha clicada dentro de Minha lista:
+    // abre as duas opções de remoção.
+    if(myListOnly || favoritesOnly){
+      openMyListRemovalPrompt(s);
+      return;
+    }
+
+    // Fora de Minha lista:
+    // remove tanto da lista quanto dos favoritos.
+    myListSongs.delete(s.id);
+    favoriteSongs.delete(s.id);
+
+  }else if(favoriteSongs.has(s.id)){
+
+    // Dourada passa para vermelha.
+    // Continua também em Favoritos.
+    myListSongs.add(s.id);
+
+  }else{
+
+    // Sem estrela passa para dourada.
+    favoriteSongs.add(s.id);
+  }
+
+  saveFav();
+  saveMyList();
+  renderLibrary();
+};
 
       row.append(open,fav);
       list.appendChild(row);
@@ -6466,7 +6812,8 @@ favoritesFilter=document.getElementById('favoritesFilter'),
 louvorFilter=document.getElementById('louvorFilter'),
 mostPlayedFilter=document.getElementById('mostPlayedFilter'),
 allSongsFilter=document.getElementById('allSongsFilter'),
-melodyFilter=document.getElementById('melodyFilter');
+melodyFilter=document.getElementById('melodyFilter'),
+myListFilter=document.getElementById('myListFilter');
 const ocultarComNotas=[
   'reset',
   'openRooms',
@@ -6715,11 +7062,13 @@ document.getElementById('openSequence').onclick=()=>{
 // A montagem começa mostrando todas as músicas.
 librarySearch.value = '';
 favoritesOnly = false;
+myListOnly = false;
 louvorOnly = false;
 melodyOnly = false;
 mostPlayedOnly = false;
 
 favoritesFilter.classList.remove('active');
+myListFilter.classList.remove('active');
 louvorFilter.classList.remove('active');
 melodyFilter.classList.remove('active');
 mostPlayedFilter.classList.remove('active');
@@ -6768,6 +7117,7 @@ closeLibraryBtn.onclick=closeLibrary;
 
 // FILTRO: FAVORITOS
 favoritesFilter.onclick=()=>{
+  myListOnly=false;
   favoritesOnly=true;
   louvorOnly=false;
   melodyOnly=false;
@@ -6779,11 +7129,14 @@ favoritesFilter.onclick=()=>{
   melodyFilter.classList.remove('active');
   allSongsFilter.classList.remove('active');
 
+  myListFilter.classList.remove('active');
+
   renderLibrary();
 };
 
 // FILTRO: LOUVORES
 louvorFilter.onclick=()=>{
+  myListOnly=false;
   favoritesOnly=false;
   louvorOnly=true;
   melodyOnly=false;
@@ -6795,11 +7148,14 @@ louvorFilter.onclick=()=>{
   melodyFilter.classList.remove('active');
   allSongsFilter.classList.remove('active');
 
+  myListFilter.classList.remove('active');
+
   renderLibrary();
 };
 
 // FILTRO: TODAS
 allSongsFilter.onclick=()=>{
+  myListOnly=false;
   favoritesOnly=false;
   louvorOnly=false;
   melodyOnly=false;
@@ -6811,11 +7167,14 @@ allSongsFilter.onclick=()=>{
   melodyFilter.classList.remove('active');
   allSongsFilter.classList.add('active');
 
+  myListFilter.classList.remove('active');
+
   renderLibrary();
 };
 
 // FILTRO: MAIS TOCADAS
 mostPlayedFilter.onclick=()=>{
+  myListOnly=false;
   favoritesOnly=false;
   louvorOnly=false;
   melodyOnly=false;
@@ -6827,11 +7186,14 @@ mostPlayedFilter.onclick=()=>{
   melodyFilter.classList.remove('active');
   allSongsFilter.classList.remove('active');
 
+  myListFilter.classList.remove('active');
+
   renderLibrary();
 };
 
 // FILTRO: MELODY
 melodyFilter.onclick=()=>{
+  myListOnly=false;
   favoritesOnly=false;
   louvorOnly=false;
   melodyOnly=true;
@@ -6843,8 +7205,48 @@ melodyFilter.onclick=()=>{
   mostPlayedFilter.classList.remove('active');
   allSongsFilter.classList.remove('active');
 
+  myListFilter.classList.remove('active');
+
   renderLibrary();
 };
+
+
+// FILTRO: MINHA LISTA
+myListFilter.onclick=()=>{
+  favoritesOnly=false;
+  myListOnly=true;
+  louvorOnly=false;
+  melodyOnly=false;
+  mostPlayedOnly=false;
+
+  favoritesFilter.classList.remove('active');
+  louvorFilter.classList.remove('active');
+  melodyFilter.classList.remove('active');
+  mostPlayedFilter.classList.remove('active');
+  allSongsFilter.classList.remove('active');
+  myListFilter.classList.add('active');
+
+  renderLibrary();
+};
+
+// CONFIRMAÇÃO — MINHA LISTA
+
+document.getElementById('myListConfirmCancel')
+  .onclick=closeMyListRemovalPrompt;
+
+document.getElementById('removeFromMyListOnly')
+  .onclick=()=>confirmMyListRemoval(false);
+
+document.getElementById('removeFromMyListAndFavorites')
+  .onclick=()=>confirmMyListRemoval(true);
+
+// Clicar fora da plaquinha cancela a operação.
+document.getElementById('myListRemovalPrompt')
+  .onclick=e=>{
+    if(e.target.id==='myListRemovalPrompt'){
+      closeMyListRemovalPrompt();
+    }
+  };
 
 
 /* =========================================================
@@ -6931,4 +7333,11 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
-</body></html>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+  lucide.createIcons();
+</script>
+
+</body>
+</html>
