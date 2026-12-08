@@ -750,7 +750,7 @@ button.active{
   padding: 10px 14px !important;
   border: 1px solid transparent !important;
   border-radius: 10px !important;
-  background: #f7f4f0 !important;
+  background: #DFC6A9 !important;
   color: #842510 !important; /* OU #5c3a21 */
   font-size: 0.82rem !important;
   font-weight: 600 !important;
@@ -4521,7 +4521,7 @@ function openSavedArrangementPrompt(
   if(savedNames.length===1){
 
     question.textContent=
-      `Você salvou essa música em ${savedNames[0]}, deseja seguir com isso?`;
+      `Você ajustou essa música em ${savedNames[0]}, deseja seguir com isso?`;
 
   }else{
 
@@ -4537,7 +4537,7 @@ function openSavedArrangementPrompt(
   const choices=[
     {
       song:defaultSong,
-      prefix:'QUERO FICAR EM'
+      prefix:'NÃO, QUERO FICAR EM...'
     }
   ];
 
@@ -4550,7 +4550,7 @@ function openSavedArrangementPrompt(
     if(h1 && String(h1.id)!==String(defaultSong.id)){
       choices.push({
         song:h1,
-        prefix:'QUERO IR PARA'
+        prefix:'SIM, QUERO IR PARA'
       });
     }
   }
@@ -4567,7 +4567,7 @@ function openSavedArrangementPrompt(
     ){
       choices.push({
         song:item.song,
-        prefix:'QUERO IR PARA'
+        prefix:'SIM, QUERO IR PARA'
       });
     }
   });
@@ -4654,7 +4654,12 @@ function openLibrarySong(song){
   const savedArrangements=
     getSavedAlternativeArrangements(song);
 
-  const hasAlternative=savedArrangements.some(
+  // Se já existe feedback em qualquer versão,
+// não mostrar a advertência de recuperação.
+const hasFeedback=hasAnyArrangementFeedback(song);
+
+const hasAlternative=!hasFeedback &&
+  savedArrangements.some(
     item=>String(item.song.id)!==String(defaultSong.id)
   );
 
@@ -6567,6 +6572,83 @@ function saveSongFeedback(songId,value){
   }
 }
 
+
+/* =====================================================
+   FEEDBACK ÚNICO ENTRE H1 / H2 / PRO
+   ===================================================== */
+
+// Localiza todas as versões pertencentes ao mesmo hino.
+function getSongFeedbackVersions(song){
+
+  if(!song)return [];
+
+  const category=String(song.category||'').trim();
+
+  const isHarpa=[
+    'Harpa Cristã',
+    'Harpa Cristã 2',
+    'Harpa Cristã Pro'
+  ].includes(category);
+
+  // Louvores e outras categorias continuam independentes.
+  if(!isHarpa){
+    return [{
+      song,
+      label:getArrangementDisplayName(song)
+    }];
+  }
+
+  const versions=[
+    {key:'H1',label:'HARPA 1'},
+    {key:'H2',label:'HARPA 2'},
+    {key:'PRO',label:'HARPA PRO'}
+  ];
+
+  const result=versions.map(item=>({
+    key:item.key,
+    label:item.label,
+    song:findArrangementSong(song,item.key)
+  })).filter(item=>item.song);
+
+  // Garante que a versão atual também seja considerada.
+  if(!result.some(item=>
+    String(item.song.id)===String(song.id)
+  )){
+    result.push({
+      key:'CURRENT',
+      label:getArrangementDisplayName(song),
+      song
+    });
+  }
+
+  return result;
+}
+
+
+// Localiza avaliações feitas nas outras versões.
+function getOtherArrangementFeedback(song){
+
+  return getSongFeedbackVersions(song)
+    .filter(item=>
+      String(item.song.id)!==String(song.id)
+    )
+    .map(item=>({
+      ...item,
+      feedback:loadSongFeedback(item.song.id)
+    }))
+    .filter(item=>item.feedback==='up' || item.feedback==='down');
+}
+
+
+// Verifica se existe alguma avaliação em H1, H2 ou PRO.
+function hasAnyArrangementFeedback(song){
+
+  return getSongFeedbackVersions(song).some(
+    item=>!!loadSongFeedback(item.song.id)
+  );
+}
+
+
 // Cria o indicador de avaliação da biblioteca.
 function createSongFeedbackIndicator(songId,enabled=true){
 
@@ -6653,12 +6735,50 @@ function appendSongFeedback(container,song){
 
   function vote(value){
 
-    currentVote=currentVote===value?'':value;
+  // Clicar novamente no mesmo joinha remove o voto.
+  if(currentVote===value){
 
-    saveSongFeedback(song.id,currentVote);
+    currentVote='';
+
+    saveSongFeedback(song.id,'');
 
     updateButtons();
+
+    return;
   }
+
+  // Verifica se existe avaliação em outra versão.
+  const previousVotes=getOtherArrangementFeedback(song);
+
+  if(previousVotes.length){
+
+    const labels=previousVotes.map(item=>item.label);
+
+    const previousNames=labels.join(', ');
+
+    const message=labels.length===1
+      ? `Esta música já recebeu uma avaliação em ${previousNames}. Deseja desmarcar de ${previousNames} e marcar aqui?`
+      : `Esta música já recebeu avaliações em ${previousNames}. Deseja desmarcar dessas versões e marcar aqui?`;
+
+    // Se cancelar, preserva todos os votos.
+    if(!window.confirm(message)){
+      return;
+    }
+
+    // OK: remove as avaliações das outras versões.
+    previousVotes.forEach(item=>{
+      saveSongFeedback(item.song.id,'');
+    });
+  }
+
+  // Registra a nova avaliação.
+  currentVote=value;
+
+  saveSongFeedback(song.id,currentVote);
+
+  updateButtons();
+}
+
 
   up.onclick=()=>vote('up');
   down.onclick=()=>vote('down');
