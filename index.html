@@ -750,7 +750,7 @@ button.active{
   padding: 10px 14px !important;
   border: 1px solid transparent !important;
   border-radius: 10px !important;
-  background: #DFC6A9 !important;
+  background: #EDD9C4 !important;
   color: #842510 !important; /* OU #5c3a21 */
   font-size: 0.82rem !important;
   font-weight: 600 !important;
@@ -2986,6 +2986,99 @@ label.library-check:has(#togglePro){
   background: transparent !important;
 }
 
+/* Ações da confirmação de feedback */
+#feedbackTransferPrompt .feedback-transfer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 18px;
+}
+
+/* Botão principal */
+#feedbackTransferPrompt .feedback-transfer-confirm {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 12px;
+  background: #F7F4F0;
+  color: #7A4A24; /* ou #DA5F44 #796b5d*/
+  font-size: 14px;
+  font-weight: 400;
+  box-shadow: none;
+  cursor: pointer;
+  transition: background .18s ease;
+}
+
+#feedbackTransferPrompt .feedback-transfer-confirm:hover {
+  background: #ece8e1;
+}
+
+/* Cancelar discreto */
+#feedbackTransferPrompt .feedback-transfer-cancel {
+  width: 100%;
+  min-height: 35px;
+  padding: 7px 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #a39a92;
+  font-size: 13px;
+  font-weight: 400;
+  box-shadow: none;
+  cursor: pointer;
+  transition: color .18s ease;
+}
+
+#feedbackTransferPrompt .feedback-transfer-cancel:hover {
+  color: #806d5d;
+}
+
+/*Cor do letreiro da confirmação de feedback */
+#feedbackTransferPrompt .saved-arrangement-question {
+  color: #A67C52; /* OU #886644 */
+}
+
+/* Orientação de feedback na plaquinha de arranjos */
+.saved-arrangement-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 17px;
+  padding-top: 12px;
+  border-top: 1px solid #eee8e0;
+  color: #a0968c;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.saved-hint-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 17px;
+}
+
+.saved-hint-icon svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.saved-hint-icon.up {
+  color: #78977c;
+}
+
+.saved-hint-icon.down {
+  color: #b87978;
+}
+
 /* =====================================================
    AVALIAÇÃO DA MÚSICA — JOINHA
    ===================================================== */
@@ -3139,6 +3232,24 @@ label.library-check:has(#togglePro){
   transform:rotate(180deg);
 }
 
+/* =====================================================
+   TAMANHO DO — JOINHA
+   ===================================================== */
+#currentSongFeedback .song-feedback-indicator {
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#currentSongFeedback .song-feedback-indicator svg {
+  width: 19px;
+  height: 19px;
+}
+
+
+
 </style>
 </head>
 <body>
@@ -3210,7 +3321,9 @@ label.library-check:has(#togglePro){
       <input type="checkbox" id="toneMemory">
       <span>salvar tom</span>
     </label>
-  </div>
+
+    <span id="currentSongFeedback"></span>
+</div>
 
 </div>
   <div id="tonePanel" class="tone-panel" role="group" aria-label="Tons"></div>
@@ -3472,9 +3585,64 @@ label.library-check:has(#togglePro){
 
     <div class="saved-arrangement-options"
          id="savedArrangementOptions"></div>
+		 <div class="saved-arrangement-hint">
+
+  <span>Dê feedback</span>
+
+  <span class="saved-hint-icon up" title="Feedback positivo">
+    <svg viewBox="0 0 24 24">
+      <path d="M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H7a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L13 2.5a2 2 0 0 1 2 3.38Z"/>
+    </svg>
+  </span>
+
+  <span class="saved-hint-icon down" title="Feedback negativo">
+    <svg viewBox="0 0 24 24">
+      <path d="M17 14V2M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 7.5 2H17a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L11 21.5a2 2 0 0 1-2-3.38Z"/>
+    </svg>
+  </span>
+
+  <span>para não ver mais isto.</span>
+
+</div>
 
   </div>
 </div>
+
+<!-- Confirmação de transferência de feedback -->
+<div class="saved-arrangement-backdrop ocultado"
+     id="feedbackTransferPrompt"
+     aria-hidden="true">
+
+  <div class="saved-arrangement-card"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="feedbackTransferQuestion">
+
+    <p class="saved-arrangement-question"
+       id="feedbackTransferQuestion"></p>
+
+    <div class="saved-arrangement-song"
+         id="feedbackTransferSongName"></div>
+
+    <div class="feedback-transfer-actions">
+
+  <button type="button"
+          class="feedback-transfer-confirm"
+          id="feedbackTransferConfirm">
+    Confirmar
+  </button>
+
+  <button type="button"
+          class="feedback-transfer-cancel"
+          id="feedbackTransferCancel">
+    Cancelar
+  </button>
+
+</div>
+
+  </div>
+</div>
+
 <main id="score" class="score"><div id="song"></div></main>
 <script src="js/harpas/harpa-1.js"></script>
 <script src="js/harpas/harpa-2.js"></script>
@@ -4639,12 +4807,32 @@ document.getElementById('savedArrangementPrompt')
 
   });
 
-
 // Decide se abre direto ou mostra o aviso.
 function openLibrarySong(song){
 
   if(sequenceBuildMode){
     addSongToSequence(song);
+    return;
+  }
+
+  const isHarpa=[
+    'Harpa Cristã',
+    'Harpa Cristã 2',
+    'Harpa Cristã Pro'
+  ].includes(String(song.category||'').trim());
+
+  const feedbackArrangement=isHarpa
+    ? getSongFeedbackVersions(song).find(item=>{
+        const feedback=loadSongFeedback(item.song.id);
+        return feedback==='up' || feedback==='down';
+      })
+    : null;
+
+  if(feedbackArrangement){
+    completeLibrarySongOpen(
+      song,
+      feedbackArrangement.song
+    );
     return;
   }
 
@@ -6243,6 +6431,16 @@ function render(){
   document.getElementById('openSequence')
     .classList.remove('active');
   const s=getCurrentSong();
+  
+  const feedbackSlot=document.getElementById('currentSongFeedback');
+
+  if(feedbackSlot){
+    feedbackSlot.innerHTML='';
+    feedbackSlot.appendChild(
+      createSongFeedbackIndicator(s)
+    );
+  }
+  
   const delta=currentIndex-s.sourceToneIndex;
   const current=formatSongTone(s,currentIndex);
   document.getElementById('currentTone').textContent=current;
@@ -6572,6 +6770,43 @@ function saveSongFeedback(songId,value){
   }
 }
 
+/* =====================================================
+   CONSULTAR FEEDBACK DE H1 / H2 / PRO
+   ===================================================== */
+
+function getSongFeedbackForLibrary(song){
+
+  if(!song)return '';
+
+  const category=String(song.category||'').trim();
+
+  const isHarpa=[
+    'Harpa Cristã',
+    'Harpa Cristã 2',
+    'Harpa Cristã Pro'
+  ].includes(category);
+
+  // Outras categorias usam seu próprio identificador.
+  if(!isHarpa){
+    return loadSongFeedback(song.id);
+  }
+
+  // Procura a avaliação em qualquer versão.
+  for(const key of ['H1','H2','PRO']){
+
+    const version=findArrangementSong(song,key);
+
+    if(!version)continue;
+
+    const feedback=loadSongFeedback(version.id);
+
+    if(feedback==='up' || feedback==='down'){
+      return feedback;
+    }
+  }
+
+  return '';
+}
 
 /* =====================================================
    FEEDBACK ÚNICO ENTRE H1 / H2 / PRO
@@ -6650,21 +6885,23 @@ function hasAnyArrangementFeedback(song){
 
 
 // Cria o indicador de avaliação da biblioteca.
-function createSongFeedbackIndicator(songId,enabled=true){
+function createSongFeedbackIndicator(song,enabled=true){
 
   const indicator=document.createElement('span');
 
-  indicator.className='song-feedback-indicator';
+  indicator.className='song-feedback-indicator song-feedback-button';
 
   if(!enabled)return indicator;
 
-  const feedback=loadSongFeedback(songId);
+  const feedback=enabled
+  ? getSongFeedbackForLibrary(song)
+  : '';
 
   if(feedback!=='up' && feedback!=='down'){
     return indicator;
   }
 
-  indicator.classList.add(feedback);
+  indicator.classList.add(feedback,'selected');
 
   indicator.title=feedback==='up'
     ? 'Avaliação positiva'
@@ -6681,6 +6918,83 @@ function createSongFeedbackIndicator(songId,enabled=true){
 
 // Cria os botões no final da música.
 function appendSongFeedback(container,song){
+// Controle da confirmação de transferência de feedback.
+let pendingFeedbackTransferAction = null;
+
+function closeFeedbackTransferPrompt(){
+
+  pendingFeedbackTransferAction=null;
+
+  const prompt=document.getElementById(
+    'feedbackTransferPrompt'
+  );
+
+  if(!prompt)return;
+
+  prompt.classList.add('ocultado');
+  prompt.setAttribute('aria-hidden','true');
+}
+
+function openFeedbackTransferPrompt(
+  song,
+  previousVotes,
+  onConfirm
+){
+
+  const prompt=document.getElementById(
+    'feedbackTransferPrompt'
+  );
+
+  const question=document.getElementById(
+    'feedbackTransferQuestion'
+  );
+
+  const songName=document.getElementById(
+    'feedbackTransferSongName'
+  );
+
+  const names=previousVotes
+    .map(item=>item.label)
+    .join(', ');
+
+  question.textContent=
+    `Esta música já feedback em ${names}. Deseja desmarcar essa avaliação e marcar aqui?`;
+
+  songName.textContent=
+    `${song.number} — ${song.title}`;
+
+  pendingFeedbackTransferAction=onConfirm;
+
+  prompt.classList.remove('ocultado');
+  prompt.setAttribute('aria-hidden','false');
+}
+
+// Botão cancelar.
+document.getElementById('feedbackTransferCancel')
+  .addEventListener('click',closeFeedbackTransferPrompt);
+
+// Botão confirmar.
+document.getElementById('feedbackTransferConfirm')
+  .addEventListener('click',()=>{
+
+    const action=pendingFeedbackTransferAction;
+
+    closeFeedbackTransferPrompt();
+
+    if(typeof action==='function'){
+      action();
+    }
+  });
+
+// Fecha ao clicar fora da plaquinha.
+document.getElementById('feedbackTransferPrompt')
+  .addEventListener('click',function(e){
+
+    if(e.target===this){
+      closeFeedbackTransferPrompt();
+    }
+
+  });
 
   if(!container || !song)return;
 
@@ -6732,6 +7046,19 @@ function appendSongFeedback(container,song){
       String(currentVote==='down')
     );
   }
+  
+    function updateHeaderFeedback(){
+
+    const feedbackSlot=document.getElementById('currentSongFeedback');
+
+    if(!feedbackSlot)return;
+
+    feedbackSlot.innerHTML='';
+
+    feedbackSlot.appendChild(
+      createSongFeedbackIndicator(song)
+    );
+  }
 
   function vote(value){
 
@@ -6743,33 +7070,38 @@ function appendSongFeedback(container,song){
     saveSongFeedback(song.id,'');
 
     updateButtons();
-
+    updateHeaderFeedback();
+	
     return;
   }
 
   // Verifica se existe avaliação em outra versão.
-  const previousVotes=getOtherArrangementFeedback(song);
+const previousVotes=getOtherArrangementFeedback(song);
 
-  if(previousVotes.length){
+if(previousVotes.length){
 
-    const labels=previousVotes.map(item=>item.label);
+  openFeedbackTransferPrompt(
+    song,
+    previousVotes,
+    ()=>{
 
-    const previousNames=labels.join(', ');
+      // Remove as avaliações das outras versões.
+      previousVotes.forEach(item=>{
+        saveSongFeedback(item.song.id,'');
+      });
 
-    const message=labels.length===1
-      ? `Esta música já recebeu uma avaliação em ${previousNames}. Deseja desmarcar de ${previousNames} e marcar aqui?`
-      : `Esta música já recebeu avaliações em ${previousNames}. Deseja desmarcar dessas versões e marcar aqui?`;
+      // Registra a nova avaliação.
+      currentVote=value;
 
-    // Se cancelar, preserva todos os votos.
-    if(!window.confirm(message)){
-      return;
+      saveSongFeedback(song.id,currentVote);
+
+      updateButtons();
+      updateHeaderFeedback();
     }
+  );
 
-    // OK: remove as avaliações das outras versões.
-    previousVotes.forEach(item=>{
-      saveSongFeedback(item.song.id,'');
-    });
-  }
+  return;
+}
 
   // Registra a nova avaliação.
   currentVote=value;
@@ -6777,6 +7109,7 @@ function appendSongFeedback(container,song){
   saveSongFeedback(song.id,currentVote);
 
   updateButtons();
+  updateHeaderFeedback();
 }
 
 
@@ -7353,7 +7686,7 @@ const titleHtml=titleParts.length>1
   : String(s.title || '');
 
 // Uma única declaração de feedback.
-const feedback=loadSongFeedback(s.id);
+const feedback=getSongFeedbackForLibrary(s);
 
 const feedbackClass=
   feedback==='up' || feedback==='down'
@@ -7453,7 +7786,7 @@ const toneElement=open.querySelector('.song-tone');
 
 if(toneElement){
   toneElement.before(
-    createSongFeedbackIndicator(s.id,true)
+    createSongFeedbackIndicator(s,true)
   );
 }
 
