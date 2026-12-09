@@ -3809,12 +3809,14 @@ label.library-check:has(#togglePro){
   </div>
 
     <input
-    type="search"
-    id="librarySearch"
-    class="library-search"
-    placeholder="Número do hino..."
-    autocomplete="off"
-  >
+      type="search"
+      id="librarySearch"
+      class="library-search"
+      placeholder="Número do hino..."
+      autocomplete="off"
+      inputmode="numeric"
+      pattern="[0-9]*"
+    >
 
   <div class="library-search-mode"
        role="radiogroup"
@@ -8822,6 +8824,16 @@ document.getElementById('searchModeAlpha')
   
 openLibraryBtn.onclick=openLibrary;
 closeLibraryBtn.onclick=closeLibrary;
+
+// Inicialização padrão: teclado numérico.
+librarySearchMode='number';
+
+librarySearch.inputMode='numeric';
+
+librarySearch.placeholder='Número do hino...';
+
+document.getElementById('searchModeNumber').checked=true;
+document.getElementById('searchModeAlpha').checked=false;
 
 // FILTRO: FAVORITOS
 favoritesFilter.onclick=()=>{
