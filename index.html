@@ -3253,7 +3253,315 @@ label.library-check:has(#togglePro){
   height: 19px;
 }
 
+/* =====================================================
+   SELETOR DE PESQUISA — NUMÉRICO / ALFABÉTICO
+   ===================================================== */
 
+.library-search-mode{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-top:8px;
+  padding-left:3px;
+}
+
+.library-search-mode label{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  color:#62594f;
+  font:500 .73rem/1 Arial,sans-serif;
+  cursor:pointer;
+  user-select:none;
+}
+
+.library-search-mode input{
+  width:13px;
+  height:13px;
+  margin:0;
+  accent-color:#7a4a24;
+  cursor:pointer;
+}
+
+.library-search-mode label:hover{
+  color:#7a4a24;
+}
+
+/* Identidade do cabeçalho da biblioteca */
+.library-title{
+  font-family:Arial,sans-serif;
+  font-size:.94rem;
+  font-weight:700;
+  letter-spacing:.075em;
+  color:#704323;
+  white-space:nowrap;
+}
+
+/* Melhor equilíbrio dos controles */
+.library-head-row{
+  gap:8px;
+}
+
+.library-options{
+  gap:7px;
+  flex-shrink:0;
+}
+
+.library-close{
+  border-radius:9px;
+  background:#faf7f2;
+  border-color:#e3d9cd;
+  color:#75543b;
+}
+
+/* Ajuste para celulares menores */
+@media(max-width:380px){
+  .library-title{
+    font-size:.82rem;
+    letter-spacing:.045em;
+  }
+
+  .library-options{
+    gap:5px;
+  }
+
+  .library-check{
+    font-size:.70rem;
+  }
+}
+
+/* =====================================================
+   MARCA — HARPA CIFRADA
+   ===================================================== */
+
+.library-brand{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  flex-shrink:0;
+  min-width:0;
+}
+
+/* Ícone musical */
+.library-brand-icon{
+  width:32px;
+  height:32px;
+  flex:0 0 32px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  border-radius:9px;
+  background:#f1e6d8;
+  color:#805331;
+}
+
+.library-brand-icon svg{
+  width:19px;
+  height:19px;
+}
+
+/* Divisória */
+.library-brand-divider{
+  width:1px;
+  height:24px;
+  flex:0 0 1px;
+  background:#d9cbbd;
+}
+
+/* Título editorial */
+.library-title{
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:.96rem;
+  line-height:1;
+  font-weight:700;
+  letter-spacing:.045em;
+  color:#704323;
+  white-space:nowrap;
+}
+
+/* Cabeçalho compacto */
+.library-head-row{
+  gap:7px;
+}
+
+.library-options{
+  gap:6px;
+}
+
+/* Adaptação para celulares */
+@media(max-width:380px){
+
+  .library-brand{
+    gap:6px;
+  }
+
+  .library-brand-icon{
+    width:29px;
+    height:29px;
+    flex-basis:29px;
+  }
+
+  .library-brand-icon svg{
+    width:17px;
+    height:17px;
+  }
+
+  .library-title{
+    font-size:.79rem;
+    letter-spacing:.025em;
+  }
+
+  .library-options{
+    gap:4px;
+  }
+
+}
+
+/* Botão fechar — cabeçalho da biblioteca */
+.library-head-row .library-close{
+  width:32px;
+  min-width:32px;
+  height:30px;
+  min-height:30px;
+  padding:0;
+  font-size:14px;
+  border-radius:8px;
+  flex-shrink:0;
+}
+
+/* Seletores secundários do cabeçalho */
+.library-options .library-check{
+  font-size:.66rem;
+  font-weight:500;
+  color:#91877d;
+  gap:2px;
+  letter-spacing:0;
+}
+
+.library-options .library-check input{
+  width:13px;
+  height:13px;
+}
+
+/* PRO continua vermelho, mas discreto */
+.library-options .library-check.pro-check{
+  color:#B00000;
+  font-weight:500;
+  font-style:italic;
+}
+
+.library-options .library-check.pro-check input{
+  accent-color:#B00000;
+}
+
+.library-options{
+  gap:5px;
+}
+
+/* =====================================================
+   CABEÇALHO — HIERARQUIA EM DUAS LINHAS
+   ===================================================== */
+
+.library-head-row{
+  display:grid !important;
+
+  grid-template-columns:minmax(0,1fr) auto;
+
+  grid-template-areas:
+    "brand close"
+    ". options";
+
+  align-items:center;
+  column-gap:8px;
+  row-gap:6px;
+
+  margin-bottom:10px;
+}
+
+/* Marca na primeira linha */
+.library-brand{
+  grid-area:brand;
+  min-width:0;
+}
+
+/* Fechar permanece no alto */
+.library-head-row .library-close{
+  grid-area:close;
+  justify-self:end;
+}
+
+/* Seletores na segunda linha, à direita */
+.library-options{
+  grid-area:options;
+  justify-self:end;
+  margin-left:0 !important;
+
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+
+/* =====================================================
+   HARPA CIFRADA — CONTRASTE TIPOGRÁFICO
+   ===================================================== */
+
+.library-title{
+  display:flex;
+  align-items:baseline;
+  gap:5px;
+  white-space:nowrap;
+  font-family:'Bahnschrift',Arial,sans-serif;
+  line-height:1;
+  letter-spacing:0;
+}
+
+.brand-harpa{
+  font-size:1rem;
+  font-weight:700;
+  color:#805331;
+  letter-spacing:.045em;
+}
+
+.brand-cifrada{
+  font-size:.99rem;
+  font-weight:300;
+  color:#987d64;
+  letter-spacing:.105em;
+}
+
+/* Ajuste para celulares menores */
+@media(max-width:380px){
+  .brand-harpa{
+    font-size:.88rem;
+  }
+
+  .brand-cifrada{
+    font-size:.88rem;
+  }
+}
+
+/* HARPA CIFRADA — aumento tipográfico */
+
+.brand-harpa{
+  font-size:1.02rem;
+}
+
+.brand-cifrada{
+  font-size:.95rem;
+  letter-spacing:.105em;
+}
+
+@media(max-width:380px){
+  .brand-harpa{
+    font-size:.99rem;
+  }
+
+  .brand-cifrada{
+    font-size:.92rem;
+  }
+}
 
 </style>
 </head>
@@ -3375,7 +3683,31 @@ label.library-check:has(#togglePro){
 
   <div class="library-head-row">
 
-    <div class="library-title">MÚSICAS</div>
+    <div class="library-brand">
+
+  <span class="library-brand-icon">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 18V5l12-2v13"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      <circle cx="6" cy="18" r="3"
+              fill="currentColor"/>
+      <circle cx="18" cy="16" r="3"
+              fill="currentColor"/>
+    </svg>
+  </span>
+
+  <span class="library-brand-divider"></span>
+
+  <span class="library-title">
+    <strong class="brand-harpa">HARPA</strong>
+    <span class="brand-cifrada">CIFRADA</span>
+  </span>
+
+</div>
 
     <div class="library-options">
 
@@ -3402,13 +3734,40 @@ label.library-check:has(#togglePro){
 
   </div>
 
-  <input
+    <input
     type="search"
     id="librarySearch"
     class="library-search"
     placeholder="Número do hino..."
     autocomplete="off"
   >
+
+  <div class="library-search-mode"
+       role="radiogroup"
+       aria-label="Modo de pesquisa">
+
+    <label>
+      <input
+        type="radio"
+        name="librarySearchMode"
+        id="searchModeNumber"
+        value="number"
+        checked
+      >
+      <span>123</span>
+    </label>
+
+    <label>
+      <input
+        type="radio"
+        name="librarySearchMode"
+        id="searchModeAlpha"
+        value="alpha"
+      >
+      <span>ABC</span>
+    </label>
+
+  </div>
 
 </div>
 
@@ -7621,6 +7980,8 @@ autoScrollSequenceIndex=0;
 /* =========================================================
    BIBLIOTECA DE MÚSICAS
    ========================================================= */
+// Modo inicial da pesquisa.
+let librarySearchMode='number';
 
 function renderLibrary(){
   const list=document.getElementById('libraryList');
@@ -7634,7 +7995,13 @@ function renderLibrary(){
     // A versão Pro não aparece na biblioteca.
     if(category==='Harpa Cristã Pro') return false;
 
-    return (!q||`${s.number} ${s.title} ${category}`.toLowerCase().includes(q))
+    const matchesSearch = !q || (
+          librarySearchMode === 'number'
+        ? String(s.number || '').toLowerCase().includes(q)
+        : String(s.title || '').toLowerCase().includes(q)
+    );
+
+    return matchesSearch
       && (!favoritesOnly||favoriteSongs.has(s.id)||myListSongs.has(s.id))
       && (!myListOnly||myListSongs.has(s.id))
       && (!louvorOnly||category==='Louvor')
@@ -8330,7 +8697,55 @@ document.getElementById('clearSequenceBtn').onclick=()=>{
 
 // Eventos da biblioteca.
 libraryBackdrop.onclick=closeLibrary;
-librarySearch.oninput=renderLibrary;
+
+// Alternância entre pesquisa numérica e alfabética.
+
+function setLibrarySearchMode(mode){
+
+  librarySearchMode=mode;
+
+  const numericMode=mode==='number';
+
+  librarySearch.inputMode=numericMode
+    ? 'numeric'
+    : 'text';
+
+  librarySearch.placeholder=numericMode
+    ? 'Número do hino...'
+    : 'Nome da música...';
+
+  librarySearch.value='';
+
+  document.getElementById('searchModeNumber').checked=
+    numericMode;
+
+  document.getElementById('searchModeAlpha').checked=
+    !numericMode;
+
+  renderLibrary();
+}
+
+
+// Pesquisa conforme o modo selecionado.
+librarySearch.oninput=()=>{
+
+  if(librarySearchMode==='number'){
+    librarySearch.value=
+      librarySearch.value.replace(/\D/g,'');
+  }
+
+  renderLibrary();
+};
+
+
+// Seletor 123.
+document.getElementById('searchModeNumber')
+  .onchange=()=>setLibrarySearchMode('number');
+
+// Seletor ABC.
+document.getElementById('searchModeAlpha')
+  .onchange=()=>setLibrarySearchMode('alpha');
+  
 openLibraryBtn.onclick=openLibrary;
 closeLibraryBtn.onclick=closeLibrary;
 
