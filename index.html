@@ -3615,6 +3615,28 @@ label.library-check:has(#togglePro){
   box-shadow:0 0 0 3px rgba(185,155,121,.14) !important;
 }
 
+/* X de limpar pesquisa — marrom suave */
+#librarySearch::-webkit-search-cancel-button{
+  -webkit-appearance:none;
+  appearance:none;
+
+  width:14px;
+  height:14px;
+
+  cursor:pointer;
+  opacity:.85;
+
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238A725C' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E");
+
+  background-size:contain;
+  background-repeat:no-repeat;
+  background-position:center;
+}
+
+#librarySearch::-webkit-search-cancel-button:hover{
+  opacity:1;
+}
+
 </style>
 </head>
 <body>
