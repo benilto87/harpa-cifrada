@@ -3481,6 +3481,68 @@ window.HARPA_SONGS_PRO = [
   ]
 },
 /* =========================
+   174 — GLÓRIA, ALELUIA, GLÓRIA!
+========================= */
+
+{
+  id:'174-prov',
+  number:'174',
+  title:'GLÓRIA, ALELUIA, GLÓRIA!',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:2,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=d3jjNCXtp4Y'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=FvmCO9JIyYs'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Tenho gozo em dar louvor, / Glória, aleluia, glória!',anchors:[{pos:1,chord:'D'},{pos:30,chord:'A'},{pos:40,chord:'D'}]},
+      {lyric:'A Jesus, meu Salvador, / Glória, aleluia, glória!',anchors:[{pos:0,chord:'D'},{pos:27,chord:'A'},{pos:37,chord:'D'},{pos:43,chord:'A'},{pos:47,chord:'D'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Glória a Deus, Jesus me salvou!',anchors:[{pos:1,chord:'G'},{pos:21,chord:'D'}]},
+      {lyric:'Glória a Deus, Jesus me livrou!',anchors:[{pos:1,chord:'A'},{pos:21,chord:'D'}]},
+      {lyric:'Glória a Deus, que eu salvo estou!',anchors:[{pos:1,chord:'G'},{pos:23,chord:'D'}]},
+      {lyric:'Glória, aleluia, glória!',anchors:[{pos:1,chord:'D'},{pos:18,chord:'A'},{pos:22,chord:'D'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Só Jesus pode salvar, / Glória, aleluia, glória!',anchors:[{pos:1,chord:'D'},{pos:25,chord:'A'},{pos:36,chord:'D'}]},
+      {lyric:'E de todo o mal livrar, / Glória, aleluia, glória!',anchors:[{pos:0,chord:'D'},{pos:27,chord:'A'},{pos:37,chord:'D'},{pos:44,chord:'A'},{pos:48,chord:'D'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Enquanto no mundo andar, / Glória, aleluia, glória!',anchors:[{pos:0,chord:'D'},{pos:28,chord:'A'},{pos:38,chord:'D'}]},
+      {lyric:'A Jesus hei de louvar, / Glória, aleluia, glória!',anchors:[{pos:0,chord:'D'},{pos:26,chord:'A'},{pos:36,chord:'D'},{pos:43,chord:'A'},{pos:47,chord:'D'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Quando eu no céu chegar, / Glória, aleluia, glória!',anchors:[{pos:1,chord:'D'},{pos:28,chord:'A'},{pos:38,chord:'D'}]},
+      {lyric:'Para sempre irei cantar, / Glória, aleluia, glória!',anchors:[{pos:1,chord:'D'},{pos:28,chord:'A'},{pos:39,chord:'D'},{pos:45,chord:'A'},{pos:49,chord:'D'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    175 — IRMÃOS AMADOS
 ========================= */
 
