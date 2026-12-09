@@ -3419,16 +3419,41 @@ label.library-check:has(#togglePro){
 
 }
 
-/* Botão fechar — cabeçalho da biblioteca */
+/* Botão fechar — Ghost no estilo da biblioteca */
 .library-head-row .library-close{
-  width:32px;
-  min-width:32px;
-  height:30px;
-  min-height:30px;
+  width:22px;
+  min-width:22px;
+  height:22px;
+  min-height:22px;
   padding:0;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  border:0 !important;
+  background:#f2eee7 !important;
+  color:#806044 !important;
+
+  border-radius:7px;
   font-size:14px;
-  border-radius:8px;
+  font-weight:400;
+
+  box-shadow:none !important;
+  outline:none !important;
+  transform:none !important;
+
   flex-shrink:0;
+}
+
+/* Hover */
+.library-head-row .library-close:hover{
+  background:#eae1d5 !important;
+  color:#704323 !important;
+  border:0 !important;
+  outline:none !important;
+  box-shadow:none !important;
+  transform:none !important;
 }
 
 /* Seletores secundários do cabeçalho */
@@ -3559,7 +3584,7 @@ label.library-check:has(#togglePro){
   }
 
   .brand-cifrada{
-    font-size:.92rem;
+    font-size:.99rem;
   }
 }
 
