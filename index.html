@@ -2796,9 +2796,13 @@ label.library-check:has(#togglePro){
 }
 
 
-#fontDown, /* - E + DESATOVADPS */
+#fontDown, /* - E + DESATOVADOS */
 #fontUp{
   display:none !important;
+}
+
+#reset { /* RESET DESATOVADOS */
+  display: none !important;
 }
 
 /*.current-song-title{
@@ -3706,6 +3710,18 @@ label.library-check:has(#togglePro){
   }
 }
 
+#toggleSimpleScroll svg{
+  width:16px;
+  height:16px;
+  display:block;
+  flex-shrink:0;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
 </style>
 </head>
 <body>
@@ -3763,11 +3779,18 @@ label.library-check:has(#togglePro){
 
   <button class="action" id="toggleProgression" title="Progressão numérica">#</button>
   <button class="action" id="toggleInline" title="Cifras dentro da letra">.</button>
-    <button class="action" id="toggleSplit" title="Dividir pelo /">🔍</button>
-    <button class="action" id="toggleAutoScroll" title="Rolagem automática — 3 minutos">▶</button>
+  <button class="action" id="toggleSplit" title="Dividir pelo /">🔍</button>
+  <button class="action" id="toggleAutoScroll" title="Rolagem automática — 3 minutos">▶</button>
+  <button class="action" id="toggleSimpleScroll"
+        title="Rolagem simples — sem repetir Coros">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="m7 6 5 5 5-5"/>
+    <path d="m7 13 5 5 5-5"/>
+  </svg>
+</button>
   <button class="action" id="toggleKeyboard" title="Ativar/desativar tecladinhos">🎹</button>
   <button class="action" id="toggleViolao" title="Ativar modo violão">🎸</button>
-   <button class="action" id="openRooms" title="Salas / Maestro" aria-label="Salas / Maestro">🌐</button>
+  <button class="action" id="openRooms" title="Salas / Maestro" aria-label="Salas / Maestro">🌐</button>
   <button class="action" id="reset" title="Tom original">↺</button>
   
   <div class="tone-pill">
@@ -4458,6 +4481,13 @@ let autoScrollSegmentStartY=0;
 let autoScrollSegmentDuration=180000;
 let autoScrollResumeY=null; let autoScrollSequenceSegments=null; let autoScrollSequenceIndex=0;
 let autoScrollManualInput=false;
+// ROLAGEM SIMPLES
+let simpleScrollRunning = false;
+let simpleScrollFrame = 0;
+let simpleScrollStartY = 0;
+let simpleScrollStartTime = 0;
+let simpleScrollDuration = 180000;
+// FONT SCALE
 let fontScale=.80;
 const MIN_FONT_SCALE=.75,MAX_FONT_SCALE=1.35,FONT_STEP=.05;
 
@@ -5031,6 +5061,146 @@ function autoScrollTo(y){
   });
 }
 
+/* =========================================
+   ROLAGEM SIMPLES — SEM REPETIR COROS
+   ========================================= */
+
+function updateSimpleScrollButton(){
+
+  const button = document.getElementById('toggleSimpleScroll');
+  if(!button) return;
+
+  button.classList.toggle('active', simpleScrollRunning);
+
+  button.innerHTML = simpleScrollRunning
+    ? `<svg viewBox="0 0 24 24" aria-hidden="true">
+         <rect x="6" y="4" width="4" height="16" rx="1"/>
+         <rect x="14" y="4" width="4" height="16" rx="1"/>
+       </svg>`
+    : `<svg viewBox="0 0 24 24" aria-hidden="true">
+         <path d="m7 6 5 5 5-5"/>
+         <path d="m7 13 5 5 5-5"/>
+       </svg>`;
+
+  button.title = simpleScrollRunning
+    ? 'Pausar rolagem simples'
+    : 'Rolagem simples — sem repetir Coros';
+}
+
+
+function stopSimpleScroll(){
+
+  simpleScrollRunning = false;
+
+  if(simpleScrollFrame){
+    cancelAnimationFrame(simpleScrollFrame);
+    simpleScrollFrame = 0;
+  }
+
+  updateSimpleScrollButton();
+}
+
+
+function simpleScrollTick(now){
+
+  if(!simpleScrollRunning) return;
+
+  const maxY = getAutoScrollMax();
+
+  if(maxY <= 0){
+    stopSimpleScroll();
+    return;
+  }
+
+  const progress = Math.min(
+    1,
+    (now - simpleScrollStartTime) /
+    Math.max(1, simpleScrollDuration)
+  );
+
+  const y = simpleScrollStartY +
+    (maxY - simpleScrollStartY) * progress;
+
+  autoScrollTo(y);
+
+  if(progress >= 1){
+    autoScrollTo(maxY);
+    stopSimpleScroll();
+    return;
+  }
+
+  simpleScrollFrame = requestAnimationFrame(simpleScrollTick);
+}
+
+
+function startSimpleScroll(){
+
+  // Sai do modo avançado, caso esteja ativo.
+  // Isso restaura a música sem a repetição dos Coros.
+  if(autoScrollRunning){
+    cancelAutoScrollFrame();
+    autoScrollRunning = false;
+  }
+
+  if(autoScrollMode){
+
+    autoScrollMode = false;
+    autoScrollResumeY = null;
+    autoScrollSequenceSegments = null;
+    autoScrollSequenceIndex = 0;
+
+    clearTimeout(autoScrollFadeTimer);
+    clearTimeout(topbarFadeTimer);
+
+    autoScrollFadeTimer = 0;
+    topbarFadeTimer = 0;
+
+    document.querySelector('header.topbar')
+      ?.classList.remove(
+        'topbar-fade-rolagem',
+        'topbar-parcial-rolagem'
+      );
+
+    const panel = document.getElementById('autoScrollPanel');
+
+    if(panel){
+      panel.classList.add('hidden');
+      panel.classList.remove('fade-50', 'parcial-rolagem');
+    }
+
+    // Reconstrói a música na ordem original.
+    render();
+    updateAutoScrollPanel();
+  }
+
+  const maxY = getAutoScrollMax();
+
+  if(maxY <= 0) return;
+
+  let startY = Math.min(window.scrollY, maxY);
+
+  // Se já chegou ao final, começa novamente do início.
+  if(startY >= maxY - 2){
+    startY = 0;
+    autoScrollTo(0);
+  }
+
+  simpleScrollStartY = startY;
+  simpleScrollStartTime = performance.now();
+
+  const remainingRatio = (maxY - startY) / maxY;
+
+  // Usa os mesmos três minutos e a velocidade já configurada.
+  simpleScrollDuration =
+    getAutoScrollDurationMs() * remainingRatio;
+
+  simpleScrollRunning = true;
+
+  updateSimpleScrollButton();
+
+  simpleScrollFrame = requestAnimationFrame(simpleScrollTick);
+}
+
 function getAutoScrollMax(){return Math.max(0,document.documentElement.scrollHeight-window.innerHeight)}
 function getAutoScrollMultiplier(){return Math.pow(1.15,autoScrollSpeedLevel)}
 function getSequenceEntryDurationSeconds(entry){
@@ -5444,6 +5614,12 @@ function updateAutoScrollPanel(){
     button.textContent=autoScrollRunning?'⏸':'▶';
     button.title=autoScrollRunning?'Parar rolagem automática':'Rolagem automática';
   }
+    // Esconde a rolagem simples durante o modo avançado
+  const simpleButton = document.getElementById('toggleSimpleScroll');
+
+  if(simpleButton){
+    simpleButton.style.display = autoScrollMode ? 'none' : '';
+  }
 }
 function cancelAutoScrollFrame(){
   if(autoScrollFrame){cancelAnimationFrame(autoScrollFrame);autoScrollFrame=0;}
@@ -5716,9 +5892,17 @@ function stopAutoScroll(){
 }
 
 document.addEventListener('visibilitychange',()=>{
-  if(document.hidden && autoScrollRunning){
+
+  if(!document.hidden) return;
+
+  if(autoScrollRunning){
     stopAutoScroll();
   }
+
+  if(simpleScrollRunning){
+    stopSimpleScroll();
+  }
+
 });
 
 ['wheel','touchstart','pointerdown','keydown'].forEach(type=>{
@@ -8680,6 +8864,9 @@ document.getElementById('toggleSplit').onclick=()=>{
 
 document.getElementById('toggleAutoScroll').onclick=()=>{
 
+  if(simpleScrollRunning){
+  stopSimpleScroll();
+}
   if(autoScrollRunning){
     // ▶ virou ⏸: apenas pausa a rolagem
     stopAutoScroll();
@@ -8693,6 +8880,16 @@ document.getElementById('toggleAutoScroll').onclick=()=>{
   }
 
   startAutoScroll();
+};
+
+document.getElementById('toggleSimpleScroll').onclick = () => {
+
+  if(simpleScrollRunning){
+    stopSimpleScroll();
+    return;
+  }
+
+  startSimpleScroll();
 };
 
 document.getElementById('autoScrollMemory').onchange=e=>{
@@ -9175,6 +9372,9 @@ applyFontScale();
 render();
 centerOriginalTone();
 renderLibrary();
+
+updateSimpleScrollButton();
+
 </script>
 
 <script src="/js/rede-maestro.js"></script>
