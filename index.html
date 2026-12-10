@@ -3681,28 +3681,28 @@ label.library-check:has(#togglePro){
 /* Telas de 551 a 767 px */
 @media (pointer:coarse) and (min-width:551px) and (max-width:767px){
   :root{
-    --device-font-multiplier:1.37;
+    --device-font-multiplier:1.40; /*ou 1.37*/
   }
 }
 
 /* Tablets de 7 e 8 polegadas */
 @media (pointer:coarse) and (min-width:768px) and (max-width:899px){
   :root{
-    --device-font-multiplier:1.42; /*ou 1,45*/
+    --device-font-multiplier:1.45; /*ou 1.42*/
   }
 }
 
 /* Tablets de 9 e 10 polegadas */
 @media (pointer:coarse) and (min-width:900px) and (max-width:1199px){
   :root{
-    --device-font-multiplier:1.48; /*ou 1,50*/
+    --device-font-multiplier:1.50; /*ou 1.48*/
   }
 }
 
 /* Tablets grandes */
 @media (pointer:coarse) and (min-width:1200px){
   :root{
-    --device-font-multiplier:1.52; /*ou 1,55*/
+    --device-font-multiplier:1.55; /*ou 1.52*/
   }
 }
 
@@ -4578,17 +4578,34 @@ function chordToProgression(chord,keyName){
 }
 
 function applyFontScale(){
+
+  const score = document.getElementById('score');
+  const root = document.documentElement;
+  const boost = document.getElementById('tabletFontBoostLibrary');
+
+  // Escala normal controlada pelos botões + e -
   const scale = fontScale.toFixed(2);
 
-  document.getElementById('score').style.setProperty(
-    '--font-scale',
-    scale
-  );
+  // Recupera o multiplicador automático do Multiscale
+  const deviceMultiplier =
+    parseFloat(
+      getComputedStyle(root).getPropertyValue('--device-font-multiplier')
+    ) || 1;
 
-  document.documentElement.style.setProperty(
-    '--effective-font-scale',
-    `calc(${scale} * var(--device-font-multiplier, 1))`
-  );
+  // Checkbox Tab acrescenta 20%
+  const tabletMultiplier = boost && boost.checked ? 1.16 : 1;
+
+  // Combina as duas escalas
+  const effectiveScale = (
+    fontScale * deviceMultiplier * tabletMultiplier
+  ).toFixed(3);
+
+  // Mantém a escala original
+  score.style.setProperty('--font-scale', scale);
+
+  // Aplica a escala combinada
+  score.style.setProperty('--effective-font-scale', effectiveScale);
+  root.style.setProperty('--effective-font-scale', effectiveScale);
 
   document.getElementById('fontDown').disabled =
     fontScale <= MIN_FONT_SCALE + .001;
