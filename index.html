@@ -859,7 +859,7 @@ button.active{
   border-radius:6px;
   background:rgba(255,253,249,.50);
   color:#b00000;
-  font:800 calc(clamp(.80rem,1.08vw,.95rem)*var(--font-scale))/1 'Courier New',monospace;
+  font:800 calc(clamp(.80rem,1.08vw,.95rem)*var(--effective-font-scale, var(--font-scale)))/1 'Courier New',monospace;
   white-space:nowrap;
   box-shadow:-5px 0 8px rgba(255,253,249,.95);
   pointer-events:none;
@@ -877,7 +877,7 @@ button.active{
   width:max-content;
   min-width:100%;
   white-space:nowrap;
-  font-size:calc(clamp(1.12rem,2vw,1.42rem)*var(--font-scale));
+  font-size:calc(clamp(1.12rem,2vw,1.42rem)*var(--effective-font-scale, var(--font-scale)));
   line-height:1.27;
   padding-top:1.20em;
   overflow:visible;
@@ -915,7 +915,7 @@ button.active{
   color:#b00000;
 
   font-family:Arial,Helvetica,sans-serif;
-  font-size:calc(clamp(.80rem,1.08vw,.95rem)*var(--font-scale));
+  font-size:calc(clamp(.80rem,1.08vw,.95rem)*var(--effective-font-scale, var(--font-scale)));
   font-weight:900;
   line-height:1;
 
@@ -935,7 +935,7 @@ button.active{
 ========================= */
 
 .lyrics-inline{
-  font-size:calc(clamp(1.12rem,2vw,1.42rem)*var(--font-scale));
+  font-size:calc(clamp(1.12rem,2vw,1.42rem)*var(--effective-font-scale, var(--font-scale)));
   line-height:1.30;
   letter-spacing:.005em;
   max-width:1100px;
@@ -998,18 +998,18 @@ button.active{
   }
 
   .aligned-line{
-    font-size:calc(1.08rem*var(--font-scale));
+    font-size:calc(1.08rem*var(--effective-font-scale, var(--font-scale)));
     line-height:1.24;
     padding-top:1.16em;
   }
 
   .chord-label{
-    font-size:calc(.80rem*var(--font-scale));
+    font-size:calc(.80rem*var(--effective-font-scale, var(--font-scale)));
     font-weight:900;
   }
 
   .lyrics-inline{
-    font-size:calc(1.08rem*var(--font-scale));
+    font-size:calc(1.08rem*var(--effective-font-scale, var(--font-scale)));
     line-height:1.26;
   }
 
@@ -1019,13 +1019,13 @@ button.active{
 
 /* No celular, letras de Louvor mais compactas */
 .score.louvor-mode .aligned-line {
-  font-size: calc(1.14rem * var(--font-scale));
+  font-size: calc(1.14rem * var(--effective-font-scale, var(--font-scale)));
   line-height: 1.15;
   letter-spacing: -0.07em;
 }
 
 .score.louvor-mode .lyrics-inline {
-  font-size: calc(1.09rem * var(--font-scale));
+  font-size: calc(1.09rem * var(--effective-font-scale, var(--font-scale)));
   line-height: 1.22;
   letter-spacing: -0.07em;
 }
@@ -1572,13 +1572,13 @@ Título elegante das músicas de Louvor / ATIVO POR HORA
   }
 
   .sequence-song.louvor-mode .aligned-line{
-    font-size:calc(1.09rem*var(--font-scale));
+    font-size:calc(1.09rem*var(--effective-font-scale, var(--font-scale)));
     line-height:1.20;
     letter-spacing:-0.12em;
   }
 
   .sequence-song.louvor-mode .lyrics-inline{
-    font-size:calc(1.09rem*var(--font-scale));
+    font-size:calc(1.09rem*var(--effective-font-scale, var(--font-scale)));
     line-height:1.22;
     letter-spacing:-0.12em;
   }
@@ -3637,6 +3637,50 @@ label.library-check:has(#togglePro){
   opacity:1;
 }
 
+/* =========================================
+   ESCALA PROGRESSIVA PARA TELAS TOUCH
+   Aumentos mais perceptíveis
+   ========================================= */
+
+:root{
+  --device-font-multiplier:1;
+}
+
+/* Telas de 435 a 550 px */
+@media (pointer:coarse) and (min-width:435px) and (max-width:550px){
+  :root{
+    --device-font-multiplier:1.15;
+  }
+}
+
+/* Telas de 551 a 767 px */
+@media (pointer:coarse) and (min-width:551px) and (max-width:767px){
+  :root{
+    --device-font-multiplier:1.22;
+  }
+}
+
+/* Tablets de 7 e 8 polegadas */
+@media (pointer:coarse) and (min-width:768px) and (max-width:899px){
+  :root{
+    --device-font-multiplier:1.30;
+  }
+}
+
+/* Tablets de 9 e 10 polegadas */
+@media (pointer:coarse) and (min-width:900px) and (max-width:1199px){
+  :root{
+    --device-font-multiplier:1.38;
+  }
+}
+
+/* Tablets grandes */
+@media (pointer:coarse) and (min-width:1200px){
+  :root{
+    --device-font-multiplier:1.45;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -4500,7 +4544,27 @@ function chordToProgression(chord,keyName){
     ? `${degreeText},${ext.join(',')}`
     : `${degreeText}`;
 }
-function applyFontScale(){document.getElementById('score').style.setProperty('--font-scale',fontScale.toFixed(2));document.getElementById('fontDown').disabled=fontScale<=MIN_FONT_SCALE+.001;document.getElementById('fontUp').disabled=fontScale>=MAX_FONT_SCALE-.001}
+
+/* FUNÇÃO MULTSCALE - CELULARES E TABLETS */
+function applyFontScale(){
+  const scale = fontScale.toFixed(2);
+
+  document.getElementById('score').style.setProperty(
+    '--font-scale',
+    scale
+  );
+
+  document.documentElement.style.setProperty(
+    '--effective-font-scale',
+    `calc(${scale} * var(--device-font-multiplier, 1))`
+  );
+
+  document.getElementById('fontDown').disabled =
+    fontScale <= MIN_FONT_SCALE + .001;
+
+  document.getElementById('fontUp').disabled =
+    fontScale >= MAX_FONT_SCALE - .001;
+}
 
 /*
   Âncoras por posição: não procura palavras; usa diretamente o índice fornecido.
