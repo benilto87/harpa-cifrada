@@ -3827,7 +3827,7 @@ label.library-check:has(#togglePro){
   <input type="checkbox" id="togglePro"
     style="accent-color:#B00000 !important;">PRO
 	
-	      <label class="library-check tablet-mode-check" title="Aumentar fonte em 20%">
+	  <label class="library-check tablet-mode-check" title="Aumentar fonte em 20%">
         <input type="checkbox" id="tabletFontBoostLibrary">
         <span>Tablet</span>
       </label>
@@ -4538,7 +4538,7 @@ function applyFontScale(){
   const score = document.getElementById('score');
   const boost = document.getElementById('tabletFontBoostLibrary');
 
-  const multiplier = boost && boost.checked ? 1.20 : 1;
+  const multiplier = boost && boost.checked ? 1.30 : 1;
   const effectiveScale = (fontScale * multiplier).toFixed(3);
 
   // Mantém a escala manual e aplica o aumento adicional
