@@ -3638,44 +3638,43 @@ label.library-check:has(#togglePro){
 }
 
 /* =========================================
-   ESCALA PROGRESSIVA PARA TELAS TOUCH
-   Aumentos mais perceptíveis
+   ESCALA PROGRESSIVA PARA TELAS A PARTIR DE 435px
    ========================================= */
 
 :root{
   --device-font-multiplier:1;
 }
 
-/* Telas de 399 a 500 px */
-@media (any-pointer:coarse) and (min-width:399px) and (max-width:500px){
+/* Telas de 400 a 550 px */
+@media (min-width:400px) and (max-width:550px){
   :root{
     --device-font-multiplier:1.15;
   }
 }
 
 /* Telas de 551 a 767 px */
-@media (any-pointer:coarse) and (min-width:551px) and (max-width:767px){
+@media (min-width:551px) and (max-width:767px){
   :root{
     --device-font-multiplier:1.22;
   }
 }
 
 /* Tablets de 7 e 8 polegadas */
-@media (any-pointer:coarse) and (min-width:768px) and (max-width:899px){
+@media (min-width:768px) and (max-width:899px){
   :root{
     --device-font-multiplier:1.30;
   }
 }
 
 /* Tablets de 9 e 10 polegadas */
-@media (any-pointer:coarse) and (min-width:900px) and (max-width:1199px){
+@media (min-width:900px) and (max-width:1199px){
   :root{
     --device-font-multiplier:1.38;
   }
 }
 
 /* Tablets grandes */
-@media (any-pointer:coarse) and (min-width:1200px){
+@media (min-width:1200px){
   :root{
     --device-font-multiplier:1.45;
   }
