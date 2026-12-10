@@ -3637,29 +3637,29 @@ label.library-check:has(#togglePro){
   opacity:1;
 }
 
-/* AUMENTO MANUAL DA FONTE */
-.font-boost-toggle{
-  display:inline-flex;
+/* TABLET — MESMO ACABAMENTO DO BOTÃO FECHAR */
+.library-options .tablet-mode-check{
+  display:flex;
   align-items:center;
-  justify-content:center;
-  gap:5px;
-  padding:6px 9px;
-  border:1px solid var(--line);
-  border-radius:8px;
-  background:#fffdf9;
-  color:var(--ink);
-  font:700 .78rem Arial,sans-serif;
-  white-space:nowrap;
+  gap:4px;
+
+  min-height:22px;
+  padding:0 8px !important;
+
+  border:0 !important;
+  border-radius:7px;
+
+  background:#f2eee7 !important;
+  color:#806044 !important;
+
+  box-shadow:none !important;
   cursor:pointer;
-  user-select:none;
 }
 
-.font-boost-toggle input{
-  width:16px;
-  height:16px;
-  margin:0;
-  accent-color:var(--accent);
-  cursor:pointer;
+/* Efeito ao passar o mouse */
+.library-options .tablet-mode-check:hover{
+  background:#eae1d5 !important;
+  color:#704323 !important;
 }
 
 </style>
@@ -3714,11 +3714,6 @@ label.library-check:has(#togglePro){
   <button class="action" id="fontDown" title="Diminuir fonte">−</button>
   <button class="action" id="fontUp" title="Aumentar fonte">+</button>
   
-  <label class="font-boost-toggle" title="Aumentar letras em 20%">
-    <input type="checkbox" id="tabletFontBoost">
-    <span>+20%</span>
-  </label>
-
   <button class="action" id="toggleSections" title="Ocultar marcações">🎵</button>
   <button class="action" id="toggleNotes" title="Mostrar/ocultar tons">🔺</button>
 
@@ -3815,10 +3810,7 @@ label.library-check:has(#togglePro){
 
     <div class="library-options">
 
-      <label class="library-check" title="Aumentar fonte em 20%">
-        <input type="checkbox" id="tabletFontBoostLibrary">
-        <span>Tablet</span>
-      </label>
+
 	  
 	  <label class="library-check" title="Usar sustenidos">
         <input type="checkbox" id="toggleSharp">#
@@ -3834,6 +3826,11 @@ label.library-check:has(#togglePro){
 
   <input type="checkbox" id="togglePro"
     style="accent-color:#B00000 !important;">PRO
+	
+	      <label class="library-check tablet-mode-check" title="Aumentar fonte em 20%">
+        <input type="checkbox" id="tabletFontBoostLibrary">
+        <span>Tablet</span>
+      </label>
 
 </label>
 
