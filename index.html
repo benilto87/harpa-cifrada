@@ -5469,8 +5469,9 @@ function startSimpleScroll(){
   const distanceRatio =
     (simpleScrollTargetY - startY) / maxY;
 
-  simpleScrollDuration =
-    getAutoScrollDurationMs() * distanceRatio;
+  simpleScrollDuration = 150000;
+  /*simpleScrollDuration =
+    getAutoScrollDurationMs() * distanceRatio;*/ /*TEMPO 180000*/
 
   // Ao iniciar novamente, esconde o X.
   simpleScrollDisplayMode = false;
@@ -6205,7 +6206,8 @@ document.addEventListener('visibilitychange',()=>{
   }
 
   if(simpleScrollRunning){
-    stopSimpleScroll();
+    stopSimpleScroll(true);
+    return;
   }
 
 });
@@ -9196,7 +9198,7 @@ document.getElementById('toggleSplit').onclick=()=>{
 document.getElementById('toggleAutoScroll').onclick=()=>{
 
   if(simpleScrollRunning){
-  stopSimpleScroll(false, false);
+  stopSimpleScroll(true, false);
 }
   if(autoScrollRunning){
     // ▶ virou ⏸: apenas pausa a rolagem
@@ -9216,7 +9218,7 @@ document.getElementById('toggleAutoScroll').onclick=()=>{
 document.getElementById('toggleSimpleScroll').onclick = () => {
 
   if(simpleScrollRunning){
-    stopSimpleScroll();
+    stopSimpleScroll(true);
     return;
   }
 
