@@ -3,6 +3,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+(function(){
+
+  const navigation =
+    performance.getEntriesByType('navigation')[0];
+
+  // Atua somente quando a página é recarregada.
+  if(!navigation || navigation.type !== 'reload') return;
+
+  // Impede a restauração automática da posição anterior.
+  if('scrollRestoration' in history){
+    history.scrollRestoration = 'manual';
+  }
+
+  // Garante que a página volte ao início.
+  window.addEventListener('pageshow', () => {
+
+    requestAnimationFrame(() => {
+
+      window.scrollTo({
+        left: 0,
+        top: 0,
+        behavior: 'instant'
+      });
+
+      // Devolve o comportamento normal para navegações futuras.
+      if('scrollRestoration' in history){
+        history.scrollRestoration = 'auto';
+      }
+
+    });
+
+  }, {once:true});
+
+})();
+</script>
 <link rel="manifest" href="/manifest.webmanifest">
 <title>Harpa Cifrada — Biblioteca v23</title>
 <style>
@@ -1365,12 +1401,17 @@ body.rolagem-ativa #currentSongLabel .arrangement-switch {
   display: none !important;
 }
 
-/* Barra superior durante a rolagem */
+/* =========================================
+   TRANSPARÊNCIA DA BARRA DURANTE A ROLAGEM
+   ========================================= */
+
 header.topbar {
   transition: opacity .4s ease;
 }
 
-body.rolagem-ativa header.topbar.topbar-fade-rolagem {
+/* Barra bastante transparente */
+body.rolagem-ativa header.topbar.topbar-fade-rolagem,
+body.rolagem-simples-ativa header.topbar.topbar-fade-rolagem {
   opacity: .18;
 }
 
@@ -1379,19 +1420,15 @@ body.rolagem-ativa header.topbar.topbar-fade-rolagem {
   transition: opacity .4s ease;
 }
 
-/* Visibilidade parcial durante a rolagem */
+/* Visibilidade parcial da plaquinha */
 .auto-scroll-panel.parcial-rolagem {
   opacity: .70;
 }
 
-/* Barra superior parcialmente visível ao tocar */
-body.rolagem-ativa header.topbar.topbar-parcial-rolagem {
+/* Barra parcialmente visível ao tocar */
+body.rolagem-ativa header.topbar.topbar-parcial-rolagem,
+body.rolagem-simples-ativa header.topbar.topbar-parcial-rolagem {
   opacity: .70;
-}
-
-/* Barra superior bastante transparente após 5 segundos */
-body.rolagem-ativa header.topbar.topbar-fade-rolagem {
-  opacity: .18;
 }
 
 /* Fundo branco somente nas músicas da categoria Louvor */
@@ -3763,6 +3800,53 @@ body.rolagem-simples-ativa #up {
   display: inline-flex !important;
 }
 
+/* Recuo sutil na rolagem simples */
+body.rolagem-simples-ativa #song::before {
+  content: "";
+  display: block;
+  height: 25px; /* valor igual em:autoScrollTo(Math.max(0, previousY - */
+}
+
+/* X para encerrar o modo visual da rolagem simples */
+.simple-scroll-close{
+  display:none;
+  position:fixed;
+  top:14px;
+  right:14px;
+  z-index:1001;
+
+  width:30px;
+  min-width:30px;
+  height:30px;
+  min-height:30px;
+
+  padding:0;
+  align-items:center;
+  justify-content:center;
+
+  border:1px solid #8d1c1c;
+  border-radius:50%;
+  background:rgba(255,253,249,.96);
+  color:#8d1c1c;
+
+  font:700 18px/1 Arial,sans-serif;
+  box-shadow:0 2px 8px rgba(60,45,30,.12);
+
+  transform:none !important;
+}
+
+.simple-scroll-close.visible{
+  display:flex;
+}
+
+.simple-scroll-close:hover,
+.simple-scroll-close:focus-visible{
+  background:#fffdf9;
+  color:#b00000;
+  transform:none !important;
+  outline:none;
+}
+
 </style>
 </head>
 <body>
@@ -4524,10 +4608,12 @@ let autoScrollResumeY=null; let autoScrollSequenceSegments=null; let autoScrollS
 let autoScrollManualInput=false;
 // ROLAGEM SIMPLES
 let simpleScrollRunning = false;
+let simpleScrollDisplayMode = false;
 let simpleScrollFrame = 0;
 let simpleScrollStartY = 0;
 let simpleScrollStartTime = 0;
 let simpleScrollDuration = 180000;
+let simpleScrollTargetY = 0;
 // FONT SCALE
 let fontScale=.80;
 const MIN_FONT_SCALE=.75,MAX_FONT_SCALE=1.35,FONT_STEP=.05;
@@ -5115,17 +5201,88 @@ function autoScrollTo(y){
    ROLAGEM SIMPLES — SEM REPETIR COROS
    ========================================= */
 
+function atualizarBotaoFecharRolagemSimples(){
+
+  let button = document.getElementById('closeSimpleScrollMode');
+
+  if(!button){
+
+    button = document.createElement('button');
+
+    button.type = 'button';
+    button.id = 'closeSimpleScrollMode';
+    button.className = 'simple-scroll-close';
+    button.textContent = '×';
+
+    button.title = 'Encerrar modo visual da rolagem simples';
+    button.setAttribute(
+      'aria-label',
+      'Encerrar modo visual da rolagem simples'
+    );
+
+    button.addEventListener(
+      'click',
+      sairModoVisualRolagemSimples
+    );
+
+    document.body.appendChild(button);
+  }
+
+  button.classList.toggle(
+    'visible',
+    simpleScrollDisplayMode && !simpleScrollRunning
+  );
+}
+
+function sairModoVisualRolagemSimples(){
+
+  // Encerra somente o estado visual.
+  simpleScrollDisplayMode = false;
+
+  clearTimeout(topbarFadeTimer);
+  topbarFadeTimer = 0;
+
+  const topbar = document.querySelector('header.topbar');
+
+  if(topbar){
+    topbar.classList.remove(
+      'topbar-fade-rolagem',
+      'topbar-parcial-rolagem'
+    );
+  }
+
+  // Recupera a aparência normal da página.
+  updateSimpleScrollButton();
+}
+
 function updateSimpleScrollButton(){
+
+  // Mantém os botões de meio semitom ocultos.
+  const transposeButtons = ['down', 'up'];
+
+  transposeButtons.forEach(id => {
+    const control = document.getElementById(id);
+
+    if(control){
+      control.style.setProperty(
+        'display',
+        'none',
+        'important'
+      );
+    }
+  });
 
   const button = document.getElementById('toggleSimpleScroll');
   if(!button) return;
 
   button.classList.toggle('active', simpleScrollRunning);
+
+  // Mantém o modo visual ativo mesmo após a parada.
   document.body.classList.toggle(
     'rolagem-simples-ativa',
-    simpleScrollRunning
+    simpleScrollRunning || simpleScrollDisplayMode
   );
-  
+
   button.innerHTML = simpleScrollRunning
     ? `<svg viewBox="0 0 24 24" aria-hidden="true">
          <rect x="6" y="4" width="4" height="16" rx="1"/>
@@ -5139,10 +5296,16 @@ function updateSimpleScrollButton(){
   button.title = simpleScrollRunning
     ? 'Pausar rolagem simples'
     : 'Rolagem simples — sem repetir Coros';
+
+  atualizarBotaoFecharRolagemSimples();
 }
 
+function stopSimpleScroll(
+  preservarPosicao = false,
+  manterModoVisual = true
+){
 
-function stopSimpleScroll(){
+  const previousY = window.scrollY;
 
   simpleScrollRunning = false;
 
@@ -5151,7 +5314,42 @@ function stopSimpleScroll(){
     simpleScrollFrame = 0;
   }
 
+  if(manterModoVisual){
+
+    // Mantém o modo transparente após a parada.
+    simpleScrollDisplayMode = true;
+
+    clearTimeout(topbarFadeTimer);
+    topbarFadeTimer = 0;
+
+    const topbar = document.querySelector('header.topbar');
+
+    if(topbar){
+      topbar.classList.remove('topbar-parcial-rolagem');
+      topbar.classList.add('topbar-fade-rolagem');
+    }
+
+  }else{
+
+    // Sai completamente do modo visual.
+    simpleScrollDisplayMode = false;
+
+    clearTimeout(topbarFadeTimer);
+    topbarFadeTimer = 0;
+
+    document.querySelector('header.topbar')
+      ?.classList.remove(
+        'topbar-fade-rolagem',
+        'topbar-parcial-rolagem'
+      );
+  }
+
   updateSimpleScrollButton();
+
+  // Só aplica o recuo na parada manual.
+  if(!preservarPosicao){
+    autoScrollTo(Math.max(0, previousY - 25));
+  }
 }
 
 
@@ -5162,7 +5360,7 @@ function simpleScrollTick(now){
   const maxY = getAutoScrollMax();
 
   if(maxY <= 0){
-    stopSimpleScroll();
+    stopSimpleScroll(true);
     return;
   }
 
@@ -5173,13 +5371,16 @@ function simpleScrollTick(now){
   );
 
   const y = simpleScrollStartY +
-    (maxY - simpleScrollStartY) * progress;
+    (simpleScrollTargetY - simpleScrollStartY) * progress;
 
   autoScrollTo(y);
 
   if(progress >= 1){
-    autoScrollTo(maxY);
-    stopSimpleScroll();
+
+    // Para exatamente no início do Coro.
+    autoScrollTo(simpleScrollTargetY);
+
+    stopSimpleScroll(true);
     return;
   }
 
@@ -5190,7 +5391,6 @@ function simpleScrollTick(now){
 function startSimpleScroll(){
 
   // Sai do modo avançado, caso esteja ativo.
-  // Isso restaura a música sem a repetição dos Coros.
   if(autoScrollRunning){
     cancelAutoScrollFrame();
     autoScrollRunning = false;
@@ -5222,7 +5422,6 @@ function startSimpleScroll(){
       panel.classList.remove('fade-50', 'parcial-rolagem');
     }
 
-    // Reconstrói a música na ordem original.
     render();
     updateAutoScrollPanel();
   }
@@ -5233,27 +5432,58 @@ function startSimpleScroll(){
 
   let startY = Math.min(window.scrollY, maxY);
 
-  // Se já chegou ao final, começa novamente do início.
   if(startY >= maxY - 2){
     startY = 0;
     autoScrollTo(0);
   }
 
+  // Procura o próximo início de Coro.
+  const choruses = [
+    ...document.querySelectorAll('#song .stanza.chorus-section')
+  ];
+
+  const nextChorus = choruses.find(section => {
+    const sectionY =
+      section.getBoundingClientRect().top + window.scrollY;
+
+    return sectionY > startY + 2;
+  });
+
+  // Se não houver mais Coros, percorre até o final.
+  simpleScrollTargetY = nextChorus
+    ? Math.min(
+        maxY,
+        nextChorus.getBoundingClientRect().top + window.scrollY
+      )
+    : maxY;
+
+  if(simpleScrollTargetY <= startY + 2){
+    stopSimpleScroll(true);
+    return;
+  }
+
   simpleScrollStartY = startY;
   simpleScrollStartTime = performance.now();
 
-  const remainingRatio = (maxY - startY) / maxY;
+  // Mantém a duração proporcional à distância percorrida.
+  const distanceRatio =
+    (simpleScrollTargetY - startY) / maxY;
 
-  // Usa os mesmos três minutos e a velocidade já configurada.
   simpleScrollDuration =
-    getAutoScrollDurationMs() * remainingRatio;
+    getAutoScrollDurationMs() * distanceRatio;
+
+  // Ao iniciar novamente, esconde o X.
+  simpleScrollDisplayMode = false;
 
   simpleScrollRunning = true;
+
+  // Inicia a transparência da barra.
+  despertarTopbarRolagem(true);
 
   updateSimpleScrollButton();
 
   simpleScrollFrame = requestAnimationFrame(simpleScrollTick);
-}
+  }
 
 function getAutoScrollMax(){return Math.max(0,document.documentElement.scrollHeight-window.innerHeight)}
 function getAutoScrollMultiplier(){return Math.pow(1.15,autoScrollSpeedLevel)}
@@ -5851,9 +6081,10 @@ function despertarAutoScrollPanel(inicio = false) {
 
 let topbarFadeTimer = 0;
 
-function despertarTopbarRolagem(inicio = false) {
+function despertarTopbarRolagem(inicio = false){
+
   const topbar = document.querySelector('header.topbar');
-  if (!topbar) return;
+  if(!topbar) return;
 
   clearTimeout(topbarFadeTimer);
   topbarFadeTimer = 0;
@@ -5863,34 +6094,54 @@ function despertarTopbarRolagem(inicio = false) {
     'topbar-parcial-rolagem'
   );
 
-  if (!autoScrollMode) return;
+  if(
+    !autoScrollMode &&
+    !simpleScrollRunning &&
+    !simpleScrollDisplayMode
+  ) return;
 
-  if (!inicio) {
-    // Ao tocar durante a rolagem: opacidade parcial
+  if(!inicio){
     topbar.classList.add('topbar-parcial-rolagem');
   }
 
   topbarFadeTimer = setTimeout(() => {
+
     topbarFadeTimer = 0;
 
-    if (autoScrollMode) {
+    if(
+      autoScrollMode ||
+      simpleScrollRunning ||
+      simpleScrollDisplayMode
+    ){
       topbar.classList.remove('topbar-parcial-rolagem');
       topbar.classList.add('topbar-fade-rolagem');
     }
+
   }, 5000);
 }
+
 
 document.querySelector('header.topbar')?.addEventListener(
   'pointerdown',
   () => {
-    if (autoScrollMode) {
+
+    if(
+      autoScrollMode ||
+      simpleScrollRunning ||
+      simpleScrollDisplayMode
+    ){
       despertarTopbarRolagem();
     }
+
   },
   true
 );
 
 function startAutoScroll(){
+  // Remove o estado visual da rolagem simples.
+  if(simpleScrollDisplayMode){
+    sairModoVisualRolagemSimples();
+  }
   autoScrollManualInput=false;
   const panel=document.getElementById('autoScrollPanel');
 
@@ -8379,6 +8630,28 @@ function resetAutoScrollForNewSong(){
 
   // Cancela a animação atual da rolagem
   cancelAutoScrollFrame();
+  
+    // Cancela também a rolagem simples.
+  simpleScrollRunning = false;
+  simpleScrollDisplayMode = false;
+
+  if(simpleScrollFrame){
+    cancelAnimationFrame(simpleScrollFrame);
+    simpleScrollFrame = 0;
+  }
+
+  // Limpa a transparência da barra.
+  clearTimeout(topbarFadeTimer);
+  topbarFadeTimer = 0;
+
+  document.querySelector('header.topbar')
+    ?.classList.remove(
+      'topbar-fade-rolagem',
+      'topbar-parcial-rolagem'
+    );
+
+  // Atualiza o botão e esconde o X.
+  updateSimpleScrollButton();
 
   // Cancela o temporizador da transparência da plaquinha
   clearTimeout(autoScrollFadeTimer);
@@ -8923,7 +9196,7 @@ document.getElementById('toggleSplit').onclick=()=>{
 document.getElementById('toggleAutoScroll').onclick=()=>{
 
   if(simpleScrollRunning){
-  stopSimpleScroll();
+  stopSimpleScroll(false, false);
 }
   if(autoScrollRunning){
     // ▶ virou ⏸: apenas pausa a rolagem
