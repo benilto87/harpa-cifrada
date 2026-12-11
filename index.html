@@ -1348,8 +1348,16 @@ body.rolagem-ativa #currentSongLabel > strong {
   display: none;
 }
 
-body.rolagem-ativa .tone-pill .tone-memory-check {
-  display: none;
+/* =========================
+   REGRAS DE OCULTAÇÃO
+   ========================= */
+/* Ocultar mostrador do tom em Notas ocultadas */
+body.notas-ocultadas #currentTone {
+  display: none !important;
+}
+body.rolagem-ativa .tone-pill .tone-memory-check,
+body.notas-ocultadas .tone-pill .tone-memory-check {
+  display: none !important;
 }
 
                                                       /* Esconde modo-harpa durante a rolagem */
@@ -2795,12 +2803,6 @@ label.library-check:has(#togglePro){
   font-weight: 700 !important;
 }
 
-
-#fontDown, /* - E + DESATOVADOS */
-#fontUp{
-  display:none !important;
-}
-
 #reset { /* RESET DESATOVADOS */
   display: none !important;
 }
@@ -3678,35 +3680,35 @@ label.library-check:has(#togglePro){
 /* Telas de 435 a 550 px */
 @media (pointer:coarse) and (min-width:435px) and (max-width:550px){
   :root{
-    --device-font-multiplier:1.32;
+    --device-font-multiplier:1.25; /* ou 1.30 */
   }
 }
 
 /* Telas de 551 a 767 px */
 @media (pointer:coarse) and (min-width:551px) and (max-width:767px){
   :root{
-    --device-font-multiplier:1.40; /*ou 1.37*/
+    --device-font-multiplier:1.30; /*ou 1.40*/
   }
 }
 
 /* Tablets de 7 e 8 polegadas */
 @media (pointer:coarse) and (min-width:768px) and (max-width:899px){
   :root{
-    --device-font-multiplier:1.45; /*ou 1.42*/
+    --device-font-multiplier:1.35; /*ou 1.45*/
   }
 }
 
 /* Tablets de 9 e 10 polegadas */
 @media (pointer:coarse) and (min-width:900px) and (max-width:1199px){
   :root{
-    --device-font-multiplier:1.50; /*ou 1.48*/
+    --device-font-multiplier:1.40; /*ou 1.50*/
   }
 }
 
 /* Tablets grandes */
 @media (pointer:coarse) and (min-width:1200px){
   :root{
-    --device-font-multiplier:1.55; /*ou 1.52*/
+    --device-font-multiplier:1.50; /*ou 1.55*/
   }
 }
 
@@ -3739,6 +3741,26 @@ label.library-check:has(#togglePro){
   stroke: #fff !important;
   fill: none !important;
   opacity: 1 !important;
+}
+
+/* Botões de semitom ocultos no modo normal */
+#down,
+#up {
+  display: none !important;
+}
+
+/* Mostrar quando as notas estiverem ocultadas */
+body.notas-ocultadas #down,
+body.notas-ocultadas #up,
+
+/* Mostrar na rolagem avançada */
+body.rolagem-ativa #down,
+body.rolagem-ativa #up,
+
+/* Mostrar na rolagem simples */
+body.rolagem-simples-ativa #down,
+body.rolagem-simples-ativa #up {
+  display: inline-flex !important;
 }
 
 </style>
@@ -4509,6 +4531,7 @@ let simpleScrollDuration = 180000;
 // FONT SCALE
 let fontScale=.80;
 const MIN_FONT_SCALE=.75,MAX_FONT_SCALE=1.35,FONT_STEP=.05;
+let minimumFontScaleAllowed = MIN_FONT_SCALE;
 
 const aliases={C:0,'B#':0,'C#':1,Db:1,D:2,'D#':3,Eb:3,E:4,Fb:4,F:5,'E#':5,'F#':6,Gb:6,G:7,'G#':8,Ab:8,A:9,'A#':10,Bb:10,B:11,Cb:11};
 function spellNote(note){
@@ -4632,9 +4655,6 @@ function applyFontScale(){
   const root = document.documentElement;
   const boost = document.getElementById('tabletFontBoostLibrary');
 
-  // Escala normal controlada pelos botões + e -
-  const scale = fontScale.toFixed(2);
-
   // Recupera o multiplicador automático do Multiscale
   const deviceMultiplier =
     parseFloat(
@@ -4642,11 +4662,22 @@ function applyFontScale(){
     ) || 1;
 
   // Checkbox Tab acrescenta 20%
-  const tabletMultiplier = boost && boost.checked ? 1.16 : 1;
+  const tabletMultiplier = boost && boost.checked ? 1.08 : 1;
+  const totalMultiplier = deviceMultiplier * tabletMultiplier;
+
+  minimumFontScaleAllowed = totalMultiplier > 1.001
+    ? MIN_FONT_SCALE / totalMultiplier
+    : MIN_FONT_SCALE;
+
+  if(fontScale < minimumFontScaleAllowed){
+    fontScale = minimumFontScaleAllowed;
+  }
+
+  const scale = fontScale.toFixed(3);
 
   // Combina as duas escalas
   const effectiveScale = (
-    fontScale * deviceMultiplier * tabletMultiplier
+    fontScale * totalMultiplier
   ).toFixed(3);
 
   // Mantém a escala original
@@ -4657,7 +4688,7 @@ function applyFontScale(){
   root.style.setProperty('--effective-font-scale', effectiveScale);
 
   document.getElementById('fontDown').disabled =
-    fontScale <= MIN_FONT_SCALE + .001;
+    fontScale <= minimumFontScaleAllowed + .001;
 
   document.getElementById('fontUp').disabled =
     fontScale >= MAX_FONT_SCALE - .001;
@@ -5090,7 +5121,11 @@ function updateSimpleScrollButton(){
   if(!button) return;
 
   button.classList.toggle('active', simpleScrollRunning);
-
+  document.body.classList.toggle(
+    'rolagem-simples-ativa',
+    simpleScrollRunning
+  );
+  
   button.innerHTML = simpleScrollRunning
     ? `<svg viewBox="0 0 24 24" aria-hidden="true">
          <rect x="6" y="4" width="4" height="16" rx="1"/>
@@ -8829,7 +8864,11 @@ reset.onclick=()=>{
 };
 
 fontDown.onclick=()=>{
-  fontScale=Math.max(MIN_FONT_SCALE,fontScale-FONT_STEP);
+  fontScale=Math.max(
+    minimumFontScaleAllowed,
+    Number((fontScale-FONT_STEP).toFixed(3))
+  );
+
   applyFontScale();
 };
 
@@ -9034,6 +9073,7 @@ document.getElementById('currentSongLabel').addEventListener('click',e=>{
 document.getElementById('toggleNotes').onclick=()=>{
   const p=document.getElementById('tonePanel');
   const hidden=p.classList.toggle('hidden');
+  document.body.classList.toggle('notas-ocultadas', hidden);
 
   ocultarComNotas.forEach(id=>{
     const el=document.getElementById(id);
