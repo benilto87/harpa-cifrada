@@ -3142,6 +3142,89 @@ label.library-check:has(#togglePro){
   border-top:1px solid #ddd5ca;
 }
 
+/* Estrela de favorito no rodapé */
+.song-feedback-footer{
+  position:relative;
+}
+
+.song-feedback-footer .favorite-button{
+  position:absolute;
+  left:0;
+  top:50%;
+  transform:translateY(-50%);
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  width:32px;
+  height:32px;
+  padding:0;
+  margin:0;
+
+  border:1px solid transparent;
+  border-radius:50%;
+
+  background:transparent !important;
+  color:#9b8152 !important;
+
+  opacity:.78;
+  cursor:pointer;
+
+  box-shadow:none !important;
+
+  transition:
+    color .18s ease,
+    background .18s ease,
+    opacity .18s ease;
+}
+
+.song-feedback-footer .favorite-button svg{
+  width:22px;
+  height:22px;
+
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.song-feedback-footer .favorite-button:hover{
+  opacity:1;
+  color:#80643a !important;
+  background:rgba(155,129,82,.08) !important;
+}
+
+.song-feedback-footer .favorite-button.active{
+  color:#a47d36 !important;
+  opacity:1;
+}
+
+.song-feedback-footer .favorite-button.active svg{
+  fill:currentColor;
+}
+
+.song-feedback-footer .favorite-button:focus-visible{
+  outline:2px solid rgba(164,125,54,.35) !important;
+  outline-offset:2px;
+}
+
+.song-feedback-footer .favorite-button:active{
+  transform:translateY(-50%) !important;
+}
+
+/* Estrela vermelha: música em Minha lista */
+.song-feedback-footer .favorite-button.in-my-list{
+  color:#d12d2d !important;
+  opacity:1;
+}
+
+.song-feedback-footer .favorite-button.in-my-list svg{
+  fill:currentColor;
+  stroke:currentColor;
+}
+
 .song-feedback-label{
   color:#8a8177;
   font:400 .72rem Arial,sans-serif;
@@ -3223,6 +3306,21 @@ label.library-check:has(#togglePro){
     padding-top:11px;
   }
 }
+
+/*========================
+  FUNÇÃO QUE TIRA A ARGOLA
+==========================*/
+.song-feedback-footer .favorite-button,
+.song-feedback-footer .favorite-button:hover,
+.song-feedback-footer .favorite-button:focus,
+.song-feedback-footer .favorite-button:focus-visible,
+.song-feedback-footer .favorite-button:active{
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+} 
 
 /* Alinhamento fixo: joinha, tom e estrela */
 
@@ -3845,6 +3943,193 @@ body.rolagem-simples-ativa #song::before {
   color:#b00000;
   transform:none !important;
   outline:none;
+}
+
+
+/* Botão de ajuste de tempo */
+.simple-scroll-time-button{
+  display:none;
+  position:fixed;
+  top:14px;
+  right:52px;
+  z-index:1001;
+
+  width:30px;
+  min-width:30px;
+  height:30px;
+  min-height:30px;
+
+  padding:6px;
+  align-items:center;
+  justify-content:center;
+
+  border:1px solid #c9b99f;
+  border-radius:50%;
+  background:rgba(255,253,249,.96);
+  color:#94754f;
+
+  box-shadow:0 2px 8px rgba(60,45,30,.12);
+}
+
+.simple-scroll-time-button.visible{
+  display:flex;
+}
+
+.simple-scroll-time-button svg{
+  width:17px;
+  height:17px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.simple-scroll-time-button:hover{
+  background:#fffdf9;
+  color:#755536;
+}
+
+/* Fundo da plaquinha */
+.simple-scroll-time-overlay{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:10020;
+
+  align-items:center;
+  justify-content:center;
+
+  padding:18px;
+  background:rgba(35,29,22,.18);
+  backdrop-filter:blur(2px);
+  -webkit-backdrop-filter:blur(2px);
+}
+
+.simple-scroll-time-overlay.visible{
+  display:flex;
+}
+
+/* Cartão */
+.simple-scroll-time-card{
+  width:min(310px, 100%);
+  padding:29px 25px 23px;
+
+  border:1px solid rgba(173,151,119,.35);
+  border-radius:18px;
+
+  background:#fffefa;
+  box-shadow:0 12px 38px rgba(45,35,25,.20);
+
+  color:#332d25;
+  text-align:center;
+
+  animation:simpleScrollModalIn .18s ease-out;
+}
+
+@keyframes simpleScrollModalIn{
+  from{
+    opacity:0;
+    transform:translateY(7px) scale(.98);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0) scale(1);
+  }
+}
+
+.simple-scroll-time-title{
+  margin-bottom:24px;
+
+  color:#98774f;
+  font:500 22px/1.3 Georgia,serif;
+  letter-spacing:.2px;
+}
+
+.simple-scroll-time-controls{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:17px;
+}
+
+.simple-scroll-time-controls button{
+  width:50px;
+  height:46px;
+
+  border:0;
+  border-radius:7px;
+
+  background:#f3f0eb;
+  color:#514638;
+
+  font:400 29px/1 Georgia,serif;
+  cursor:pointer;
+}
+
+.simple-scroll-time-controls button:active{
+  background:#e9e1d6;
+}
+
+#simpleScrollTimeValue{
+  min-width:62px;
+
+  color:#29251f;
+  font:400 23px/1 Georgia,serif;
+  font-variant-numeric:tabular-nums;
+}
+
+.simple-scroll-time-save{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+
+  margin:22px 0 24px;
+
+  color:#514b42;
+  font:16px Georgia,serif;
+  cursor:pointer;
+}
+
+.simple-scroll-time-save input{
+  width:19px;
+  height:19px;
+  accent-color:#94754f;
+}
+
+.simple-scroll-time-actions{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+}
+
+.simple-scroll-time-actions button{
+  padding:9px 17px;
+
+  border:1px solid #ded5c8;
+  border-radius:8px;
+
+  background:#fffefa;
+  color:#776c5d;
+
+  font:14px Georgia,serif;
+  cursor:pointer;
+}
+
+#simpleScrollTimeConfirm{
+  border-color:#a68b69;
+  background:#a68b69;
+  color:white;
+}
+
+#simpleScrollTimeConfirm:hover{
+  background:#8f7454;
+}
+
+.simple-scroll-time-actions button:hover{
+  filter:brightness(.97);
 }
 
 </style>
@@ -4613,7 +4898,23 @@ let simpleScrollFrame = 0;
 let simpleScrollStartY = 0;
 let simpleScrollStartTime = 0;
 let simpleScrollDuration = 180000;
+
+// Tempo próprio da rolagem simples.
+const SIMPLE_SCROLL_TIME_KEY = 'harpa_simple_scroll_duration';
+
+let simpleScrollBaseDuration = Math.max(
+  30,
+  Math.min(
+    900,
+    Number(localStorage.getItem(SIMPLE_SCROLL_TIME_KEY)) || 180
+  )
+);
+
+let simpleScrollDraftDuration = simpleScrollBaseDuration;
+let simpleScrollSavePreference = true;
 let simpleScrollTargetY = 0;
+let simpleScrollFitScale = 1; // ajuste temporário: mínimo 50%
+let simpleScrollFitNoticeShown = false;
 // FONT SCALE
 let fontScale=.80;
 const MIN_FONT_SCALE=.75,MAX_FONT_SCALE=1.35,FONT_STEP=.05;
@@ -4747,7 +5048,7 @@ function applyFontScale(){
       getComputedStyle(root).getPropertyValue('--device-font-multiplier')
     ) || 1;
 
-  // Checkbox Tab acrescenta 20%
+  // Checkbox Tab acrescenta 8%
   const tabletMultiplier = boost && boost.checked ? 1.08 : 1;
   const totalMultiplier = deviceMultiplier * tabletMultiplier;
 
@@ -4763,7 +5064,7 @@ function applyFontScale(){
 
   // Combina as duas escalas
   const effectiveScale = (
-    fontScale * totalMultiplier
+    fontScale * totalMultiplier * simpleScrollFitScale
   ).toFixed(3);
 
   // Mantém a escala original
@@ -5201,6 +5502,7 @@ function autoScrollTo(y){
    ROLAGEM SIMPLES — SEM REPETIR COROS
    ========================================= */
 
+
 function atualizarBotaoFecharRolagemSimples(){
 
   let button = document.getElementById('closeSimpleScrollMode');
@@ -5215,24 +5517,191 @@ function atualizarBotaoFecharRolagemSimples(){
     button.textContent = '×';
 
     button.title = 'Encerrar modo visual da rolagem simples';
-    button.setAttribute(
-      'aria-label',
-      'Encerrar modo visual da rolagem simples'
-    );
+    button.setAttribute('aria-label', 'Encerrar modo visual da rolagem simples');
 
-    button.addEventListener(
-      'click',
-      sairModoVisualRolagemSimples
-    );
+    button.addEventListener('click', sairModoVisualRolagemSimples);
 
     document.body.appendChild(button);
   }
 
-  button.classList.toggle(
-    'visible',
-    simpleScrollDisplayMode && !simpleScrollRunning
-  );
+  let timeButton = document.getElementById('simpleScrollTimeButton');
+
+  if(!timeButton){
+
+    timeButton = document.createElement('button');
+
+    timeButton.type = 'button';
+    timeButton.id = 'simpleScrollTimeButton';
+    timeButton.className = 'simple-scroll-time-button';
+
+    timeButton.innerHTML = `
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 7v5l3 2"/>
+      </svg>
+    `;
+
+    timeButton.title = 'Ajustar tempo da rolagem simples';
+    timeButton.setAttribute('aria-label', timeButton.title);
+
+    timeButton.addEventListener('click', abrirAjusteTempoRolagemSimples);
+
+    document.body.appendChild(timeButton);
+  }
+
+  const visible = simpleScrollDisplayMode && !simpleScrollRunning;
+
+  button.classList.toggle('visible', visible);
+  timeButton.classList.toggle('visible', visible);
 }
+
+function formatarTempoRolagem(segundos){
+
+  const total = Math.max(0, Math.round(segundos));
+  const minutos = Math.floor(total / 60);
+  const segundosRestantes = total % 60;
+
+  return `${minutos}:${String(segundosRestantes).padStart(2, '0')}`;
+}
+
+function abrirAjusteTempoRolagemSimples(){
+
+  simpleScrollDraftDuration = simpleScrollBaseDuration;
+  simpleScrollSavePreference = true;
+
+  let modal = document.getElementById('simpleScrollTimeModal');
+
+  if(!modal){
+
+    modal = document.createElement('div');
+    modal.id = 'simpleScrollTimeModal';
+    modal.className = 'simple-scroll-time-overlay';
+
+    modal.innerHTML = `
+      <div class="simple-scroll-time-card" role="dialog"
+           aria-modal="true" aria-labelledby="simpleScrollTimeTitle">
+
+        <div class="simple-scroll-time-title" id="simpleScrollTimeTitle">
+          Tempo de Rolagem
+        </div>
+
+        <div class="simple-scroll-time-controls">
+
+          <button type="button" id="simpleScrollTimeMinus"
+                  aria-label="Diminuir tempo">−</button>
+
+          <span id="simpleScrollTimeValue">3:00</span>
+
+          <button type="button" id="simpleScrollTimePlus"
+                  aria-label="Aumentar tempo">+</button>
+
+        </div>
+
+        <label class="simple-scroll-time-save">
+          <input type="checkbox" id="simpleScrollTimeSave" checked>
+          <span>Salvar como padrão</span>
+        </label>
+
+        <div class="simple-scroll-time-actions">
+          <button type="button" id="simpleScrollTimeCancel">
+            Cancelar
+          </button>
+
+          <button type="button" id="simpleScrollTimeConfirm">
+            Confirmar
+          </button>
+        </div>
+
+      </div>
+    `;
+
+    document.body.appendChild(modal);
+
+    modal.addEventListener('click', event => {
+      if(event.target === modal){
+        fecharAjusteTempoRolagemSimples();
+      }
+    });
+
+    document.getElementById('simpleScrollTimeMinus').onclick = () => {
+      simpleScrollDraftDuration = Math.max(
+        30,
+        simpleScrollDraftDuration - 15
+      );
+
+      atualizarValorTempoRolagem();
+    };
+
+    document.getElementById('simpleScrollTimePlus').onclick = () => {
+      simpleScrollDraftDuration = Math.min(
+        900,
+        simpleScrollDraftDuration + 15
+      );
+
+      atualizarValorTempoRolagem();
+    };
+
+    document.getElementById('simpleScrollTimeSave').onchange = event => {
+      simpleScrollSavePreference = event.target.checked;
+    };
+
+    document.getElementById('simpleScrollTimeCancel').onclick =
+      fecharAjusteTempoRolagemSimples;
+
+    document.getElementById('simpleScrollTimeConfirm').onclick =
+      confirmarTempoRolagemSimples;
+  }
+
+  document.getElementById('simpleScrollTimeSave').checked = true;
+
+  atualizarValorTempoRolagem();
+
+  modal.classList.add('visible');
+}
+
+function atualizarValorTempoRolagem(){
+
+  const value = document.getElementById('simpleScrollTimeValue');
+
+  if(value){
+    value.textContent = formatarTempoRolagem(simpleScrollDraftDuration);
+  }
+}
+
+function fecharAjusteTempoRolagemSimples(){
+
+  document.getElementById('simpleScrollTimeModal')
+    ?.classList.remove('visible');
+}
+
+function confirmarTempoRolagemSimples(){
+
+  const estavaRodando = simpleScrollRunning;
+
+  // Interrompe somente a animação, preservando a posição.
+  if(estavaRodando){
+    stopSimpleScroll(true);
+  }
+
+  simpleScrollBaseDuration = simpleScrollDraftDuration;
+
+  if(simpleScrollSavePreference){
+
+    localStorage.setItem(
+      SIMPLE_SCROLL_TIME_KEY,
+      String(simpleScrollBaseDuration)
+    );
+
+  }
+
+  fecharAjusteTempoRolagemSimples();
+
+  // Se estava rodando, recalcula o trecho restante.
+  if(estavaRodando){
+    startSimpleScroll();
+  }
+}
+
 
 function sairModoVisualRolagemSimples(){
 
@@ -5306,7 +5775,7 @@ function stopSimpleScroll(
 ){
 
   const previousY = window.scrollY;
-
+  
   simpleScrollRunning = false;
 
   if(simpleScrollFrame){
@@ -5352,6 +5821,109 @@ function stopSimpleScroll(
   }
 }
 
+function resetSimpleScrollFit(){
+  if(simpleScrollFitScale === 1) return;
+  simpleScrollFitScale = 1;
+  applyFontScale();
+}
+
+function mostrarAvisoAjusteRolagemSimples(message){
+  let notice = document.getElementById('simpleScrollFitNotice');
+
+  if(!notice){
+    notice = document.createElement('div');
+    notice.id = 'simpleScrollFitNotice';
+
+    notice.style.cssText = `
+      position:fixed;
+      left:50%;
+      bottom:18px;
+      transform:translateX(-50%);
+      z-index:9998;
+      max-width:calc(100vw - 28px);
+      padding:9px 13px;
+      border:1px solid #d8c4ad;
+      border-radius:9px;
+      background:rgba(255,253,249,.94);
+      color:#704323;
+      font:600 12px/1.35 Arial,sans-serif;
+      text-align:center;
+      box-shadow:0 3px 14px rgba(60,45,30,.12);
+    `;
+
+    document.body.appendChild(notice);
+  }
+
+  notice.textContent = message;
+  notice.style.display = 'block';
+
+  clearTimeout(notice._hideTimer);
+
+  notice._hideTimer = setTimeout(() => {
+    notice.style.display = 'none';
+  }, 4500);
+}
+
+function applySimpleScrollFit(chorus){
+
+  // Preserva o ajuste já aplicado durante a música.
+  // Não restaura a fonte ao reiniciar ou retomar a rolagem.
+  if(simpleScrollFitScale < .999){
+    return simpleScrollFitScale;
+  }
+
+  const songRoot = document.getElementById('song');
+  if(!songRoot || !chorus) return 1;
+
+  const lines = [
+    ...songRoot.querySelectorAll(
+      '.music-line, .aligned-line, .lyrics-inline'
+    )
+  ];
+
+  const lastLine = lines[lines.length - 1];
+  if(!lastLine) return 1;
+
+  const available = Math.max(
+    240,
+    window.visualViewport?.height || window.innerHeight
+  );
+
+  const required = Math.max(
+    1,
+    lastLine.getBoundingClientRect().bottom -
+    chorus.getBoundingClientRect().top
+  );
+
+  const safety = 18;
+
+  if(required <= available - safety) return 1;
+
+  simpleScrollFitScale = Math.max(
+    .50,
+    Math.min(1, (available - safety) / required)
+  );
+
+  applyFontScale();
+
+  const measured = Math.max(
+    1,
+    lastLine.getBoundingClientRect().bottom -
+    chorus.getBoundingClientRect().top
+  );
+
+  if(measured > available - safety && simpleScrollFitScale > .50){
+
+    simpleScrollFitScale = Math.max(
+      .50,
+      simpleScrollFitScale * ((available - safety) / measured)
+    );
+
+    applyFontScale();
+  }
+
+  return simpleScrollFitScale;
+}
 
 function simpleScrollTick(now){
 
@@ -5426,7 +5998,7 @@ function startSimpleScroll(){
     updateAutoScrollPanel();
   }
 
-  const maxY = getAutoScrollMax();
+  let maxY = getAutoScrollMax();
 
   if(maxY <= 0) return;
 
@@ -5448,6 +6020,33 @@ function startSimpleScroll(){
 
     return sectionY > startY + 2;
   });
+  
+  // Ajusta a escala para caber do início do próximo Coro até a última linha.
+  if(nextChorus){
+
+  const fit = applySimpleScrollFit(nextChorus);
+
+  // Exibe o aviso somente na primeira ativação da música.
+  if(!simpleScrollFitNoticeShown){
+
+    if(fit < .995){
+      mostrarAvisoAjusteRolagemSimples(
+        `Ajuste automático: fonte reduzida em ${Math.round((1-fit)*100)}%.`
+      );
+    }else{
+      mostrarAvisoAjusteRolagemSimples(
+        'Não foi necessário ajustar a fonte.'
+      );
+    }
+
+    simpleScrollFitNoticeShown = true;
+  }
+
+}
+  
+  // Mantém a escala reduzida e atualiza os limites da rolagem.
+  maxY = getAutoScrollMax();
+  startY = Math.min(startY, maxY);
 
   // Se não houver mais Coros, percorre até o final.
   simpleScrollTargetY = nextChorus
@@ -5469,17 +6068,26 @@ function startSimpleScroll(){
   const distanceRatio =
     (simpleScrollTargetY - startY) / maxY;
 
-  simpleScrollDuration = 150000;
+  // Tempo independente da rolagem avançada,
+  // distribuído proporcionalmente pela distância.
+  simpleScrollDuration =
+    simpleScrollBaseDuration * 1000 * distanceRatio;
+  /*simpleScrollDuration = 150000;*/
   /*simpleScrollDuration =
-    getAutoScrollDurationMs() * distanceRatio;*/ /*TEMPO 180000*/
+    getAutoScrollDurationMs() * distanceRatio;*/
 
   // Ao iniciar novamente, esconde o X.
   simpleScrollDisplayMode = false;
 
   simpleScrollRunning = true;
 
-  // Inicia a transparência da barra.
-  despertarTopbarRolagem(true);
+  // Só inicia os cinco segundos de transição na primeira ativação.
+  // Se a barra já estiver transparente, preserva esse estado na retomada.
+  const topbar = document.querySelector('header.topbar');
+
+  if(!topbar?.classList.contains('topbar-fade-rolagem')){
+    despertarTopbarRolagem(true);
+  }
 
   updateSimpleScrollButton();
 
@@ -6121,10 +6729,17 @@ function despertarTopbarRolagem(inicio = false){
   }, 5000);
 }
 
-
 document.querySelector('header.topbar')?.addEventListener(
   'pointerdown',
-  () => {
+  (event) => {
+
+    // Pausar ou retomar não deve reiniciar a opacidade.
+    if(
+      event.target instanceof Element &&
+      event.target.closest('#toggleSimpleScroll, #toggleAutoScroll')
+    ){
+      return;
+    }
 
     if(
       autoScrollMode ||
@@ -6143,20 +6758,38 @@ function startAutoScroll(){
   if(simpleScrollDisplayMode){
     sairModoVisualRolagemSimples();
   }
-  autoScrollManualInput=false;
-  const panel=document.getElementById('autoScrollPanel');
-
-  if(panel){
-  panel.classList.remove('hidden','fade-50');
-  despertarAutoScrollPanel();
-  despertarAutoScrollPanel(true);
-}
+  autoScrollManualInput = false;
 
   cancelAutoScrollFrame();
-  const retomando=autoScrollResumeY!==null;
-  autoScrollMode=true;
-  autoScrollRunning=true;
-  despertarTopbarRolagem(true);
+
+  // Identifica se estamos retomando uma rolagem pausada.
+  const retomando = autoScrollResumeY !== null;
+
+  autoScrollMode = true;
+  autoScrollRunning = true;
+
+  const panel = document.getElementById('autoScrollPanel');
+
+  if(panel){
+
+    panel.classList.remove('hidden');
+
+    // Só prepara a transparência na primeira ativação.
+    if(!retomando){
+
+      panel.classList.remove(
+        'fade-50',
+        'parcial-rolagem'
+      );
+
+      despertarAutoScrollPanel(true);
+    }
+  }
+
+  // Não reinicia os cinco segundos ao retomar.
+  if(!retomando){
+    despertarTopbarRolagem(true);
+  }
 
   const notesButton=document.getElementById('toggleNotes');
   const tonePanel=document.getElementById('tonePanel');
@@ -6189,6 +6822,7 @@ function startAutoScroll(){
     autoScrollFrame=requestAnimationFrame(autoScrollTick);
   });
 }
+
 function stopAutoScroll(){
   autoScrollResumeY=window.scrollY;
   cancelAutoScrollFrame();
@@ -8165,12 +8799,114 @@ if(previousVotes.length){
 
   updateButtons();
 
+    
+  // Estrela de favoritos no rodapé.
+  const favorite = document.createElement('button');
+
+  favorite.type = 'button';
+  favorite.className = 'favorite-button';
+
+  favorite.innerHTML = `
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/>
+    </svg>
+  `;
+
+  
+function updateFavoriteButton(){
+
+  // Recupera H1, H2 e PRO do mesmo hino.
+  const versions = getSongFeedbackVersions(song)
+    .map(item => item.song)
+    .filter(Boolean);
+
+  const isInMyList = versions.some(
+    version => myListSongs.has(version.id)
+  );
+
+  const isFavorite = versions.some(
+    version => favoriteSongs.has(version.id)
+  );
+
+  favorite.classList.toggle(
+    'active',
+    isFavorite && !isInMyList
+  );
+
+  favorite.classList.toggle(
+    'in-my-list',
+    isInMyList
+  );
+
+  favorite.title = isInMyList
+    ? 'Está em Minha lista — clique para retirar'
+    : isFavorite
+      ? 'Favorito — clique para enviar à Minha lista'
+      : 'Adicionar aos favoritos';
+
+  favorite.setAttribute(
+    'aria-pressed',
+    String(isFavorite || isInMyList)
+  );
+}
+
+// Permite atualizar todas as estrelas dos rodapés.
+favorite._updateFavoriteState = updateFavoriteButton;
+
+favorite.onclick = () => {
+
+  const versions = getSongFeedbackVersions(song)
+    .map(item => item.song)
+    .filter(Boolean);
+
+  const isInMyList = versions.some(
+    version => myListSongs.has(version.id)
+  );
+
+  const isFavorite = versions.some(
+    version => favoriteSongs.has(version.id)
+  );
+
+  if(isInMyList){
+
+    // Vermelha → remove de Minha lista e Favoritos.
+    versions.forEach(version => {
+      myListSongs.delete(version.id);
+      favoriteSongs.delete(version.id);
+    });
+
+  }else if(isFavorite){
+
+    // Dourada → vermelha.
+    // Preserva o favorito e adiciona à Minha lista.
+    versions.forEach(version => {
+      myListSongs.add(version.id);
+    });
+
+  }else{
+
+    // Vazada → dourada.
+    versions.forEach(version => {
+      favoriteSongs.add(version.id);
+    });
+
+  }
+
+  saveFav();
+  saveMyList();
+
+  updateSongFavoriteFooters();
+  renderLibrary();
+};
+
+updateFavoriteButton();
+
   controls.append(up,down);
-  footer.append(label,controls);
+  footer.append(favorite,label,controls);
 
   container.appendChild(footer);
 }
-
+/*fim*/
 
 /* =========================================================
    MEMÓRIA DO TOM
@@ -8231,6 +8967,16 @@ function saveMyList(){
   );
 }
 
+function updateSongFavoriteFooters(){
+
+  document
+    .querySelectorAll('.song-feedback-footer .favorite-button')
+    .forEach(button => {
+      button._updateFavoriteState?.();
+    });
+
+}
+
 let pendingMyListRemovalId=null;
 
 function openMyListRemovalPrompt(song){
@@ -8273,6 +9019,8 @@ function confirmMyListRemoval(removeFromFavorites){
 
   saveMyList();
   saveFav();
+
+  updateSongFavoriteFooters();
 
   closeMyListRemovalPrompt();
   renderLibrary();
@@ -8630,6 +9378,8 @@ function registerLouvorHistory(song){
 
 function resetAutoScrollForNewSong(){
 
+  resetSimpleScrollFit();
+  simpleScrollFitNoticeShown = false;
   // Cancela a animação atual da rolagem
   cancelAutoScrollFrame();
   
@@ -8918,6 +9668,9 @@ open.onclick=()=>openLibrarySong(s);
 
   saveFav();
   saveMyList();
+
+  updateSongFavoriteFooters();
+
   renderLibrary();
 };
 
