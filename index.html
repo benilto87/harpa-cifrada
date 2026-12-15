@@ -2706,31 +2706,22 @@ body.sequence-active .tone-pill{
 }
 
 /* =====================================================
- LOUVOR — LARANJA ACINZENTADO   
- ===================================================== */
+   LOUVOR — MESMO FUNDO DOS OUTROS FILTROS
+   ===================================================== */
 
-
-#louvorFilter{
-  background:#ECBA9C !important; /* OU #F2CCB5 */
-  color:#F24E1C !important;
+#louvorFilter {
+  background: #eee9e2 !important;
+  color: #F24E1C !important;
 }
 
-#louvorFilter:hover{
-  background:#DFD0C3 !important;
-  color:#785A46 !important;
+#louvorFilter:hover {
+  background: #e4d8c9 !important;
+  color: #785A46 !important;
 }
 
-#louvorFilter.active{
-  background:#F2B28C !important; /* F2B28C OU  #F2AF88 OU #ECBA9C */ 
-  color:#FFFFFF !important;  /* #F5650F */
-}
-
-/* MELODY — CIFRAS AZUL-ACINZENTADO */
-
-.score.melody-mode .chord-label,
-.score.melody-mode .inline-chord,
-.score.melody-mode .verse-title{
-  color:#405C70 !important; /* OU #AE870A OU #405C70 OU #564F06 #917108*/
+#louvorFilter.active {
+  background: #BEBBB7 !important;
+  color: #FFFFFF !important;
 }
   
 /* =====================================================
@@ -4605,7 +4596,15 @@ X para encerrar o modo visual da rolagem simples
 <div class="toolbar" aria-label="Controles">
 
   <!-- BIBLIOTECA FIXA -->
-  <button class="action" id="openLibrary" title="Biblioteca">☰</button>
+  <button class="action" id="openLibrary" title="Biblioteca">
+  <svg viewBox="0 0 24 24" width="18" height="18"
+       fill="none" stroke="currentColor" stroke-width="2"
+       stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 5h16"/>
+    <path d="M4 12h16"/>
+    <path d="M4 19h16"/>
+  </svg>
+</button>
 
   <!-- CONTROLES DESLIZANTES -->
   <div class="toolbar-scroll" id="toolbarScroll"
