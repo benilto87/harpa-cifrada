@@ -1,0 +1,51 @@
+/* =========================
+   323 — LEVANTAI VOSSOS OLHOS
+========================= */
+
+{
+  id:'323',
+  number:'323',
+  title:'LEVANTAI VOSSOS OLHOS',
+  category:'Harpa Cristã',
+  sourceToneIndex:10,
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Levantai os vossos olhos para cima, / Ó remidos do Senhor Jesus!',anchors:[{pos:5,chord:'Bb'},{pos:43,chord:'F'}]},
+      {lyric:'A figueira mostra que se aproxima / O verão: Brotos já produz!',anchors:[{pos:4,chord:'Bb'},{pos:29,chord:'Eb'},{pos:41,chord:'F'},{pos:59,chord:'Bb'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Levantai, levantai!',anchors:[{pos:6,chord:'Eb'},{pos:16,chord:'Bb'}]},
+      {lyric:'Vossos olhos para o céu donde Jesus virá;',anchors:[{pos:8,chord:'F'},{pos:33,chord:'F'}]},
+      {lyric:'Levantai, levantai!',anchors:[{pos:6,chord:'Eb'},{pos:16,chord:'Bb'}]},
+      {lyric:'A redenção breve se fará.',anchors:[{pos:8,chord:'Gm'},{pos:18,chord:'F'},{pos:22,chord:'Bb'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Muitos dizem que Jesus está tardando, / Para vir buscar o povo Seu;',anchors:[{pos:7,chord:'Bb'},{pos:47,chord:'F'}]},
+      {lyric:'Qual nos dias de Noé, estão pecando, / Sem temer o bondoso Deus.',anchors:[{pos:9,chord:'Bb'},{pos:31,chord:'Eb'},{pos:46,chord:'F'},{pos:60,chord:'Bb'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Muitos, como Faraó, estão dizendo: / “Quem é o Senhor p’ra lhe ouvir?”',anchors:[{pos:8,chord:'Bb'},{pos:47,chord:'F'}]},
+      {lyric:'E também o coração endurecendo: / Mas as pragas estão p’ra vir.',anchors:[{pos:6,chord:'Bb'},{pos:26,chord:'Eb'},{pos:43,chord:'F'},{pos:60,chord:'Bb'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Ser arrebatado, eu, p’ro céu, quem dera! / Pois a Igreja Cristo levará.',anchors:[{pos:6,chord:'Bb'},{pos:53,chord:'F'}]},
+      {lyric:'A figueira está em flor, é primavera, / Levantai os vossos olhos já.',anchors:[{pos:5,chord:'Bb'},{pos:32,chord:'Eb'},{pos:46,chord:'F'},{pos:65,chord:'Bb'}]}
+    ]
+    }
+  ]
+},

@@ -1402,8 +1402,8 @@ body.rolagem-simples-ativa .tone-pill .tone-memory-check {
 }
 
 /* Esconde H1 / H2 / PRO durante as rolagens */
-body.rolagem-ativa #currentSongLabel .arrangement-switch,
-body.rolagem-simples-ativa #currentSongLabel .arrangement-switch {
+body.rolagem-ativa #currentSongArrangements,
+body.rolagem-simples-ativa #currentSongArrangements {
   display: none !important;
 }
 
@@ -4144,6 +4144,429 @@ X para encerrar o modo visual da rolagem simples
   filter:brightness(.97);
 }
 
+/* =====================================================
+   BARRA SUPERIOR — ESTILO GHOST DA BIBLIOTECA
+   ===================================================== */
+
+.toolbar > button.action,
+.toolbar-scroll > button.action {
+  background:#eee9e2 !important;
+  border:1px solid transparent !important;
+  color:#555555 !important;
+
+  box-shadow:none !important;
+  outline:none !important;
+  transform:none !important;
+
+  border-radius:9px;
+  transition:background .15s ease;
+}
+
+/* Hover */
+.toolbar > button.action:hover,
+.toolbar > button.action:focus-visible,
+.toolbar-scroll > button.action:hover,
+.toolbar-scroll > button.action:focus-visible {
+  background:#e4d8c9 !important;
+  border-color:transparent !important;
+  box-shadow:none !important;
+  outline:none !important;
+  transform:none !important;
+}
+
+/* Botões ativos */
+.toolbar > button.action.active,
+.toolbar-scroll > button.action.active {
+  background:#BB8D68 !important;
+  color:#FFFFFF !important;
+  border-color:transparent !important;
+
+  box-shadow:none !important;
+  outline:none !important;
+  transform:none !important;
+}
+
+/* BIBLIOTECA — ÍCONE COM SEPARADOR */
+
+#openLibrary {
+  position:relative;
+
+  background:#F1E6D8 !important;
+  color:#704323 !important;
+
+  border:0 !important;
+  box-shadow:none !important;
+  outline:none !important;
+  transform:none !important;
+
+  margin-right:6px;
+  border-radius:9px;
+}
+
+/* Risquinho separador */
+#openLibrary::after {
+  content:"";
+  position:absolute;
+
+  right:-7px;
+  top:50%;
+  transform:translateY(-50%);
+
+  width:1px;
+  height:23px;
+
+  background:#D8C4AD;
+}
+
+/* Hover discreto */
+#openLibrary:hover,
+#openLibrary:focus-visible {
+  background:#DDC9B2 !important;
+  border:0 !important;
+  box-shadow:none !important;
+  outline:none !important;
+  transform:none !important;
+}
+
+/* =====================================================
+   BARRA SUPERIOR — CONTROLES EM FAIXA DESLIZANTE
+   ===================================================== */
+
+.toolbar {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  grid-template-rows:auto auto;
+  align-items:center;
+  column-gap:8px;
+  row-gap:4px;
+  min-width:0;
+  overflow:hidden;
+}
+
+/* Biblioteca fixa à esquerda */
+.toolbar > #openLibrary {
+  grid-column:1;
+  grid-row:1;
+  align-self:center;
+  flex:0 0 auto;
+  position:relative;
+  z-index:6;
+  margin-right:8px;
+}
+
+/* Faixa horizontal dos controles */
+.toolbar-scroll {
+  grid-column:2;
+  grid-row:1;
+  display:flex;
+  flex:1 1 auto;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  align-items:center;
+  flex-wrap:nowrap;
+  gap:4px;
+
+  overflow-x:auto;
+  overflow-y:hidden;
+  white-space:nowrap;
+  scrollbar-width:none;
+  -ms-overflow-style:none;
+
+  overscroll-behavior-x:contain;
+  -webkit-overflow-scrolling:touch;
+  touch-action:pan-x;
+  scroll-behavior:smooth;
+
+  padding:1px 1px;
+}
+
+.toolbar-scroll::-webkit-scrollbar {
+  display:none;
+  width:0;
+  height:0;
+}
+
+.toolbar-scroll > * {
+  flex:0 0 auto;
+  white-space:nowrap;
+}
+
+.toolbar-scroll > button.action {
+  flex:0 0 auto;
+}
+
+/* Título e tom fora da área deslizante */
+.toolbar-song-meta {
+  grid-column:1 / -1;
+  grid-row:2;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  width:100%;
+  min-width:0;
+}
+
+.toolbar-song-meta > .current-song {
+  order:1;
+  flex:1 1 auto;
+  min-width:0;
+  max-width:none;
+  width:auto;
+}
+
+.toolbar-song-meta > .tone-pill {
+  order:0;
+  flex:0 0 auto;
+  margin-left:auto;
+}
+
+/* Ajustes para celular */
+@media(max-width:760px){
+
+  .toolbar {
+    padding:7px 8px;
+    column-gap:7px;
+    row-gap:3px;
+  }
+
+  .toolbar-scroll {
+    gap:4px;
+  }
+
+  .toolbar-song-meta {
+    display:flex;
+    flex-wrap:wrap;
+    gap:2px;
+  }
+
+  .toolbar-song-meta > .tone-pill {
+    order:0;
+    flex:0 0 100%;
+    margin-left:3px;
+  }
+
+  .toolbar-song-meta > .current-song {
+    order:1;
+    flex:1 1 100%;
+    max-width:none;
+    padding:0 2px 2px;
+  }
+}
+
+
+/* =====================================================
+   BARRA SUPERIOR — ORGANIZAÇÃO EM QUATRO FAIXAS
+   ===================================================== */
+
+/* Estrutura principal */
+.toolbar {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 8px;
+  row-gap: 3px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Biblioteca fixa */
+.toolbar > #openLibrary {
+  grid-column: 1;
+  grid-row: 1;
+  position: relative;
+  z-index: 6;
+  margin-right: 8px;
+  align-self: center;
+}
+
+/* Faixa deslizante */
+.toolbar-scroll {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 4px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x;
+  scroll-behavior: smooth;
+  padding: 1px;
+}
+
+.toolbar-scroll::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.toolbar-scroll > * {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.toolbar-scroll > button.action {
+  flex: 0 0 auto;
+}
+
+/* Identificação da música */
+.toolbar-song-meta {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  gap: 3px;
+  width: 100%;
+  min-width: 0;
+}
+
+/* Nome da música */
+.toolbar-song-meta > .current-song {
+  grid-row: 1;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  display: block;
+  overflow: hidden;
+  padding: 0 2px;
+  white-space: nowrap;
+}
+
+.toolbar-song-meta > .current-song > strong {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Tom à esquerda e H1/H2/PRO à direita */
+.toolbar-song-controls {
+  grid-row: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.toolbar-song-controls > .tone-pill {
+  margin-left: 2px;
+  margin-right: auto;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+#currentSongArrangements {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 3px;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+#currentSongArrangements:empty {
+  display: none;
+}
+
+/* Ajustes para celular */
+@media(max-width:760px) {
+  .toolbar {
+    padding: 7px 8px;
+    column-gap: 7px;
+    row-gap: 3px;
+  }
+
+  .toolbar-scroll {
+    gap: 4px;
+  }
+
+  .toolbar-song-meta {
+    gap: 2px;
+  }
+
+  .toolbar-song-meta > .current-song {
+    padding: 0 2px;
+  }
+
+  .toolbar-song-controls {
+    gap: 5px;
+  }
+
+  .toolbar-song-controls > .tone-pill {
+    margin-left: 2px;
+  }
+
+  #currentSongArrangements {
+    gap: 3px;
+  }
+}
+
+/* =====================================================
+   AJUSTE DE ESPAÇAMENTO — TÍTULO E CONTROLES
+   ===================================================== */
+
+.toolbar-song-meta {
+  display: grid !important;
+  grid-template-rows: auto auto !important;
+  row-gap: 0px !important;
+  padding-top: 2px;
+  padding-bottom: 4px;
+}
+
+/* Nome da música na primeira linha */
+.toolbar-song-meta > .current-song {
+  grid-row: 10 !important; /*MUDAR A POSIÇÃO DA MUSICA*/
+  margin: 0 !important;
+  padding: 2px 2px 3px !important;
+  line-height: 1.35 !important;
+}
+
+/* Tom e arranjos na segunda linha */
+.toolbar-song-controls {
+  grid-row: 2 !important;
+  min-height: 30px;
+  margin-top: 1px;
+  align-items: center !important;
+}
+
+/* Mantém H1, H2 e PRO alinhados */
+#currentSongArrangements {
+  align-items: center !important;
+  margin-left: auto !important;
+}
+
+/* =====================================================
+   BOTÕES SUPERIORES — AUMENTO DE 15%
+   ===================================================== */
+
+/* BOTÕES SUPERIORES — TAMANHO */
+.toolbar > #openLibrary,
+.toolbar-scroll > button.action {
+  min-height:37px !important;
+  padding:8px 11px !important;
+  font-size:.88rem !important;
+}
+
+/* Ícone da rolagem simples */
+.toolbar-scroll #toggleSimpleScroll svg {
+  width:18px !important;
+  height:18px !important;
+}
+
 </style>
 </head>
 <body>
@@ -4177,60 +4600,76 @@ X para encerrar o modo visual da rolagem simples
 </div>
 
 <header class="topbar">
+
 <div class="toolbar" aria-label="Controles">
 
+  <!-- BIBLIOTECA FIXA -->
   <button class="action" id="openLibrary" title="Biblioteca">☰</button>
-  
-  <button class="action" id="toggleSimpleScroll"
-          title="Rolagem simples — sem repetir Coros">
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="m7 6 5 5 5-5"/>
-      <path d="m7 13 5 5 5-5"/>
-    </svg>
-  </button>
-  <button class="action" id="toggleAutoScroll" title="Rolagem automática — 3 minutos">▶</button>
-		
 
+  <!-- CONTROLES DESLIZANTES -->
+  <div class="toolbar-scroll" id="toolbarScroll"
+       role="group"
+       aria-label="Controles adicionais; deslize horizontalmente para ver todos"
+       tabindex="0">
 
-  <div class="current-song" id="currentSongLabel">
-    <strong>001 — Chuvas de Graça</strong>
-    <label class="tone-memory-check" title="Memorizar o tom desta música">
-      <input type="checkbox" id="toneMemory">
-    </label>
+    <button class="action" id="toggleSimpleScroll"
+            title="Rolagem simples — sem repetir Coros">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m7 6 5 5 5-5"/>
+        <path d="m7 13 5 5 5-5"/>
+      </svg>
+    </button>
+
+    <button class="action" id="toggleAutoScroll"
+            title="Rolagem automática — 3 minutos">▶</button>
+
+    <button class="action" id="down" title="Descer 1 semitom">−½</button>
+    <button class="action" id="up" title="Subir 1 semitom">+½</button>
+
+    <button class="action" id="fontDown" title="Diminuir fonte">−</button>
+    <button class="action" id="fontUp" title="Aumentar fonte">+</button>
+
+    <button class="action" id="toggleSections" title="Ocultar marcações">🎵</button>
+    <button class="action" id="toggleNotes" title="Mostrar/ocultar tons">🔺</button>
+    <button class="action" id="toggleSplit" title="Dividir pelo /">🔍</button>
+    <button class="action" id="toggleProgression" title="Progressão numérica">#</button>
+    <button class="action" id="toggleInline" title="Cifras dentro da letra">.</button>
+
+    <button class="action" id="openSequence" title="Montar sequência de músicas">🎼</button>
+    <button class="action" id="toggleKeyboard" title="Ativar/desativar tecladinhos">🎹</button>
+    <button class="action" id="toggleViolao" title="Ativar modo violão">🎸</button>
+    <button class="action" id="openRooms" title="Salas / Maestro" aria-label="Salas / Maestro">🌐</button>
+    <button class="action" id="reset" title="Tom original">↺</button>
+
   </div>
 
-  <button class="action" id="down" title="Descer 1 semitom">−½</button>
-  <button class="action" id="up" title="Subir 1 semitom">+½</button>
+  <!-- TÍTULO, TOM E ARRANJOS -->
+  <div class="toolbar-song-meta">
 
+    <div class="current-song" id="currentSongLabel">
+      <strong>001 — Chuvas de Graça</strong>
+    </div>
 
-  <button class="action" id="fontDown" title="Diminuir fonte">−</button>
-  <button class="action" id="fontUp" title="Aumentar fonte">+</button>
-  
-  <button class="action" id="toggleSections" title="Ocultar marcações">🎵</button>
-  
-  <button class="action" id="toggleNotes" title="Mostrar/ocultar tons">🔺</button>
-  <button class="action" id="toggleSplit" title="Dividir pelo /">🔍</button>
-  <button class="action" id="toggleProgression" title="Progressão numérica">#</button>
-  <button class="action" id="toggleInline" title="Cifras dentro da letra">.</button>
+    <div class="toolbar-song-controls">
 
-  <button class="action" id="openSequence" title="Montar sequência de músicas">🎼</button>
-  <button class="action" id="toggleKeyboard" title="Ativar/desativar tecladinhos">🎹</button>
-  <button class="action" id="toggleViolao" title="Ativar modo violão">🎸</button>
-  <button class="action" id="openRooms" title="Salas / Maestro" aria-label="Salas / Maestro">🌐</button>
-  <button class="action" id="reset" title="Tom original">↺</button>
-  
-  <div class="tone-pill">
-    <strong id="currentTone">Bb</strong>
+      <div class="tone-pill">
+        <strong id="currentTone">Bb</strong>
 
-    <label class="tone-memory-check" title="Memorizar o tom desta música">
-      <input type="checkbox" id="toneMemory">
-      <span>salvar tom</span>
-    </label>
+        <label class="tone-memory-check" title="Memorizar o tom desta música">
+          <input type="checkbox" id="toneMemory">
+          <span>salvar tom</span>
+        </label>
 
-    <span id="currentSongFeedback"></span>
-</div>
+        <span id="currentSongFeedback"></span>
+      </div>
 
-</div>
+      <div class="arrangement-switch" id="currentSongArrangements"></div>
+
+    </div>
+  </div>
+
+</div><!-- /.toolbar -->
+
   <div id="tonePanel" class="tone-panel" role="group" aria-label="Tons"></div>
   <div id="autoScrollPanel" class="auto-scroll-panel hidden" aria-label="Velocidade da rolagem automática">
 
@@ -8375,8 +8814,18 @@ const tituloHtml =
       : '') +
   '</strong>';
 
+// Título permanece exclusivamente na segunda faixa.
 document.getElementById('currentSongLabel').innerHTML =
-  tituloHtml + arrangementButtons;
+  tituloHtml;
+
+// H1 / H2 / PRO ficam na faixa do tom, à direita.
+const arrangementSlot = document.getElementById(
+  'currentSongArrangements'
+);
+
+if(arrangementSlot){
+  arrangementSlot.innerHTML = arrangementButtons;
+}
 
 const root = document.getElementById('song');
 
@@ -10291,7 +10740,7 @@ document.querySelector('.tone-pill').addEventListener('change',e=>{
   updateToneMemoryControl();
 });
 
-document.getElementById('currentSongLabel').addEventListener('click',e=>{
+document.getElementById('currentSongArrangements').addEventListener('click',e=>{
   const button=e.target.closest('[data-arrangement]');
   if(!button)return;
 

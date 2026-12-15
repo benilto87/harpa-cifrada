@@ -1112,6 +1112,67 @@ window.HARPA_SONGS_PRO = [
 }
 ,
 /* =========================
+   60 — EXULTAÇÃO DO CRENTE
+========================= */
+
+{
+  id:'60-prov',
+  number:'60',
+  title:'EXULTAÇÃO DO CRENTE',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:5,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=DdzvaPJW21w'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=SNwnLG42bhI'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Vinde, cantai e entoai / Louvores a Jesus,',anchors:[{pos:4,chord:'F'},{pos:28,chord:'Gm'}]},
+      {lyric:'Que, para nossa salvação, / Morreu na amarga cruz,',anchors:[{pos:5,chord:'C'},{pos:31,chord:'F'}]},
+      {lyric:'Seu sangue derramou, de tudo me lavou,',anchors:[{pos:5,chord:'F'},{pos:24,chord:'Gm'}]},
+      {lyric:'Mais alvo do que a neve me tornou.',anchors:[{pos:5,chord:'C'},{pos:31,chord:'F'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'O sangue de Jesus me lavou, me lavou!',anchors:[{pos:3,chord:'F'},{pos:24,chord:'C'}]},
+      {lyric:'O sangue de Jesus me lavou, me lavou!',anchors:[{pos:3,chord:'C'},{pos:24,chord:'F'}]},
+      {lyric:'Alegre cantarei louvores ao meu Rei,',anchors:[{pos:1,chord:'F'},{pos:19,chord:'Gm'}]},
+      {lyric:'A meu Senhor Jesus, que me salvou.',anchors:[{pos:3,chord:'C'},{pos:31,chord:'F'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Vinde conosco vos unir / Na guerra contra o mal;',anchors:[{pos:4,chord:'F'},{pos:29,chord:'Gm'}]},
+      {lyric:'E com o nosso Salvador, / Em marcha triunfal,',anchors:[{pos:3,chord:'C'},{pos:30,chord:'F'}]},
+      {lyric:'A todos proclamar, Sua graça e Seu poder.',anchors:[{pos:3,chord:'F'},{pos:23,chord:'Gm'}]},
+      {lyric:'Seu sangue derramou p’ra nos salvar!',anchors:[{pos:5,chord:'C'},{pos:33,chord:'F'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'O Capitão da salvação / É Cristo, o Salvador;',anchors:[{pos:3,chord:'F'},{pos:26,chord:'Gm'}]},
+      {lyric:'O Rei dos reis, o Redentor. / Jesus, nosso Senhor;',anchors:[{pos:3,chord:'C'},{pos:33,chord:'F'}]},
+      {lyric:'Ele tudo vencerá, vitória nos dará;',anchors:[{pos:5,chord:'F'},{pos:19,chord:'Gm'}]},
+      {lyric:'A glória salvos, nos conduzirá.',anchors:[{pos:3,chord:'C'},{pos:28,chord:'F'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    061 — DEUS TOMARÁ CONTA DE TI
 ========================= */
 
@@ -1463,6 +1524,71 @@ window.HARPA_SONGS_PRO = [
   ]
 }
 ,
+/* =========================
+   83 — NÃO POSSO EXPLICAR
+========================= */
+
+{
+  id:'83',
+  number:'83',
+  title:'NÃO POSSO EXPLICAR',
+  category:'Harpa Cristã',
+  sourceToneIndex:9,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=b4W9ysA7XK0'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=sxW_sXE6tjM'
+    },
+	{
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=mYOT6kNNXDM'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Mais perto de Jesus, procuro sempre eu chegar,',anchors:[{pos:5,chord:'A'},{pos:30,chord:'D'},{pos:43,chord:'A'}]},
+      {lyric:'Mais belo que o ouro do sol nado é a Ti mirar.',anchors:[{pos:5,chord:'A'},{pos:29,chord:'E'}]},
+      {lyric:'Em pensamento, sonhos, tanta glória nunca vi;',anchors:[{pos:3,chord:'A'},{pos:29,chord:'D'},{pos:42,chord:'A'}]},
+      {lyric:'Pois Ele é mais belo do que eu jamais previ!',anchors:[{pos:5,chord:'D'},{pos:16,chord:'A'},{pos:28,chord:'E'},{pos:41,chord:'A'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Não posso explicar',anchors:[{pos:5,chord:'A'},{pos:16,chord:'D'}]},
+      {lyric:'Quão meigo é Jesus;',anchors:[{pos:6,chord:'B'},{pos:16,chord:'E'}]},
+      {lyric:'Mas, face a face, no Teu lar,',anchors:[{pos:5,chord:'A'},{pos:18,chord:'D'}]},
+      {lyric:'Eu Te verei, Jesus!',anchors:[{pos:2,chord:'A'},{pos:9,chord:'E'},{pos:16,chord:'A'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'A estrela resplendente da manhã é minha luz;',anchors:[{pos:5,chord:'A'},{pos:29,chord:'D'},{pos:40,chord:'A'}]},
+      {lyric:'O lírio dos vales é o bom Senhor Jesus;',anchors:[{pos:1,chord:'A'},{pos:23,chord:'E'}]},
+      {lyric:'Suave e doce é o cheiro que só vem de Ti;',anchors:[{pos:1,chord:'A'},{pos:25,chord:'D'},{pos:38,chord:'A'}]},
+      {lyric:'Pois Ele é mais belo do que eu jamais previ!',anchors:[{pos:5,chord:'D'},{pos:16,chord:'A'},{pos:28,chord:'E'},{pos:41,chord:'A'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Se mágoas vêm me perturbar, o bálsamo Ele tem;',anchors:[{pos:3,chord:'A'},{pos:30,chord:'D'},{pos:43,chord:'A'}]},
+      {lyric:'Me toma nos Seus braços e, assim, descanso bem;',anchors:[{pos:3,chord:'A'},{pos:29,chord:'E'}]},
+      {lyric:'Na cruz levou Jesus o meu pecado sobre Si;',anchors:[{pos:4,chord:'A'},{pos:28,chord:'D'},{pos:38,chord:'A'}]},
+      {lyric:'Pois Ele é mais belo do que eu jamais previ!',anchors:[{pos:5,chord:'D'},{pos:16,chord:'A'},{pos:28,chord:'E'},{pos:41,chord:'A'}]}
+    ]
+    }
+  ]
+},
 /* =========================
    084 — O GRANDE “EU SOU”
 ========================= */
