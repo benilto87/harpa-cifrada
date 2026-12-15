@@ -1,0 +1,134 @@
+MAPA PARA DESFAZER DETECTOR DE TRANSPARENCIA:
+
+Vamos implementar a opção 3. O detector vai acompanhar a posição real da primeira linha musical em relação à borda inferior da barra superior.
+
+Faremos três alterações, sem mexer no ajuste automático de fonte, na duração da rolagem ou na transparência da rolagem avançada.
+
+1. Criar o detector
+No JavaScript, localize:
+
+function simpleScrollTick(now){
+
+Imediatamente antes dessa função, insira:
+
+/* =====================================================
+   TRANSPARÊNCIA POR POSIÇÃO — ROLAGEM SIMPLES
+   Detecta quando a primeira linha alcança a barra.
+   ===================================================== */
+
+function atualizarTransparenciaTopbarRolagemSimples(){
+
+  if(!simpleScrollRunning) return;
+
+  const topbar = document.querySelector('header.topbar');
+  const firstLine = document.querySelector('#song .music-line');
+
+  if(!topbar || !firstLine) return;
+
+  // Considera a letra e as cifras da primeira linha.
+  const elements = [
+    firstLine,
+    ...firstLine.querySelectorAll(
+      '.chord-label, .inline-chord, .aligned-line, .lyrics-inline'
+    )
+  ];
+
+  const positions = elements.map(element =>
+    element.getBoundingClientRect().top
+  ).filter(Number.isFinite);
+
+  if(!positions.length) return;
+
+  // Posição mais alta do conteúdo musical.
+  const contentTop = Math.min(...positions);
+
+  // Borda inferior real da barra superior.
+  const topbarBottom = topbar.getBoundingClientRect().bottom;
+
+  // Ainda não alcançou a barra.
+  if(contentTop > topbarBottom) return;
+
+  // Respeita a revelação temporária provocada pelo usuário.
+  if(topbar.classList.contains('topbar-parcial-rolagem')) return;
+
+  // Não precisa reaplicar a transparência.
+  if(topbar.classList.contains('topbar-fade-rolagem')) return;
+
+  clearTimeout(topbarFadeTimer);
+  topbarFadeTimer = 0;
+
+  topbar.classList.add('topbar-fade-rolagem');
+}
+
+2. Acionar o detector durante a rolagem
+Dentro de simpleScrollTick(now), localize:
+
+autoScrollTo(y);
+
+Imediatamente abaixo, acrescente:
+
+atualizarTransparenciaTopbarRolagemSimples();
+
+Ficará assim:
+
+autoScrollTo(y);
+
+atualizarTransparenciaTopbarRolagemSimples();
+
+Assim, a cada quadro da animação, o sistema verifica a posição da música.
+
+3. Retirar o temporizador inicial de cinco segundos
+Dentro de startSimpleScroll(), localize este bloco:
+
+// Só inicia os cinco segundos de transição na primeira ativação.
+// Se a barra já estiver transparente, preserva esse estado na retomada.
+const topbar = document.querySelector('header.topbar');
+
+if(!topbar?.classList.contains('topbar-fade-rolagem')){
+  despertarTopbarRolagem(true);
+}
+
+Apague esse bloco inteiro.
+
+Não substitua por outro temporizador. A transparência inicial agora dependerá exclusivamente do detector.
+
+Resultado esperado
+Situação
+
+Comportamento
+
+Início da rolagem simples
+
+Barra normal
+
+Primeira cifra/letra alcança a barra
+
+Inicia transparência
+
+Notas expandidas
+
+Detector considera a altura maior
+
+Notas ocultas
+
+Detector considera a altura reduzida
+
+Usuário toca na barra
+
+Visibilidade parcial por 5 segundos
+
+Passam os 5 segundos
+
+Volta à transparência
+
+Pausa da rolagem
+
+Preserva o estado visual
+
+Retomada
+
+Continua acompanhando a posição
+
+O recuo permanece em 0px. Não alteramos o cálculo de applySimpleScrollFit() nem a altura total da música.
+
+Uma observação importante: o detector considera a primeira linha musical, incluindo cifras e letra. Portanto, se a música começar com uma cifra acima da letra, a transparência começará quando essa cifra alcançar a barra.

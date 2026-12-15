@@ -1387,17 +1387,23 @@ body.rolagem-ativa #currentSongLabel > strong {
 /* =========================
    REGRAS DE OCULTAÇÃO
    ========================= */
-/* Ocultar mostrador do tom em Notas ocultadas */
-body.notas-ocultadas #currentTone {
-  display: none !important;
-}
-body.rolagem-ativa .tone-pill .tone-memory-check,
-body.notas-ocultadas .tone-pill .tone-memory-check {
+
+/* Ocultar mostrador do tom */
+body.notas-ocultadas #currentTone,
+body.rolagem-simples-ativa #currentTone {
   display: none !important;
 }
 
-                                                      /* Esconde modo-harpa durante a rolagem */
-body.rolagem-ativa #currentSongLabel .arrangement-switch {
+/* Ocultar salvar tom */
+body.rolagem-ativa .tone-pill .tone-memory-check,
+body.notas-ocultadas .tone-pill .tone-memory-check,
+body.rolagem-simples-ativa .tone-pill .tone-memory-check {
+  display: none !important;
+}
+
+/* Esconde H1 / H2 / PRO durante as rolagens */
+body.rolagem-ativa #currentSongLabel .arrangement-switch,
+body.rolagem-simples-ativa #currentSongLabel .arrangement-switch {
   display: none !important;
 }
 
@@ -3898,14 +3904,20 @@ body.rolagem-simples-ativa #up {
   display: inline-flex !important;
 }
 
-/* Recuo sutil na rolagem simples */
+/* =======================
+Recuo sutil na rolagem simples 
+=================================*/
+
 body.rolagem-simples-ativa #song::before {
   content: "";
   display: block;
-  height: 25px; /* valor igual em:autoScrollTo(Math.max(0, previousY - */
+  height: 0px; /* valor igual em:autoScrollTo(Math.max(0, previousY - */
 }
 
-/* X para encerrar o modo visual da rolagem simples */
+/*======================== 
+X para encerrar o modo visual da rolagem simples
+================================================= */
+
 .simple-scroll-close{
   display:none;
   position:fixed;
@@ -4168,7 +4180,17 @@ body.rolagem-simples-ativa #song::before {
 <div class="toolbar" aria-label="Controles">
 
   <button class="action" id="openLibrary" title="Biblioteca">☰</button>
-  <button class="action" id="openSequence" title="Montar sequência de músicas">🎼</button>
+  
+  <button class="action" id="toggleSimpleScroll"
+          title="Rolagem simples — sem repetir Coros">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="m7 6 5 5 5-5"/>
+      <path d="m7 13 5 5 5-5"/>
+    </svg>
+  </button>
+  <button class="action" id="toggleAutoScroll" title="Rolagem automática — 3 minutos">▶</button>
+		
+
 
   <div class="current-song" id="currentSongLabel">
     <strong>001 — Chuvas de Graça</strong>
@@ -4185,19 +4207,13 @@ body.rolagem-simples-ativa #song::before {
   <button class="action" id="fontUp" title="Aumentar fonte">+</button>
   
   <button class="action" id="toggleSections" title="Ocultar marcações">🎵</button>
+  
   <button class="action" id="toggleNotes" title="Mostrar/ocultar tons">🔺</button>
-
+  <button class="action" id="toggleSplit" title="Dividir pelo /">🔍</button>
   <button class="action" id="toggleProgression" title="Progressão numérica">#</button>
   <button class="action" id="toggleInline" title="Cifras dentro da letra">.</button>
-  <button class="action" id="toggleSplit" title="Dividir pelo /">🔍</button>
-  <button class="action" id="toggleAutoScroll" title="Rolagem automática — 3 minutos">▶</button>
-  <button class="action" id="toggleSimpleScroll"
-        title="Rolagem simples — sem repetir Coros">
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <path d="m7 6 5 5 5-5"/>
-    <path d="m7 13 5 5 5-5"/>
-  </svg>
-</button>
+
+  <button class="action" id="openSequence" title="Montar sequência de músicas">🎼</button>
   <button class="action" id="toggleKeyboard" title="Ativar/desativar tecladinhos">🎹</button>
   <button class="action" id="toggleViolao" title="Ativar modo violão">🎸</button>
   <button class="action" id="openRooms" title="Salas / Maestro" aria-label="Salas / Maestro">🌐</button>
@@ -4899,19 +4915,127 @@ let simpleScrollStartY = 0;
 let simpleScrollStartTime = 0;
 let simpleScrollDuration = 180000;
 
-// Tempo próprio da rolagem simples.
-const SIMPLE_SCROLL_TIME_KEY = 'harpa_simple_scroll_duration';
+// TEMPO INDIVIDUAL DA ROLAGEM SIMPLES
+const SIMPLE_SCROLL_TIME_KEY = 'harpa_simple_scroll_durations_v2';
 
-let simpleScrollBaseDuration = Math.max(
-  30,
-  Math.min(
-    900,
-    Number(localStorage.getItem(SIMPLE_SCROLL_TIME_KEY)) || 180
-  )
-);
+// Preferências temporárias: duram até fechar o aplicativo.
+const simpleScrollSessionDurations = new Map();
 
-let simpleScrollDraftDuration = simpleScrollBaseDuration;
+let simpleScrollCurrentSongKey = '';
+let simpleScrollBaseDuration = 180;
+let simpleScrollDraftDuration = 180;
 let simpleScrollSavePreference = true;
+
+function getSimpleScrollSongKey(song){
+
+  if(!song) return 'song:default';
+
+  const category = String(song.category || '').trim();
+
+  const isHarpa = [
+    'Harpa Cristã',
+    'Harpa Cristã 2',
+    'Harpa Cristã Pro'
+  ].includes(category);
+
+  if(isHarpa){
+
+    // Usa a versão H1 como identidade comum de H1, H2 e PRO.
+    const h1 = findArrangementSong(song, 'H1') || song;
+
+    const number = String(h1.number ?? song.number ?? '');
+
+    const title = String(h1.title ?? song.title ?? '')
+      .split(/[•·]/)[0]
+      .trim()
+      .toLocaleLowerCase('pt-BR');
+
+    const occurrence =
+      Number(h1._arrangementOccurrence ?? song._arrangementOccurrence) || 0;
+
+    return `harpa:${number}:${title}:${occurrence}`;
+  }
+
+  // Louvores e outras categorias são independentes.
+  return `song:${String(song.id ?? song.number ?? 'default')}`;
+}
+
+function getDefaultSimpleScrollDuration(song){
+
+  const category = String(song?.category || '').trim();
+
+  const isHarpa = [
+    'Harpa Cristã',
+    'Harpa Cristã 2',
+    'Harpa Cristã Pro'
+  ].includes(category);
+
+  if(isHarpa){
+
+    const hasChorus = Array.isArray(song.sections) &&
+      song.sections.some(section => isChorusSection(section));
+
+    return hasChorus ? 120 : 180;
+  }
+
+  return 180;
+}
+
+function getStoredSimpleScrollDurations(){
+
+  try{
+    const raw = localStorage.getItem(SIMPLE_SCROLL_TIME_KEY);
+    const parsed = raw ? JSON.parse(raw) : {};
+
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed)
+      ? parsed
+      : {};
+
+  }catch{
+    return {};
+  }
+}
+
+function loadSimpleScrollDurationForCurrentSong(){
+
+  const song = getCurrentSong();
+
+  const key = getSimpleScrollSongKey(song);
+
+  simpleScrollCurrentSongKey = key;
+
+  // Primeiro: ajuste temporário feito nesta sessão.
+  if(simpleScrollSessionDurations.has(key)){
+    return simpleScrollSessionDurations.get(key);
+  }
+
+  // Segundo: preferência salva permanentemente.
+  const stored = getStoredSimpleScrollDurations();
+  const saved = Number(stored[key]);
+
+  if(Number.isFinite(saved) && saved >= 30 && saved <= 900){
+    return saved;
+  }
+
+  // Terceiro: padrão automático da categoria e do Coro.
+  return getDefaultSimpleScrollDuration(song);
+}
+
+function saveSimpleScrollDurationForSong(key, duration){
+
+  const stored = getStoredSimpleScrollDurations();
+
+  stored[key] = duration;
+
+  try{
+    localStorage.setItem(
+      SIMPLE_SCROLL_TIME_KEY,
+      JSON.stringify(stored)
+    );
+  }catch(error){
+    console.warn('Não foi possível salvar o tempo da rolagem.', error);
+  }
+}
 let simpleScrollTargetY = 0;
 let simpleScrollFitScale = 1; // ajuste temporário: mínimo 50%
 let simpleScrollFitNoticeShown = false;
@@ -5566,6 +5690,9 @@ function formatarTempoRolagem(segundos){
 
 function abrirAjusteTempoRolagemSimples(){
 
+  // Carrega o tempo próprio da música aberta.
+  simpleScrollBaseDuration = loadSimpleScrollDurationForCurrentSong();
+
   simpleScrollDraftDuration = simpleScrollBaseDuration;
   simpleScrollSavePreference = true;
 
@@ -5683,13 +5810,22 @@ function confirmarTempoRolagemSimples(){
     stopSimpleScroll(true);
   }
 
+  const key = simpleScrollCurrentSongKey || getSimpleScrollSongKey(getCurrentSong());
+
   simpleScrollBaseDuration = simpleScrollDraftDuration;
 
+  // Sempre aplica o novo tempo durante esta sessão.
+  simpleScrollSessionDurations.set(
+    key,
+    simpleScrollBaseDuration
+  );
+
+  // Só grava permanentemente se a opção estiver marcada.
   if(simpleScrollSavePreference){
 
-    localStorage.setItem(
-      SIMPLE_SCROLL_TIME_KEY,
-      String(simpleScrollBaseDuration)
+    saveSimpleScrollDurationForSong(
+      key,
+      simpleScrollBaseDuration
     );
 
   }
@@ -5705,7 +5841,12 @@ function confirmarTempoRolagemSimples(){
 
 function sairModoVisualRolagemSimples(){
 
-  // Encerra somente o estado visual.
+  // Encerra a rolagem simples, se ainda estiver ativa.
+  if(simpleScrollRunning){
+    stopSimpleScroll(true, false);
+  }
+
+  // Encerra o estado visual.
   simpleScrollDisplayMode = false;
 
   clearTimeout(topbarFadeTimer);
@@ -5720,24 +5861,24 @@ function sairModoVisualRolagemSimples(){
     );
   }
 
-  // Recupera a aparência normal da página.
+  // Atualiza os controles e restaura a opacidade.
   updateSimpleScrollButton();
+
+  // Retorna ao início da música.
+  autoScrollTo(0);
 }
 
 function updateSimpleScrollButton(){
 
-  // Mantém os botões de meio semitom ocultos.
+  // Remove qualquer ocultação aplicada diretamente aos botões.
+  // A visibilidade passa a ser controlada exclusivamente pelo CSS.
   const transposeButtons = ['down', 'up'];
 
   transposeButtons.forEach(id => {
     const control = document.getElementById(id);
 
     if(control){
-      control.style.setProperty(
-        'display',
-        'none',
-        'important'
-      );
+      control.style.removeProperty('display');
     }
   });
 
@@ -5766,6 +5907,15 @@ function updateSimpleScrollButton(){
     ? 'Pausar rolagem simples'
     : 'Rolagem simples — sem repetir Coros';
 
+    // Oculta a rolagem avançada durante a rolagem simples.
+  const autoButton = document.getElementById('toggleAutoScroll');
+
+  if(autoButton){
+    autoButton.style.display =
+      (simpleScrollRunning || simpleScrollDisplayMode)
+        ? 'none'
+        : '';
+  }
   atualizarBotaoFecharRolagemSimples();
 }
 
@@ -5817,7 +5967,7 @@ function stopSimpleScroll(
 
   // Só aplica o recuo na parada manual.
   if(!preservarPosicao){
-    autoScrollTo(Math.max(0, previousY - 25));
+    autoScrollTo(Math.max(0, previousY - 0));
   }
 }
 
@@ -5925,6 +6075,55 @@ function applySimpleScrollFit(chorus){
   return simpleScrollFitScale;
 }
 
+/* =====================================================
+   TRANSPARÊNCIA POR POSIÇÃO — ROLAGEM SIMPLES
+   Detecta quando a primeira linha alcança a barra.
+   ===================================================== */
+
+function atualizarTransparenciaTopbarRolagemSimples(){
+
+  if(!simpleScrollRunning) return;
+
+  const topbar = document.querySelector('header.topbar');
+  const firstLine = document.querySelector('#song .music-line');
+
+  if(!topbar || !firstLine) return;
+
+  // Considera a letra e as cifras da primeira linha.
+  const elements = [
+    firstLine,
+    ...firstLine.querySelectorAll(
+      '.chord-label, .inline-chord, .aligned-line, .lyrics-inline'
+    )
+  ];
+
+  const positions = elements.map(element =>
+    element.getBoundingClientRect().top
+  ).filter(Number.isFinite);
+
+  if(!positions.length) return;
+
+  // Posição mais alta do conteúdo musical.
+  const contentTop = Math.min(...positions);
+
+  // Borda inferior real da barra superior.
+  const topbarBottom = topbar.getBoundingClientRect().bottom;
+
+  // Ainda não alcançou a barra.
+  if(contentTop > topbarBottom) return;
+
+  // Respeita a revelação temporária provocada pelo usuário.
+  if(topbar.classList.contains('topbar-parcial-rolagem')) return;
+
+  // Não precisa reaplicar a transparência.
+  if(topbar.classList.contains('topbar-fade-rolagem')) return;
+
+  clearTimeout(topbarFadeTimer);
+  topbarFadeTimer = 0;
+
+  topbar.classList.add('topbar-fade-rolagem');
+}
+
 function simpleScrollTick(now){
 
   if(!simpleScrollRunning) return;
@@ -5946,6 +6145,8 @@ function simpleScrollTick(now){
     (simpleScrollTargetY - simpleScrollStartY) * progress;
 
   autoScrollTo(y);
+  
+  atualizarTransparenciaTopbarRolagemSimples();
 
   if(progress >= 1){
 
@@ -5961,7 +6162,15 @@ function simpleScrollTick(now){
 
 
 function startSimpleScroll(){
-
+  
+  // Carrega o tempo específico da música atual.
+  simpleScrollBaseDuration = loadSimpleScrollDurationForCurrentSong();
+  
+  // Desativa automaticamente o modo dividir pelo /
+  // antes de iniciar a rolagem simples.
+  if(splitMode){
+    document.getElementById('toggleSplit')?.click();
+  }
   // Sai do modo avançado, caso esteja ativo.
   if(autoScrollRunning){
     cancelAutoScrollFrame();
@@ -6009,17 +6218,32 @@ function startSimpleScroll(){
     autoScrollTo(0);
   }
 
-  // Procura o próximo início de Coro.
-  const choruses = [
-    ...document.querySelectorAll('#song .stanza.chorus-section')
-  ];
+  // Identifica se a música pertence à categoria Louvor.
+const categoriaAtual = String(
+  getSongCategory(getCurrentSong()) || ''
+).trim().toLocaleLowerCase('pt-BR');
 
-  const nextChorus = choruses.find(section => {
-    const sectionY =
-      section.getBoundingClientRect().top + window.scrollY;
+const isLouvor =
+  categoriaAtual === 'louvor' ||
+  categoriaAtual === 'louvores';
 
-    return sectionY > startY + 2;
-  });
+// Louvores percorrem a música inteira, sem parar em Coros.
+const choruses = isLouvor
+  ? []
+  : [
+      ...document.querySelectorAll(
+        '#song .stanza.chorus-section'
+      )
+    ];
+
+const nextChorus = isLouvor
+  ? null
+  : choruses.find(section => {
+      const sectionY =
+        section.getBoundingClientRect().top + window.scrollY;
+
+      return sectionY > startY + 2;
+    });
   
   // Ajusta a escala para caber do início do próximo Coro até a última linha.
   if(nextChorus){
@@ -6035,7 +6259,7 @@ function startSimpleScroll(){
       );
     }else{
       mostrarAvisoAjusteRolagemSimples(
-        'Não foi necessário ajustar a fonte.'
+        '▶'
       );
     }
 
@@ -6080,14 +6304,6 @@ function startSimpleScroll(){
   simpleScrollDisplayMode = false;
 
   simpleScrollRunning = true;
-
-  // Só inicia os cinco segundos de transição na primeira ativação.
-  // Se a barra já estiver transparente, preserva esse estado na retomada.
-  const topbar = document.querySelector('header.topbar');
-
-  if(!topbar?.classList.contains('topbar-fade-rolagem')){
-    despertarTopbarRolagem(true);
-  }
 
   updateSimpleScrollButton();
 
