@@ -49,3 +49,328 @@
     }
   ]
 },
+
+/* =========================
+   131 — DE VALOR EM VALOR
+========================= */
+
+{
+  id:'131-harpa2',
+  number:'131',
+  title:'DE VALOR EM VALOR',
+  category:'Harpa Cristã 2',
+  sourceToneIndex:8,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=f1Xu1U_K3hk'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=v8ei4KUl4IA'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Só em Ti, meu Senhor eu desejo estar, / E também receber Tua luz;',anchors:[{pos:6,chord:'Ab'},{pos:26,chord:'Db'},{pos:46,chord:'Ab'},{pos:54,chord:'Bb'},{pos:62,chord:'Eb'}]},
+      {lyric:'De valor em valor só por Ti avançar, / Ó me traz junto a Ti, meu Jesus.',anchors:[{pos:5,chord:'Ab'},{pos:25,chord:'Db'},{pos:46,chord:'Ab'},{pos:57,chord:'Bb'},{pos:66,chord:'Eb'},{pos:68,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Eu desejo, ó Deus, em Jesus habitar;',anchors:[{pos:5,chord:'Eb'},{pos:25,chord:'Ab'}]},
+      {lyric:'Pois minh’alma suspira por Ti;',anchors:[{pos:9,chord:'Bb'},{pos:27,chord:'Eb'}]},
+      {lyric:'De valor em valor, e na fé aumentar,',anchors:[{pos:5,chord:'Ab'},{pos:24,chord:'Db'}]},
+      {lyric:'Para que vejam Cristo em mim.',anchors:[{pos:6,chord:'Ab'},{pos:16,chord:'Bb'},{pos:23,chord:'Eb'},{pos:26,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'O caminho, Senhor, faz-me mais conhecer, / Que me leva à santa Sião;',anchors:[{pos:4,chord:'Ab'},{pos:27,chord:'Db'},{pos:51,chord:'Ab'},{pos:58,chord:'Bb'},{pos:65,chord:'Eb'}]},
+      {lyric:'Por Teu grande favor, e com muito prazer / Entrarei na eternal mansão.',anchors:[{pos:9,chord:'Ab'},{pos:29,chord:'Db'},{pos:49,chord:'Ab'},{pos:57,chord:'Bb'},{pos:64,chord:'Eb'},{pos:67,chord:'Ab'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Tua mão, ó Senhor! Queira me proteger, / E dos males daqui me livrar;',anchors:[{pos:5,chord:'Ab'},{pos:26,chord:'Db'},{pos:47,chord:'Ab'},{pos:55,chord:'Bb'},{pos:66,chord:'Eb'}]},
+      {lyric:'Na manhã d’esplendor, eu também quero ser / Dos fiéis, que vão ressuscitar.',anchors:[{pos:3,chord:'Ab'},{pos:29,chord:'Db'},{pos:50,chord:'Ab'},{pos:64,chord:'Bb'},{pos:69,chord:'Eb'},{pos:72,chord:'Ab'}]}
+    ]
+    }
+  ]
+},
+
+/* =========================
+   416 — QUANDO O POVO SALVO ENTRAR
+========================= */
+
+{
+  id:'416',
+  number:'416',
+  title:'QUANDO O POVO SALVO ENTRAR',
+  category:'Harpa Cristã',
+  sourceToneIndex:7,
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Anjos aos milhares, no céu, verão / Quando o povo salvo entrar;',anchors:[{pos:6,chord:'G'},{pos:24,chord:'C'},{pos:31,chord:'G'},{pos:46,chord:'G'},{pos:60,chord:'D'}]},
+        {lyric:'Crentes coroados também serão, / Quando o povo salvo entrar.',anchors:[{pos:8,chord:'G'},{pos:21,chord:'C'},{pos:27,chord:'G'},{pos:43,chord:'D'},{pos:57,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Quando o povo salvo entrar,',anchors:[{pos:10,chord:'G'},{pos:24,chord:'D'}]},
+        {lyric:'Quando o povo salvo entrar;',anchors:[{pos:10,chord:'G'},{pos:24,chord:'D'}]},
+        {lyric:'Muito grande alegria no céu haverá,',anchors:[{pos:7,chord:'G'},{pos:21,chord:'C'},{pos:32,chord:'Am'}]},
+        {lyric:'Quando o povo salvo entrar.',anchors:[{pos:10,chord:'D'},{pos:24,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Os remidos lá hão de se encontrar, / Quando o povo salvo entrar;',anchors:[{pos:6,chord:'G'},{pos:24,chord:'C'},{pos:30,chord:'G'},{pos:46,chord:'G'},{pos:60,chord:'D'}]},
+        {lyric:'Vestes brancas todos hão de trajar, / Quando o povo salvo entrar.',anchors:[{pos:8,chord:'G'},{pos:26,chord:'C'},{pos:32,chord:'G'},{pos:48,chord:'D'},{pos:62,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Todos vencedores, lá hão de estar, / Quando o povo salvo entrar;',anchors:[{pos:6,chord:'G'},{pos:22,chord:'C'},{pos:30,chord:'G'},{pos:47,chord:'G'},{pos:60,chord:'D'}]},
+        {lyric:'A tribulação não terá lugar, / Quando o povo salvo entrar.',anchors:[{pos:5,chord:'G'},{pos:20,chord:'C'},{pos:25,chord:'G'},{pos:41,chord:'D'},{pos:54,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'O “Cordeiro morto”, (que vivo está) / Quando o povo salvo entrar;',anchors:[{pos:7,chord:'G'},{pos:25,chord:'C'},{pos:32,chord:'G'},{pos:48,chord:'G'},{pos:61,chord:'D'}]},
+        {lyric:'Para sempre em glória dominará, / Quando o povo salvo entrar.',anchors:[{pos:6,chord:'G'},{pos:25,chord:'C'},{pos:29,chord:'G'},{pos:44,chord:'D'},{pos:57,chord:'G'}]}
+      ]
+    }
+  ]
+},
+
+/* =========================
+   449 — À BEIRA DA ESTRADA
+========================= */
+
+{
+  id:'449',
+  number:'449',
+  title:'À BEIRA DA ESTRADA',
+  category:'Harpa Cristã',
+  sourceToneIndex:5,
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'À beira da estrada estão / Muitos que esperam a salvação;',anchors:[{pos:0,chord:'F'},{pos:28,chord:'Bb'},{pos:41,chord:'F'},{pos:49,chord:'C'}]},
+        {lyric:'Podem tais almas sem Deus perecer, / Ou estás pronto para as socorrer?',anchors:[{pos:1,chord:'F'},{pos:37,chord:'Bb'},{pos:47,chord:'F'},{pos:58,chord:'C'},{pos:67,chord:'F'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Quem hoje dirá: “Eis-me aqui, Senhor,',anchors:[{pos:5,chord:'Bb'},{pos:26,chord:'F'}]},
+        {lyric:'Eu quero aos perdidos falar do amor,',anchors:[{pos:5,chord:'C'},{pos:25,chord:'F'}]},
+        {lyric:'A quantos na senda da vida achar,',anchors:[{pos:3,chord:'Bb'},{pos:23,chord:'F'}]},
+        {lyric:'De Cristo eu irei falar',anchors:[{pos:4,chord:'C'},{pos:21,chord:'F'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'À beira da estrada estão / Muitos que buscam do céu o pão;',anchors:[{pos:0,chord:'F'},{pos:28,chord:'Bb'},{pos:39,chord:'F'},{pos:49,chord:'C'}]},
+        {lyric:'Para os famintos, oh! quem falará / Do Evangelho que lhes saciará?',anchors:[{pos:1,chord:'F'},{pos:36,chord:'Bb'},{pos:44,chord:'F'},{pos:55,chord:'C'},{pos:63,chord:'F'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Pelo caminho em que vais, / Existem enfermos espirituais;',anchors:[{pos:1,chord:'F'},{pos:28,chord:'Bb'},{pos:39,chord:'F'},{pos:47,chord:'C'}]},
+        {lyric:'Qual o bom samaritano, farás, / Ou qual escriba, além passarás?',anchors:[{pos:2,chord:'F'},{pos:32,chord:'Bb'},{pos:43,chord:'F'},{pos:51,chord:'C'},{pos:60,chord:'F'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Quando a jornada terminar / E o fim da estrada se aproximar,',anchors:[{pos:2,chord:'F'},{pos:30,chord:'Bb'},{pos:43,chord:'F'},{pos:52,chord:'C'}]},
+        {lyric:'Conhecerás muitos na multidão, / Que receberam, de Deus, salvação.',anchors:[{pos:1,chord:'F'},{pos:34,chord:'Bb'},{pos:42,chord:'F'},{pos:52,chord:'C'},{pos:64,chord:'F'}]}
+      ]
+    }
+  ]
+},
+
+/* =========================
+   476 — O CEGO DE JERICÓ
+========================= */
+
+{
+  id:'476',
+  number:'476',
+  title:'O CEGO DE JERICÓ',
+  category:'Harpa Cristã',
+  sourceToneIndex:7,
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Enquanto para Jericó / O bom Jesus passava,',anchors:[{pos:9,chord:'G'},{pos:19,chord:'D'},{pos:32,chord:'D'},{pos:41,chord:'G'}]},
+        {lyric:'Um cego, filho de Jacó, / Sem se cansar clamava:',anchors:[{pos:9,chord:'G'},{pos:21,chord:'C'},{pos:37,chord:'D'},{pos:46,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'“Jesus, ó Filho de Davi,',anchors:[{pos:11,chord:'G'},{pos:21,chord:'D'}]},
+        {lyric:'Tem compaixão de mim, Senhor!”',anchors:[{pos:11,chord:'D'},{pos:26,chord:'G'}]},
+        {lyric:'“Jesus, ó Filho de Davi,',anchors:[{pos:11,chord:'G'},{pos:21,chord:'C'}]},
+        {lyric:'Atende ao meu clamor!”',anchors:[{pos:11,chord:'D'},{pos:21,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'A multidão vendo-o clamar, / - “Sê quieto”, lhe dizia;',anchors:[{pos:8,chord:'G'},{pos:23,chord:'D'},{pos:45,chord:'D'},{pos:52,chord:'G'}]},
+        {lyric:'Mas ele sem a escutar, / Mais forte repetia.',anchors:[{pos:9,chord:'G'},{pos:19,chord:'C'},{pos:37,chord:'D'},{pos:42,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Jesus então mandou chamar / O cego que gritava,',anchors:[{pos:9,chord:'G'},{pos:23,chord:'D'},{pos:36,chord:'D'},{pos:45,chord:'G'}]},
+        {lyric:'Que veio logo, sem tardar, / Mas “inda assim clamava”',anchors:[{pos:10,chord:'G'},{pos:23,chord:'C'},{pos:42,chord:'D'},{pos:50,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'Jesus pergunta com prazer: / “Que queres que te faça?',anchors:[{pos:10,chord:'G'},{pos:23,chord:'D'},{pos:42,chord:'D'},{pos:50,chord:'G'}]},
+        {lyric:'“Jesus, eu quero hoje ver, / Por Teu poder e graça”.',anchors:[{pos:12,chord:'G'},{pos:23,chord:'C'},{pos:40,chord:'D'},{pos:49,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro final',
+      lines:[
+        {lyric:'Então Jesus lhe respondeu:',anchors:[{pos:9,chord:'G'},{pos:24,chord:'D'}]},
+        {lyric:'“Vai, a tua fé já te salvou”.',anchors:[{pos:13,chord:'D'},{pos:25,chord:'G'}]},
+        {lyric:'E logo viu, o Bartimeu,',anchors:[{pos:8,chord:'G'},{pos:20,chord:'C'}]},
+        {lyric:'E ao bom Jesus louvou!',anchors:[{pos:12,chord:'D'},{pos:21,chord:'G'}]}
+      ]
+    }
+  ]
+},
+
+/* =========================
+   416 — QUANDO O POVO SALVO ENTRAR
+========================= */
+
+{
+  id:'416',
+  number:'416',
+  title:'QUANDO O POVO SALVO ENTRAR',
+  category:'Harpa Cristã',
+  sourceToneIndex:7,
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+        {lyric:'Anjos aos milhares, no céu, verão / Quando o povo salvo entrar;',anchors:[{pos:6,chord:'G'},{pos:24,chord:'C'},{pos:31,chord:'G'},{pos:46,chord:'G'},{pos:60,chord:'D'}]},
+        {lyric:'Crentes coroados também serão, / Quando o povo salvo entrar.',anchors:[{pos:8,chord:'G'},{pos:21,chord:'C'},{pos:27,chord:'G'},{pos:43,chord:'D'},{pos:57,chord:'G'}]}
+      ]
+    },
+    {
+      label:'Coro',
+      lines:[
+        {lyric:'Quando o povo salvo entrar,',anchors:[{pos:10,chord:'G'},{pos:24,chord:'D'}]},
+        {lyric:'Quando o povo salvo entrar;',anchors:[{pos:10,chord:'G'},{pos:24,chord:'D'}]},
+        {lyric:'Muito grande alegria no céu haverá,',anchors:[{pos:7,chord:'G'},{pos:21,chord:'C'},{pos:32,chord:'Am'}]},
+        {lyric:'Quando o povo salvo entrar.',anchors:[{pos:10,chord:'D'},{pos:24,chord:'G'}]}
+      ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+        {lyric:'Os remidos lá hão de se encontrar, / Quando o povo salvo entrar;',anchors:[{pos:6,chord:'G'},{pos:24,chord:'C'},{pos:30,chord:'G'},{pos:46,chord:'G'},{pos:60,chord:'D'}]},
+        {lyric:'Vestes brancas todos hão de trajar, / Quando o povo salvo entrar.',anchors:[{pos:8,chord:'G'},{pos:26,chord:'C'},{pos:32,chord:'G'},{pos:48,chord:'D'},{pos:62,chord:'G'}]}
+      ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+        {lyric:'Todos vencedores, lá hão de estar, / Quando o povo salvo entrar;',anchors:[{pos:6,chord:'G'},{pos:22,chord:'C'},{pos:30,chord:'G'},{pos:47,chord:'G'},{pos:60,chord:'D'}]},
+        {lyric:'A tribulação não terá lugar, / Quando o povo salvo entrar.',anchors:[{pos:5,chord:'G'},{pos:20,chord:'C'},{pos:25,chord:'G'},{pos:41,chord:'D'},{pos:54,chord:'G'}]}
+      ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+        {lyric:'O “Cordeiro morto”, (que vivo está) / Quando o povo salvo entrar;',anchors:[{pos:7,chord:'G'},{pos:25,chord:'C'},{pos:32,chord:'G'},{pos:48,chord:'G'},{pos:61,chord:'D'}]},
+        {lyric:'Para sempre em glória dominará, / Quando o povo salvo entrar.',anchors:[{pos:6,chord:'G'},{pos:25,chord:'C'},{pos:29,chord:'G'},{pos:44,chord:'D'},{pos:57,chord:'G'}]}
+      ]
+    }
+  ]
+},
+
+/* =========================
+   449 — À BEIRA DA ESTRADA
+========================= */
+
+{
+  id:'449',
+  number:'449',
+  title:'À BEIRA DA ESTRADA',
+  category:'Harpa Cristã',
+  sourceToneIndex:5,
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'À beira da estrada estão / Muitos que esperam a salvação;',anchors:[{pos:0,chord:'F'},{pos:28,chord:'Bb'},{pos:41,chord:'F'},{pos:49,chord:'C'}]},
+      {lyric:'Podem tais almas sem Deus perecer, / Ou estás pronto para as socorrer?',anchors:[{pos:1,chord:'F'},{pos:37,chord:'Bb'},{pos:47,chord:'F'},{pos:58,chord:'C'},{pos:67,chord:'F'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Quem hoje dirá: “Eis-me aqui, Senhor,',anchors:[{pos:5,chord:'Bb'},{pos:26,chord:'F'}]},
+      {lyric:'Eu quero aos perdidos falar do amor,',anchors:[{pos:5,chord:'C'},{pos:25,chord:'F'}]},
+      {lyric:'A quantos na senda da vida achar,',anchors:[{pos:3,chord:'Bb'},{pos:23,chord:'F'}]},
+      {lyric:'De Cristo eu irei falar',anchors:[{pos:4,chord:'C'},{pos:21,chord:'F'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'À beira da estrada estão / Muitos que buscam do céu o pão;',anchors:[{pos:0,chord:'F'},{pos:28,chord:'Bb'},{pos:39,chord:'F'},{pos:49,chord:'C'}]},
+      {lyric:'Para os famintos, oh! quem falará / Do Evangelho que lhes saciará?',anchors:[{pos:1,chord:'F'},{pos:36,chord:'Bb'},{pos:44,chord:'F'},{pos:55,chord:'C'},{pos:63,chord:'F'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Pelo caminho em que vais, / Existem enfermos espirituais;',anchors:[{pos:1,chord:'F'},{pos:28,chord:'Bb'},{pos:39,chord:'F'},{pos:47,chord:'C'}]},
+      {lyric:'Qual o bom samaritano, farás, / Ou qual escriba, além passarás?',anchors:[{pos:2,chord:'F'},{pos:32,chord:'Bb'},{pos:43,chord:'F'},{pos:51,chord:'C'},{pos:60,chord:'F'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Quando a jornada terminar / E o fim da estrada se aproximar,',anchors:[{pos:2,chord:'F'},{pos:30,chord:'Bb'},{pos:43,chord:'F'},{pos:52,chord:'C'}]},
+      {lyric:'Conhecerás muitos na multidão, / Que receberam, de Deus, salvação.',anchors:[{pos:1,chord:'F'},{pos:34,chord:'Bb'},{pos:42,chord:'F'},{pos:52,chord:'C'},{pos:64,chord:'F'}]}
+    ]
+    }
+  ]
+},

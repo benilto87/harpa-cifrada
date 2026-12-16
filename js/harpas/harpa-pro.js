@@ -1116,8 +1116,8 @@ window.HARPA_SONGS_PRO = [
 ========================= */
 
 {
-  id:'60-prov',
-  number:'60',
+  id:'060-prov',
+  number:'060',
   title:'EXULTAÇÃO DO CRENTE',
   category:'Harpa Cristã Provisória',
   sourceToneIndex:5,
@@ -1525,14 +1525,14 @@ window.HARPA_SONGS_PRO = [
 }
 ,
 /* =========================
-   83 — NÃO POSSO EXPLICAR
+   083 — NÃO POSSO EXPLICAR
 ========================= */
 
 {
-  id:'83',
-  number:'83',
+  id:'083-prov',
+  number:'083',
   title:'NÃO POSSO EXPLICAR',
-  category:'Harpa Cristã',
+  category:'Harpa Cristã Provisória',
   sourceToneIndex:9,
   maisTocada:true,
   youtubeUrls:[
@@ -2863,6 +2863,67 @@ window.HARPA_SONGS_PRO = [
   ]
 }
 ,
+/* =========================
+   131 — DE VALOR EM VALOR
+========================= */
+
+{
+  id:'131-prov',
+  number:'131',
+  title:'DE VALOR EM VALOR',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:7,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=f1Xu1U_K3hk'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=v8ei4KUl4IA'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Só em Ti, meu Senhor eu desejo estar,',anchors:[{pos:6,chord:'G'},{pos:26,chord:'C'}]},
+      {lyric:'E também receber Tua luz;',anchors:[{pos:5,chord:'G'},{pos:14,chord:'A'},{pos:21,chord:'D'}]},
+      {lyric:'De valor em valor só por Ti avançar,',anchors:[{pos:5,chord:'G'},{pos:25,chord:'C'}]},
+      {lyric:'Ó me traz junto a Ti, meu Jesus.',anchors:[{pos:6,chord:'G'},{pos:18,chord:'A'},{pos:26,chord:'D'},{pos:29,chord:'G'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Eu desejo, ó Deus, em Jesus habitar;',anchors:[{pos:5,chord:'D'},{pos:25,chord:'G'}]},
+      {lyric:'Pois minh’alma suspira por Ti;',anchors:[{pos:8,chord:'A'},{pos:26,chord:'D'}]},
+      {lyric:'De valor em valor, e na fé aumentar,',anchors:[{pos:5,chord:'G'},{pos:23,chord:'C'}]},
+      {lyric:'Para que vejam Cristo em mim.',anchors:[{pos:6,chord:'G'},{pos:16,chord:'A'},{pos:23,chord:'D'},{pos:26,chord:'G'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'O caminho, Senhor, faz-me mais conhecer,',anchors:[{pos:4,chord:'G'},{pos:27,chord:'C'}]},
+      {lyric:'Que me leva à santa Sião;',anchors:[{pos:7,chord:'G'},{pos:14,chord:'A'},{pos:22,chord:'D'}]},
+      {lyric:'Por Teu grande favor, e com muito prazer',anchors:[{pos:9,chord:'G'},{pos:29,chord:'C'}]},
+      {lyric:'Entrarei na eternal mansão.',anchors:[{pos:5,chord:'G'},{pos:13,chord:'A'},{pos:21,chord:'D'},{pos:24,chord:'G'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Tua mão, ó Senhor! Queira me proteger,',anchors:[{pos:5,chord:'G'},{pos:26,chord:'C'}]},
+      {lyric:'E dos males daqui me livrar;',anchors:[{pos:6,chord:'G'},{pos:14,chord:'A'},{pos:24,chord:'D'}]},
+      {lyric:'Na manhã d’esplendor, eu também quero ser',anchors:[{pos:3,chord:'G'},{pos:29,chord:'C'}]},
+      {lyric:'Dos fiéis, que vão ressuscitar.',anchors:[{pos:6,chord:'G'},{pos:19,chord:'A'},{pos:24,chord:'D'},{pos:28,chord:'G'}]}
+    ]
+    }
+  ]
+},
 /* =========================
    141 — GUIA-ME SEMPRE, MEU SENHOR
 ========================= */
@@ -5833,6 +5894,76 @@ window.HARPA_SONGS_PRO = [
   ]
 },
 /* =========================
+   323 — LEVANTAI VOSSOS OLHOS
+========================= */
+
+{
+  id:'323-prov',
+  number:'323',
+  title:'LEVANTAI VOSSOS OLHOS',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:9,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=VI51JlwlUpk'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=nw5pqdXRgjg'
+    }
+  ],
+  
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Levantai os vossos olhos para cima,',anchors:[{pos:5,chord:'A'}]},
+      {lyric:'Ó remidos do Senhor Jesus!',anchors:[{pos:5,chord:'E'}]},
+      {lyric:'A figueira mostra que se aproxima',anchors:[{pos:4,chord:'A'},{pos:29,chord:'D'}]},
+      {lyric:'O verão: Brotos já produz!',anchors:[{pos:4,chord:'E'},{pos:23,chord:'A'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Levantai, levantai!',anchors:[{pos:5,chord:'D'},{pos:15,chord:'A'}]},
+      {lyric:'Vossos olhos para o céu donde Jesus virá;',anchors:[{pos:7,chord:'E'},{pos:33,chord:'E'}]},
+      {lyric:'Levantai, levantai!',anchors:[{pos:5,chord:'D'},{pos:15,chord:'A'}]},
+      {lyric:'A redenção breve se fará.',anchors:[{pos:7,chord:'Gbm'},{pos:18,chord:'E'},{pos:22,chord:'A'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Muitos dizem que Jesus está tardando,',anchors:[{pos:7,chord:'A'}]},
+      {lyric:'Para vir buscar o povo Seu;',anchors:[{pos:6,chord:'E'}]},
+      {lyric:'Qual nos dias de Noé, estão pecando,',anchors:[{pos:9,chord:'A'},{pos:30,chord:'D'}]},
+      {lyric:'Sem temer o bondoso Deus.',anchors:[{pos:7,chord:'E'},{pos:21,chord:'A'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Muitos, como Faraó, estão dizendo:',anchors:[{pos:8,chord:'A'}]},
+      {lyric:'“Quem é o Senhor p’ra lhe ouvir?”',anchors:[{pos:8,chord:'E'}]},
+      {lyric:'E também o coração endurecendo:',anchors:[{pos:5,chord:'A'},{pos:25,chord:'D'}]},
+      {lyric:'Mas as pragas estão p’ra vir.',anchors:[{pos:8,chord:'E'},{pos:25,chord:'A'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Ser arrebatado, eu, p’ro céu, quem dera!',anchors:[{pos:5,chord:'A'}]},
+      {lyric:'Pois a Igreja Cristo levará.',anchors:[{pos:9,chord:'E'}]},
+      {lyric:'A figueira está em flor, é primavera,',anchors:[{pos:5,chord:'A'},{pos:32,chord:'D'}]},
+      {lyric:'Levantai os vossos olhos já.',anchors:[{pos:6,chord:'E'},{pos:24,chord:'A'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    328 — O PÃO DA VIDA
 ========================= */
 
@@ -5998,6 +6129,59 @@ window.HARPA_SONGS_PRO = [
 }
 ,
 /* =========================
+   347 — VEM A CRISTO
+========================= */
+
+{
+  id:'347-prov',
+  number:'347',
+  title:'VEM A CRISTO',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:5,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=KzewYUEJAu8'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=5E-Rp-Fo9Lo'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Vem a Cristo, vem agora, / Vem assim como estás;',anchors:[{pos:7,chord:'F'},{pos:34,chord:'F'},{pos:45,chord:'C'}]},
+      {lyric:'De Deus, sem demora, / O perdão obterás.',anchors:[{pos:4,chord:'C'},{pos:16,chord:'F'},{pos:29,chord:'Bb'},{pos:33,chord:'C'},{pos:37,chord:'F'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Crê e firma tua confiança / Na Sua morte por ti;',anchors:[{pos:7,chord:'F'},{pos:36,chord:'F'},{pos:45,chord:'C'}]},
+      {lyric:'Pois gozo alcança, / Todo que faz assim.',anchors:[{pos:6,chord:'C'},{pos:12,chord:'F'},{pos:26,chord:'Bb'},{pos:31,chord:'C'},{pos:37,chord:'F'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Vem a Cristo, não temendo, / Pensa no Seu amor;',anchors:[{pos:7,chord:'F'},{pos:36,chord:'F'},{pos:44,chord:'C'}]},
+      {lyric:'Vem logo, mas crendo, / Pois te chama o Senhor.',anchors:[{pos:4,chord:'C'},{pos:15,chord:'F'},{pos:33,chord:'Bb'},{pos:36,chord:'C'},{pos:44,chord:'F'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Ele anela redimir-te, / Quer livrar-te do mal;',anchors:[{pos:6,chord:'F'},{pos:33,chord:'F'},{pos:43,chord:'C'}]},
+      {lyric:'As portas abrir-te, / Do prazer divinal.',anchors:[{pos:4,chord:'C'},{pos:12,chord:'F'},{pos:28,chord:'Bb'},{pos:32,chord:'C'},{pos:37,chord:'F'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    350 — A HISTÓRIA DA CRUZ
 ========================= */
 
@@ -6112,6 +6296,68 @@ window.HARPA_SONGS_PRO = [
   ]
 }
 ,
+/* =========================
+   358 — SENHOR, MANDA TEU PODER
+========================= */
+
+{
+  id:'358-prov',
+  number:'358',
+  title:'SENHOR, MANDA TEU PODER',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:5,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=HviA_Sn4jdk'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=K_PrQuQepCM'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Os fiéis oravam unidos / Num cenác’lo ao Senhor,',anchors:[{pos:5,chord:'F'},{pos:32,chord:'C'},{pos:45,chord:'F'}]},
+      {lyric:'Quando foi do céu descido / O real Consolador!',anchors:[{pos:8,chord:'F'},{pos:32,chord:'C'},{pos:43,chord:'F'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Senhor, manda já o Teu poder.',anchors:[{pos:1,chord:'F'}]},
+      {lyric:'Senhor, manda já o Teu poder.',anchors:[{pos:1,chord:'C'},{pos:15,chord:'F'}]},
+      {lyric:'Senhor, manda já o Teu poder,',anchors:[{pos:1,chord:'F'}]},
+      {lyric:'E batiza cada um!',anchors:[{pos:4,chord:'C'},{pos:14,chord:'F'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Qual um vento veemente, / O poder a casa encheu;',anchors:[{pos:9,chord:'F'},{pos:31,chord:'C'},{pos:45,chord:'F'}]},
+      {lyric:'Línguas vieram sobre os crentes, / Mas de fogo, lá do céu!',anchors:[{pos:9,chord:'F'},{pos:42,chord:'C'},{pos:55,chord:'F'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Noutras línguas, sim, falaram, / Como Cristo concedeu;',anchors:[{pos:8,chord:'F'},{pos:39,chord:'C'},{pos:51,chord:'F'}]},
+      {lyric:'Do Espírito transbordaram, / Exaltando o Rei do céu!',anchors:[{pos:6,chord:'F'},{pos:34,chord:'C'},{pos:49,chord:'F'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'O poder foi prometido / Para os servos do Senhor:',anchors:[{pos:5,chord:'F'},{pos:33,chord:'C'},{pos:45,chord:'F'}]},
+      {lyric:'É p’ra todos concedido, / Se o pedirem com fervor!',anchors:[{pos:7,chord:'F'},{pos:33,chord:'C'},{pos:47,chord:'F'}]}
+    ]
+    }
+  ]
+},
 /* =========================
    370 — GRATO A TI
 ========================= */
@@ -6890,6 +7136,80 @@ window.HARPA_SONGS_PRO = [
 }
 ,
 /* =========================
+   416 — QUANDO O POVO SALVO ENTRAR
+========================= */
+
+{
+  id:'416-prov',
+  number:'416',
+  title:'QUANDO O POVO SALVO ENTRAR',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:7,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=0BjL9U3-l3Q'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=DW4-Ae1oAVc'
+    },
+    {
+      label:'Ouvir no YouTube — opção 3',
+      url:'https://www.youtube.com/watch?v=APDPDzAwwmU'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Anjos aos milhares, no céu, verão',anchors:[{pos:6,chord:'G'},{pos:24,chord:'C'},{pos:31,chord:'G'}]},
+      {lyric:'Quando o povo salvo entrar;',anchors:[{pos:10,chord:'G'},{pos:23,chord:'D'}]},
+      {lyric:'Crentes coroados também serão,',anchors:[{pos:8,chord:'G'},{pos:21,chord:'C'},{pos:27,chord:'G'}]},
+      {lyric:'Quando o povo salvo entrar.',anchors:[{pos:10,chord:'D'},{pos:23,chord:'G'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Quando o povo salvo entrar,',anchors:[{pos:10,chord:'G'},{pos:24,chord:'D'}]},
+      {lyric:'Quando o povo salvo entrar;',anchors:[{pos:10,chord:'G'},{pos:24,chord:'D'}]},
+      {lyric:'Muito grande alegria no céu haverá,',anchors:[{pos:7,chord:'G'},{pos:21,chord:'C'},{pos:32,chord:'Am'}]},
+      {lyric:'Quando o povo salvo entrar.',anchors:[{pos:10,chord:'D'},{pos:24,chord:'G'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Os remidos lá hão de se encontrar,',anchors:[{pos:6,chord:'G'},{pos:23,chord:'C'},{pos:30,chord:'G'}]},
+      {lyric:'Quando o povo salvo entrar;',anchors:[{pos:9,chord:'G'},{pos:23,chord:'D'}]},
+      {lyric:'Vestes brancas todos hão de trajar,',anchors:[{pos:8,chord:'G'},{pos:26,chord:'C'},{pos:32,chord:'G'}]},
+      {lyric:'Quando o povo salvo entrar.',anchors:[{pos:10,chord:'D'},{pos:23,chord:'G'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Todos vencedores, lá hão de estar,',anchors:[{pos:6,chord:'G'},{pos:22,chord:'C'},{pos:30,chord:'G'}]},
+      {lyric:'Quando o povo salvo entrar;',anchors:[{pos:10,chord:'G'},{pos:23,chord:'D'}]},
+      {lyric:'A tribulação não terá lugar,',anchors:[{pos:5,chord:'G'},{pos:19,chord:'C'},{pos:25,chord:'G'}]},
+      {lyric:'Quando o povo salvo entrar.',anchors:[{pos:10,chord:'D'},{pos:23,chord:'G'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'O “Cordeiro morto”, (que vivo está)',anchors:[{pos:7,chord:'G'},{pos:25,chord:'C'},{pos:33,chord:'G'}]},
+      {lyric:'Quando o povo salvo entrar;',anchors:[{pos:10,chord:'G'},{pos:23,chord:'D'}]},
+      {lyric:'Para sempre em glória dominará,',anchors:[{pos:6,chord:'G'},{pos:25,chord:'C'},{pos:29,chord:'G'}]},
+      {lyric:'Quando o povo salvo entrar.',anchors:[{pos:10,chord:'D'},{pos:23,chord:'G'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    418 — SOU UM SOLDADO
 ========================= */
 
@@ -7443,6 +7763,77 @@ window.HARPA_SONGS_PRO = [
 }
 ,
 /* =========================
+   449 — À BEIRA DA ESTRADA
+========================= */
+
+{
+  id:'449',
+  number:'449',
+  title:'À BEIRA DA ESTRADA',
+  category:'Harpa Cristã',
+  sourceToneIndex:5,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=S-_-lJnaimM'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=njlE5_ytr04'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=Jls-3GBTyVw'
+    }	
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'À beira da estrada estão / Muitos que esperam a salvação;',anchors:[{pos:0,chord:'F'},{pos:28,chord:'Bb'},{pos:42,chord:'F'},{pos:50,chord:'C'}]},
+      {lyric:'Podem tais almas sem Deus perecer,',anchors:[{pos:1,chord:'F'}]},
+      {lyric:'Ou estás pronto para as socorrer?',anchors:[{pos:0,chord:'Bb'},{pos:10,chord:'F'},{pos:21,chord:'C'},{pos:30,chord:'F'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Quem hoje dirá: “Eis-me aqui, Senhor,',anchors:[{pos:5,chord:'Bb'},{pos:26,chord:'F'}]},
+      {lyric:'Eu quero aos perdidos falar do amor,',anchors:[{pos:5,chord:'C'},{pos:25,chord:'F'}]},
+      {lyric:'A quantos na senda da vida achar,',anchors:[{pos:3,chord:'Bb'},{pos:23,chord:'F'}]},
+      {lyric:'De Cristo eu irei falar',anchors:[{pos:4,chord:'C'},{pos:21,chord:'F'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'À beira da estrada estão / Muitos que buscam do céu o pão;',anchors:[{pos:0,chord:'F'},{pos:28,chord:'Bb'},{pos:40,chord:'F'},{pos:50,chord:'C'}]},
+      {lyric:'Para os famintos, oh! quem falará',anchors:[{pos:1,chord:'F'}]},
+      {lyric:'Do Evangelho que lhes saciará?',anchors:[{pos:0,chord:'Bb'},{pos:7,chord:'F'},{pos:18,chord:'C'},{pos:27,chord:'F'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Pelo caminho em que vais, / Existem enfermos espirituais;',anchors:[{pos:1,chord:'F'},{pos:28,chord:'Bb'},{pos:40,chord:'F'},{pos:48,chord:'C'}]},
+      {lyric:'Qual o bom samaritano, farás,',anchors:[{pos:1,chord:'F'}]},
+      {lyric:'Ou qual escriba, além passarás?',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:19,chord:'C'},{pos:28,chord:'F'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Quando a jornada terminar',anchors:[{pos:2,chord:'F'}]},
+      {lyric:'E o fim da estrada se aproximar,',anchors:[{pos:0,chord:'Bb'},{pos:15,chord:'F'},{pos:24,chord:'C'}]},
+      {lyric:'Conhecerás muitos na multidão,',anchors:[{pos:1,chord:'F'}]},
+      {lyric:'Que receberam, de Deus, salvação.',anchors:[{pos:1,chord:'Bb'},{pos:9,chord:'F'},{pos:19,chord:'C'},{pos:30,chord:'F'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    456 — A FONTE TRANSBORDANTE
 ========================= */
 
@@ -7846,6 +8237,78 @@ window.HARPA_SONGS_PRO = [
       {lyric:'Não mais vivo, mais vive em mim Jesus;',anchors:[{pos:8,chord:'A'},{pos:29,chord:'D'}]},
       {lyric:'Sua graça é bastante para mim,',anchors:[{pos:5,chord:'D'},{pos:21,chord:'A'}]},
       {lyric:'Não terá no céu, mais fim!',anchors:[{pos:6,chord:'A'},{pos:13,chord:'E'},{pos:22,chord:'A'}]}
+    ]
+    }
+  ]
+},
+/* =========================
+   476 — O CEGO DE JERICÓ
+========================= */
+
+{
+  id:'476-prov',
+  number:'476',
+  title:'O CEGO DE JERICÓ',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:7,
+  maisTocada:true,
+  skipChorusAfterLastVerse:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=qNC37gliCY8'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=yLGrepgJeqc'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Enquanto para Jericó / O bom Jesus passava,',anchors:[{pos:9,chord:'G'},{pos:19,chord:'D'},{pos:32,chord:'D'},{pos:41,chord:'G'}]},
+      {lyric:'Um cego, filho de Jacó, / Sem se cansar clamava:',anchors:[{pos:9,chord:'G'},{pos:21,chord:'C'},{pos:37,chord:'D'},{pos:46,chord:'G'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'“Jesus, ó Filho de Davi,',anchors:[{pos:11,chord:'G'},{pos:21,chord:'D'}]},
+      {lyric:'Tem compaixão de mim, Senhor!”',anchors:[{pos:11,chord:'D'},{pos:26,chord:'G'}]},
+      {lyric:'“Jesus, ó Filho de Davi,',anchors:[{pos:11,chord:'G'},{pos:21,chord:'C'}]},
+      {lyric:'Atende ao meu clamor!”',anchors:[{pos:11,chord:'D'},{pos:22,chord:'G'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'A multidão vendo-o clamar, / - “Sê quieto”, lhe dizia;',anchors:[{pos:8,chord:'G'},{pos:23,chord:'D'},{pos:45,chord:'D'},{pos:51,chord:'G'}]},
+      {lyric:'Mas ele sem a escutar, / Mais forte repetia.',anchors:[{pos:9,chord:'G'},{pos:19,chord:'C'},{pos:36,chord:'D'},{pos:42,chord:'G'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Jesus então mandou chamar / O cego que gritava,',anchors:[{pos:9,chord:'G'},{pos:23,chord:'D'},{pos:36,chord:'D'},{pos:45,chord:'G'}]},
+      {lyric:'Que veio logo, sem tardar, / Mas “inda assim clamava”',anchors:[{pos:10,chord:'G'},{pos:23,chord:'C'},{pos:41,chord:'D'},{pos:50,chord:'G'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Jesus pergunta com prazer: / “Que queres que te faça?',anchors:[{pos:10,chord:'G'},{pos:23,chord:'D'},{pos:42,chord:'D'},{pos:50,chord:'G'}]},
+      {lyric:'“Jesus, eu quero hoje ver, / Por Teu poder e graça”.',anchors:[{pos:12,chord:'G'},{pos:23,chord:'C'},{pos:39,chord:'D'},{pos:49,chord:'G'}]}
+    ]
+    },
+    {
+      label:'Coro final',
+      lines:[
+      {lyric:'Então Jesus lhe respondeu:',anchors:[{pos:9,chord:'G'},{pos:23,chord:'D'}]},
+      {lyric:'“Vai, a tua fé já te salvou”.',anchors:[{pos:12,chord:'D'},{pos:25,chord:'G'}]},
+      {lyric:'E logo viu, o Bartimeu,',anchors:[{pos:7,chord:'G'},{pos:20,chord:'C'}]},
+      {lyric:'E ao bom Jesus louvou!',anchors:[{pos:12,chord:'D'},{pos:22,chord:'G'}]}
     ]
     }
   ]
