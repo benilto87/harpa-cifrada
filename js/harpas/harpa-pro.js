@@ -7783,7 +7783,7 @@ window.HARPA_SONGS_PRO = [
       url:'https://www.youtube.com/watch?v=njlE5_ytr04'
     },
     {
-      label:'Ouvir no YouTube — opção 2',
+      label:'Ouvir no YouTube — opção 3',
       url:'https://www.youtube.com/watch?v=Jls-3GBTyVw'
     }	
   ],
