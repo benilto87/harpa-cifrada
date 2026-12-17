@@ -4722,6 +4722,62 @@ window.HARPA_SONGS_PRO = [
 }
 ,
 /* =========================
+   237 — O GOZO DE ESTAR PREPARADO
+========================= */
+
+{
+  id:'237-prov',
+  number:'237',
+  title:'O GOZO DE ESTAR PREPARADO',
+  category:'Harpa Cristã Provisória',
+  sourceToneIndex:7,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=ZKl6CBl72UM'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=ZUupN4P88FE'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'O Noivo estamos prontos p’ra encontrar,',anchors:[{pos:3,chord:'G'},{pos:25,chord:'C'},{pos:35,chord:'G'}]},
+      {lyric:'Eis que do céu virá.',anchors:[{pos:5,chord:'G'},{pos:17,chord:'D'}]},
+      {lyric:'Com nossas luzes vamos esperar, / Jesus não tardará!',anchors:[{pos:4,chord:'G'},{pos:23,chord:'C'},{pos:27,chord:'G'},{pos:36,chord:'G/D'},{pos:46,chord:'D'},{pos:50,chord:'G'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Oh! que gozo preparado está,',anchors:[{pos:1,chord:'G'},{pos:19,chord:'C'},{pos:25,chord:'G'}]},
+      {lyric:'Para os servos do Senhor Jesus;',anchors:[{pos:1,chord:'G'},{pos:22,chord:'C'},{pos:28,chord:'D'}]},
+      {lyric:'Breve Cristo do céu voltará',anchors:[{pos:1,chord:'G'},{pos:21,chord:'C'},{pos:25,chord:'G'}]},
+      {lyric:'Em gloriosa luz!',anchors:[{pos:0,chord:'G/D'},{pos:8,chord:'D'},{pos:13,chord:'G'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Coroa nós teremos lá no céu, / Se Cristo em nós viver;',anchors:[{pos:3,chord:'G'},{pos:18,chord:'C'},{pos:25,chord:'G'},{pos:35,chord:'G'},{pos:52,chord:'D'}]},
+      {lyric:'Em breve Ele vem rompendo o véu, / O mal vem desfazer!',anchors:[{pos:4,chord:'G'},{pos:21,chord:'C'},{pos:29,chord:'G'},{pos:37,chord:'G/D'},{pos:46,chord:'D'},{pos:51,chord:'G'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Lá em Sião nós vamos encontrar / Com nosso Redentor;',anchors:[{pos:4,chord:'G'},{pos:21,chord:'C'},{pos:27,chord:'G'},{pos:38,chord:'G'},{pos:49,chord:'D'}]},
+      {lyric:'Na glória eterna vamos desfrutar / Do divinal amor!',anchors:[{pos:4,chord:'G'},{pos:24,chord:'C'},{pos:30,chord:'G'},{pos:38,chord:'G/D'},{pos:43,chord:'D'},{pos:48,chord:'G'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    242 — EU CONFIO FIRMEMENTE
 ========================= */
 
@@ -7329,6 +7385,53 @@ window.HARPA_SONGS_PRO = [
 }
 ,
 /* =========================
+   421 — CAREÇO DE JESUS
+========================= */
+
+{
+  id:'421',
+  number:'421',
+  title:'CAREÇO DE JESUS',
+  category:'Harpa Cristã',
+  sourceToneIndex:2,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=VC1r5O3Cyts'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=N-8BDVYZNh4'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Quando de Ti careço / Jesus, meu Salvador!',anchors:[{pos:1,chord:'D'},{pos:16,chord:'E'},{pos:22,chord:'A'},{pos:39,chord:'D'}]},
+      {lyric:'O Teu amor, Ó vem m’alegrar, / Quando de Ti careço.',anchors:[{pos:0,chord:'D'},{pos:15,chord:'G'},{pos:24,chord:'Em'},{pos:33,chord:'A'},{pos:49,chord:'D'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Quando de Ti careço / Jesus, meu Salvador!',anchors:[{pos:1,chord:'D'},{pos:16,chord:'E'},{pos:22,chord:'A'},{pos:39,chord:'D'}]},
+      {lyric:'O Teu amor, Ó vem m’alegrar, / Quando de Ti careço.',anchors:[{pos:0,chord:'D'},{pos:15,chord:'G'},{pos:24,chord:'Em'},{pos:33,chord:'A'},{pos:49,chord:'D'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Quando de Ti careço / Jesus, meu Salvador!',anchors:[{pos:1,chord:'D'},{pos:16,chord:'E'},{pos:22,chord:'A'},{pos:39,chord:'D'}]},
+      {lyric:'O Teu amor, Ó vem m’alegrar, / Quando de Ti careço.',anchors:[{pos:0,chord:'D'},{pos:15,chord:'G'},{pos:24,chord:'Em'},{pos:33,chord:'A'},{pos:49,chord:'D'}]},
+      {lyric:'O Teu amor, Ó vem m’alegrar, / Quando de Ti careço.',anchors:[{pos:0,chord:'D'},{pos:15,chord:'G'},{pos:24,chord:'Em'},{pos:33,chord:'A'},{pos:49,chord:'D'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    422 — NO CÉU NÃO ENTRA PECADO
 ========================= */
 
@@ -7559,6 +7662,16 @@ window.HARPA_SONGS_PRO = [
   category:'Harpa Cristã Provisória',
   sourceToneIndex:5,
   maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=BDpqP0pdieM'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=4pbFTY7UAZ0'
+    }
+  ],
   sections:[
     {
       label:'1ª estrofe',
@@ -7792,7 +7905,8 @@ window.HARPA_SONGS_PRO = [
     {
       label:'1ª estrofe',
       lines:[
-      {lyric:'À beira da estrada estão / Muitos que esperam a salvação;',anchors:[{pos:0,chord:'F'},{pos:28,chord:'Bb'},{pos:42,chord:'F'},{pos:50,chord:'C'}]},
+      {lyric:'À beira da estrada estão',anchors:[{pos:0,chord:'F'}]},
+      {lyric:'Muitos que esperam a salvação;',anchors:[{pos:1,chord:'Bb'},{pos:15,chord:'F'},{pos:23,chord:'C'}]},
       {lyric:'Podem tais almas sem Deus perecer,',anchors:[{pos:1,chord:'F'}]},
       {lyric:'Ou estás pronto para as socorrer?',anchors:[{pos:0,chord:'Bb'},{pos:10,chord:'F'},{pos:21,chord:'C'},{pos:30,chord:'F'}]}
     ]
@@ -7809,7 +7923,8 @@ window.HARPA_SONGS_PRO = [
     {
       label:'2ª estrofe',
       lines:[
-      {lyric:'À beira da estrada estão / Muitos que buscam do céu o pão;',anchors:[{pos:0,chord:'F'},{pos:28,chord:'Bb'},{pos:40,chord:'F'},{pos:50,chord:'C'}]},
+      {lyric:'À beira da estrada estão',anchors:[{pos:0,chord:'F'}]},
+      {lyric:'Muitos que buscam do céu o pão;',anchors:[{pos:1,chord:'Bb'},{pos:13,chord:'F'},{pos:23,chord:'C'}]},
       {lyric:'Para os famintos, oh! quem falará',anchors:[{pos:1,chord:'F'}]},
       {lyric:'Do Evangelho que lhes saciará?',anchors:[{pos:0,chord:'Bb'},{pos:7,chord:'F'},{pos:18,chord:'C'},{pos:27,chord:'F'}]}
     ]
@@ -7817,7 +7932,8 @@ window.HARPA_SONGS_PRO = [
     {
       label:'3ª estrofe',
       lines:[
-      {lyric:'Pelo caminho em que vais, / Existem enfermos espirituais;',anchors:[{pos:1,chord:'F'},{pos:28,chord:'Bb'},{pos:40,chord:'F'},{pos:48,chord:'C'}]},
+      {lyric:'Pelo caminho em que vais,',anchors:[{pos:1,chord:'F'}]},
+      {lyric:'Existem enfermos espirituais;',anchors:[{pos:0,chord:'Bb'},{pos:12,chord:'F'},{pos:22,chord:'C'}]},
       {lyric:'Qual o bom samaritano, farás,',anchors:[{pos:1,chord:'F'}]},
       {lyric:'Ou qual escriba, além passarás?',anchors:[{pos:0,chord:'Bb'},{pos:11,chord:'F'},{pos:19,chord:'C'},{pos:28,chord:'F'}]}
     ]
