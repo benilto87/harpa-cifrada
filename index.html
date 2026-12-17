@@ -1388,9 +1388,13 @@ body.rolagem-ativa #currentSongLabel > strong {
    REGRAS DE OCULTAÇÃO
    ========================= */
 
-/* Ocultar mostrador do tom somente na rolagem simples */
+/* =====================================================
+   MARCADOR DE TOM — VISÍVEL NAS DUAS ROLAGENS
+   ===================================================== */
+
+body.rolagem-ativa #currentTone,
 body.rolagem-simples-ativa #currentTone {
-  display: none !important;
+  display: inline-block !important; /* none / para tirar*/
 }
 
 /* Ocultar salvar tom somente durante as rolagens */
