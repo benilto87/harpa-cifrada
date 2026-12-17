@@ -9348,7 +9348,71 @@ window.HARPA_SONGS_H1 = [
     }
   ]
 },
+/* =========================
+   581 — CASTELO FORTE
+========================= */
 
+{
+  id:'581',
+  number:'581',
+  title:'CASTELO FORTE',
+  category:'Harpa Cristã',
+  sourceToneIndex:2,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=FfRZpRp_THg'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=Kr7LaXWIbtE'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Castelo forte é nosso Deus, / Amparo e fortaleza:',anchors:[{pos:3,chord:'D'},{pos:16,chord:'Bm'},{pos:19,chord:'E'},{pos:23,chord:'A'},{pos:33,chord:'D'},{pos:43,chord:'Em'},{pos:47,chord:'A'},{pos:49,chord:'D'}]},
+      {lyric:'Com seu poder defende os seus / Na luta e na fraqueza.',anchors:[{pos:5,chord:'D'},{pos:16,chord:'Bm'},{pos:20,chord:'E'},{pos:26,chord:'A'},{pos:36,chord:'D'},{pos:48,chord:'Em'},{pos:51,chord:'A'},{pos:53,chord:'D'}]},
+      {lyric:'Nos tenta Satanás, / Com fúria pertinaz,',anchors:[{pos:5,chord:'D'},{pos:11,chord:'E'},{pos:15,chord:'A'},{pos:26,chord:'D'},{pos:32,chord:'G'},{pos:37,chord:'D'}]},
+      {lyric:'Com artimanhas tais / E astúcias tão cruéis,',anchors:[{pos:4,chord:'Bm'},{pos:16,chord:'A'},{pos:27,chord:'G'},{pos:30,chord:'D'},{pos:34,chord:'B'},{pos:38,chord:'Em'},{pos:41,chord:'F#'}]},
+      {lyric:'Que iguais não há na Terra.',anchors:[{pos:7,chord:'G'},{pos:16,chord:'D'},{pos:20,chord:'Em'},{pos:24,chord:'A'},{pos:26,chord:'D'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'A nossa força nada faz: / Estamos, sim, perdidos.',anchors:[{pos:3,chord:'D'},{pos:14,chord:'Bm'},{pos:17,chord:'E'},{pos:20,chord:'A'},{pos:29,chord:'D'},{pos:42,chord:'Em'},{pos:45,chord:'A'},{pos:47,chord:'D'}]},
+      {lyric:'Mas nosso Deus socorro traz / E somos protegidos.',anchors:[{pos:5,chord:'D'},{pos:17,chord:'Bm'},{pos:21,chord:'E'},{pos:25,chord:'A'},{pos:33,chord:'D'},{pos:42,chord:'Em'},{pos:46,chord:'A'},{pos:48,chord:'D'}]},
+      {lyric:'Defende-nos Jesus, / O que venceu na cruz,',anchors:[{pos:3,chord:'D'},{pos:9,chord:'E'},{pos:15,chord:'A'},{pos:24,chord:'D'},{pos:31,chord:'G'},{pos:39,chord:'D'}]},
+      {lyric:'O Senhor dos altos céus. / E sendo também Deus,',anchors:[{pos:4,chord:'Bm'},{pos:20,chord:'A'},{pos:30,chord:'G'},{pos:33,chord:'D'},{pos:36,chord:'B'},{pos:39,chord:'Em'},{pos:43,chord:'F#'}]},
+      {lyric:'Triunfa na batalha.',anchors:[{pos:3,chord:'G'},{pos:8,chord:'D'},{pos:12,chord:'Em'},{pos:15,chord:'A'},{pos:17,chord:'D'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Se nos quisessem devorar / Demônios não contados,',anchors:[{pos:4,chord:'D'},{pos:17,chord:'Bm'},{pos:20,chord:'E'},{pos:22,chord:'A'},{pos:30,chord:'D'},{pos:41,chord:'Em'},{pos:45,chord:'A'},{pos:47,chord:'D'}]},
+      {lyric:'Não nos podiam assustar, / Nem somos derrotados.',anchors:[{pos:5,chord:'D'},{pos:14,chord:'Bm'},{pos:18,chord:'E'},{pos:21,chord:'A'},{pos:32,chord:'D'},{pos:41,chord:'Em'},{pos:44,chord:'A'},{pos:46,chord:'D'}]},
+      {lyric:'O grande acusador / Dos servos do Senhor',anchors:[{pos:4,chord:'D'},{pos:11,chord:'E'},{pos:15,chord:'A'},{pos:25,chord:'D'},{pos:32,chord:'G'},{pos:38,chord:'D'}]},
+      {lyric:'Já condenado está: / Vencido cairá',anchors:[{pos:4,chord:'Bm'},{pos:16,chord:'A'},{pos:24,chord:'G'},{pos:26,chord:'D'},{pos:29,chord:'B'},{pos:31,chord:'Em'},{pos:34,chord:'F#'}]},
+      {lyric:'Por uma só palavra.',anchors:[{pos:4,chord:'G'},{pos:9,chord:'D'},{pos:12,chord:'Em'},{pos:15,chord:'A'},{pos:17,chord:'D'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Que Deus a luta vencerá, / Sabemos com certeza,',anchors:[{pos:5,chord:'D'},{pos:16,chord:'Bm'},{pos:19,chord:'E'},{pos:22,chord:'A'},{pos:30,chord:'D'},{pos:40,chord:'Em'},{pos:44,chord:'A'},{pos:46,chord:'D'}]},
+      {lyric:'E nada nos assustará / Com Cristo por defesa.',anchors:[{pos:3,chord:'D'},{pos:13,chord:'Bm'},{pos:17,chord:'E'},{pos:19,chord:'A'},{pos:29,chord:'D'},{pos:39,chord:'Em'},{pos:42,chord:'A'},{pos:44,chord:'D'}]},
+      {lyric:'Se temos de perder / Família, bens, poder,',anchors:[{pos:4,chord:'D'},{pos:10,chord:'E'},{pos:16,chord:'A'},{pos:24,chord:'D'},{pos:31,chord:'G'},{pos:39,chord:'D'}]},
+      {lyric:'E, embora a vida vá, / Por nós Jesus está,',anchors:[{pos:5,chord:'Bm'},{pos:18,chord:'A'},{pos:28,chord:'G'},{pos:32,chord:'D'},{pos:34,chord:'B'},{pos:37,chord:'Em'},{pos:40,chord:'F#'}]},
+      {lyric:'E dar-nos-á seu reino.',anchors:[{pos:3,chord:'G'},{pos:9,chord:'D'},{pos:15,chord:'Em'},{pos:19,chord:'A'},{pos:20,chord:'D'}]}
+    ]
+    }
+  ]
+},
 /* =========================
    597 — GRAÇAS DOU
 ========================= */
@@ -9393,7 +9457,6 @@ window.HARPA_SONGS_H1 = [
     }
   ]
 },
-
 /* =========================
    609 — VITÓRIA DEUS DARÁ A MIM
 ========================= */
