@@ -1269,6 +1269,69 @@ window.HARPA_SONGS_H1 = [
   ]
 },
 /* =========================
+   058 — NÃO TEMAS
+========================= */
+
+{
+  id:'058',
+  number:'058',
+  title:'NÃO TEMAS',
+  category:'Harpa Cristã',
+  sourceToneIndex:0,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=5cpYTtysJjQ'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=oXq8wF-fFZI'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'“Não temas! Contigo, Eu sempre estarei!”',anchors:[{pos:2,chord:'C'},{pos:22,chord:'F'},{pos:36,chord:'C'}]},
+      {lyric:'Oh! rica promessa do bondoso Rei;',anchors:[{pos:1,chord:'G'},{pos:30,chord:'C'}]},
+      {lyric:'Qual estrela que brilha, lá na escuridão,',anchors:[{pos:1,chord:'C'},{pos:26,chord:'F'},{pos:38,chord:'C'}]},
+      {lyric:'Esta linda promessa brilha no meu coração.',anchors:[{pos:1,chord:'G'},{pos:40,chord:'C'}]}
+    ]
+    },
+    {
+      label:'Coro',
+      lines:[
+      {lyric:'Comigo estar! Comigo estar!',anchors:[{pos:1,chord:'C'},{pos:15,chord:'F'},{pos:24,chord:'C'}]},
+      {lyric:'Sim, Jesus me promete,',anchors:[{pos:1,chord:'G'}]},
+      {lyric:'Sempre comigo estar.',anchors:[{pos:17,chord:'C'}]},
+      {lyric:'Comigo estar! Comigo estar!',anchors:[{pos:1,chord:'C'},{pos:15,chord:'F'},{pos:24,chord:'C'}]},
+      {lyric:'Sim, Jesus me promete,',anchors:[{pos:1,chord:'G'}]},
+      {lyric:'Sempre comigo estar.',anchors:[{pos:17,chord:'C'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Os lírios mais alvos, ei-los murchos estão!',anchors:[{pos:0,chord:'C'},{pos:22,chord:'F'},{pos:40,chord:'C'}]},
+      {lyric:'Os dias mais belos, quão depressa vão!',anchors:[{pos:0,chord:'G'},{pos:35,chord:'C'}]},
+      {lyric:'Cristo, o lírio dos vales, nunca mudará:',anchors:[{pos:1,chord:'C'},{pos:28,chord:'F'},{pos:38,chord:'C'}]},
+      {lyric:'Cristo, a luz celeste, sempre comigo estará!',anchors:[{pos:1,chord:'G'},{pos:42,chord:'C'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'E, se pelas águas tiver de passar,',anchors:[{pos:0,chord:'C'},{pos:19,chord:'F'},{pos:31,chord:'C'}]},
+      {lyric:'Seus braços eternos hão de me guardar;',anchors:[{pos:1,chord:'G'},{pos:35,chord:'C'}]},
+      {lyric:'Sim, mesmo no fogo, que vem me provar,',anchors:[{pos:1,chord:'C'},{pos:21,chord:'F'},{pos:35,chord:'C'}]},
+      {lyric:'Meu Senhor me promete sempre comigo estar!',anchors:[{pos:1,chord:'G'},{pos:39,chord:'C'}]}
+    ]
+    }
+  ]
+},
+/* =========================
    060 — EXULTAÇÃO DO CRENTE
 ========================= */
 
@@ -7221,7 +7284,67 @@ window.HARPA_SONGS_H1 = [
     }
   ]
 },
+/* =========================
+   413 — MEU PASTOR
+========================= */
 
+{
+  id:'413',
+  number:'413',
+  title:'MEU PASTOR',
+  category:'Harpa Cristã',
+  sourceToneIndex:9,
+  maisTocada:true,
+  youtubeUrls:[
+    {
+      label:'Ouvir no YouTube — opção 1',
+      url:'https://www.youtube.com/watch?v=SlJuOmxmPNU'
+    },
+    {
+      label:'Ouvir no YouTube — opção 2',
+      url:'https://www.youtube.com/watch?v=bDnL35fA2QY'
+    }
+  ],
+
+  sections:[
+    {
+      label:'1ª estrofe',
+      lines:[
+      {lyric:'Meu Pastor é Jesus Cristo / NEle quero confiar;',anchors:[{pos:1,chord:'A'},{pos:16,chord:'E'},{pos:23,chord:'A'},{pos:29,chord:'D'},{pos:41,chord:'E'},{pos:45,chord:'A'}]},
+      {lyric:'Com Jesus, não tenho falta, / Junto a Ele eu quero andar;',anchors:[{pos:1,chord:'A'},{pos:18,chord:'E'},{pos:23,chord:'Gbm'},{pos:31,chord:'D'},{pos:39,chord:'E'},{pos:54,chord:'A'}]},
+      {lyric:'Me conduz ao bom descanso; / Para o campo verde em flor,',anchors:[{pos:0,chord:'Gbm'},{pos:21,chord:'Db'},{pos:29,chord:'A'},{pos:44,chord:'E'}]},
+      {lyric:'Refrigera, sim, minh’alma, / Saciando-me de amor.',anchors:[{pos:0,chord:'A'},{pos:17,chord:'E'},{pos:23,chord:'Gbm'},{pos:29,chord:'D'},{pos:33,chord:'A'},{pos:39,chord:'E'},{pos:46,chord:'A'}]}
+    ]
+    },
+    {
+      label:'2ª estrofe',
+      lines:[
+      {lyric:'Ele é meu companheiro; / Com Jesus desejo andar;',anchors:[{pos:0,chord:'A'},{pos:11,chord:'E'},{pos:19,chord:'A'},{pos:26,chord:'D'},{pos:38,chord:'E'},{pos:45,chord:'A'}]},
+      {lyric:'Pois me dá vigor e força, / P’ra que eu possa caminhar;',anchors:[{pos:1,chord:'A'},{pos:17,chord:'E'},{pos:22,chord:'Gbm'},{pos:29,chord:'D'},{pos:41,chord:'E'},{pos:52,chord:'A'}]},
+      {lyric:'Ele é quem dá coragem, / Para nada eu temer;',anchors:[{pos:0,chord:'Gbm'},{pos:17,chord:'Db'},{pos:25,chord:'A'},{pos:36,chord:'E'}]},
+      {lyric:'Mesmo próximo à morte / Certo estou que vou vencer.',anchors:[{pos:1,chord:'A'},{pos:14,chord:'E'},{pos:19,chord:'Gbm'},{pos:25,chord:'D'},{pos:33,chord:'A'},{pos:42,chord:'E'},{pos:48,chord:'A'}]}
+    ]
+    },
+    {
+      label:'3ª estrofe',
+      lines:[
+      {lyric:'Caminhando ao Seu lado / Não mais temerei o mal;',anchors:[{pos:1,chord:'A'},{pos:11,chord:'E'},{pos:20,chord:'A'},{pos:26,chord:'D'},{pos:40,chord:'E'},{pos:45,chord:'A'}]},
+      {lyric:'Seu bordão e Seu cajado / Dão-me proteção real;',anchors:[{pos:1,chord:'A'},{pos:18,chord:'E'},{pos:21,chord:'Gbm'},{pos:27,chord:'D'},{pos:35,chord:'E'},{pos:44,chord:'A'}]},
+      {lyric:'Contra o meu inimigo / O Senhor sempre virá;',anchors:[{pos:0,chord:'Gbm'},{pos:17,chord:'Db'},{pos:23,chord:'A'},{pos:37,chord:'E'}]},
+      {lyric:'Me prepara uma mesa / E comigo nela está.',anchors:[{pos:0,chord:'A'},{pos:13,chord:'E'},{pos:17,chord:'Gbm'},{pos:22,chord:'D'},{pos:26,chord:'A'},{pos:32,chord:'E'},{pos:39,chord:'A'}]}
+    ]
+    },
+    {
+      label:'4ª estrofe',
+      lines:[
+      {lyric:'Unge a cabeça minha / Com óleo do Seu amor;',anchors:[{pos:0,chord:'A'},{pos:10,chord:'E'},{pos:17,chord:'A'},{pos:23,chord:'D'},{pos:36,chord:'E'},{pos:40,chord:'A'}]},
+      {lyric:'O meu gozo é transbordante, / Pois meu cálice tem dulçor;',anchors:[{pos:0,chord:'A'},{pos:19,chord:'E'},{pos:23,chord:'Gbm'},{pos:31,chord:'D'},{pos:40,chord:'E'},{pos:54,chord:'A'}]},
+      {lyric:'Por Sua misericórdia / E por Seu sublime bem',anchors:[{pos:0,chord:'Gbm'},{pos:15,chord:'Db'},{pos:23,chord:'A'},{pos:37,chord:'E'}]},
+      {lyric:'Habitarei em Sua casa / Eternamente, amém!',anchors:[{pos:0,chord:'A'},{pos:14,chord:'E'},{pos:18,chord:'Gbm'},{pos:24,chord:'D'},{pos:29,chord:'A'},{pos:34,chord:'E'},{pos:39,chord:'A'}]}
+    ]
+    }
+  ]
+},
 /* =========================
    415 — JESUS TE QUER CURAR
 ========================= */
